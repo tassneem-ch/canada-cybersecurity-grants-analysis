@@ -11,6 +11,7 @@ Usage examples::
     python main.py dedup
     python main.py export
     python main.py report
+    python main.py analysis
 """
 from __future__ import annotations
 
@@ -21,6 +22,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
+from analysis.narrative import AnalysisReport
 from analysis.reports import ReportGenerator
 from analysis.summary import Analyzer
 from core.logging_setup import setup_logging
@@ -243,6 +245,18 @@ def cmd_inventory(args) -> int:
     return 0
 
 
+def cmd_analysis(args) -> int:
+    init_db()
+    with session_scope() as session:
+        paths = AnalysisReport(Repository(session)).generate(
+            Path(args.output_dir) if args.output_dir else None,
+            Path(args.report) if args.report else None,
+        )
+        for path in paths:
+            print("ANALYSIS", path)
+    return 0
+
+
 def cmd_status(args) -> int:
     init_db()
     with session_scope() as session:
@@ -317,6 +331,16 @@ def build_parser() -> argparse.ArgumentParser:
     p = sub.add_parser("inventory", help="Write the standalone source-inventory workbook.")
     p.add_argument("--output", default=None)
     p.set_defaults(func=cmd_inventory)
+
+    p = sub.add_parser(
+        "analysis",
+        help="Write reports/ANALYSIS_REPORT.md and the Phase 2 CSV tables.",
+    )
+    p.add_argument("--output-dir", default=None,
+                   help="Directory for CSV tables (default: reports/analysis).")
+    p.add_argument("--report", default=None,
+                   help="Path for the Markdown report (default: reports/ANALYSIS_REPORT.md).")
+    p.set_defaults(func=cmd_analysis)
 
     p = sub.add_parser("status", help="Print database counts and per-source coverage.")
     p.set_defaults(func=cmd_status)

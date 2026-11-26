@@ -1,0 +1,39 @@
+﻿Source_ID,Group,Source,Status,Access_Method,Earliest_Year,Latest_Year,Projects,Award_Records,Amount_CAD,Limitations
+cfi,A,Canada Foundation for Innovation,partial,html + site_search,,,0,0,0.0,"CFI funded-projects dashboard returned HTTP 403 (Cloudflare) and has no public bulk API found. Only public HTML pages (past competitions, news, research stories) are collectable. Infrastructure awards are not automatically treated as cybersecurity research."
+cihr,A,Canadian Institutes of Health Research,integrated,bulk_xlsx + ckan_api,2000.0,2026.0,304,853,120684959.11,"Includes amounts paid, total awarded, and multi-year commitments in separate columns; approved awards are distinguished from expenditures by amount_type. One archive workbook duplicates 2000-01..2022-23."
+nserc,A,Natural Sciences and Engineering Research Council of Canada,integrated,bulk_csv + ckan_api,1991.0,2025.0,3092,9026,610901011.11,"Award database web UI is JS/AJAX and anti-bot protected; bulk open-data files provide equivalent coverage. Amounts are fiscal-year expenditures, not necessarily total award value."
+sshrc,A,Social Sciences and Humanities Research Council of Canada,integrated,bulk_csv + wayback_archive,1998.0,2024.0,767,1554,95480765.8,sshrc-crsh.gc.ca now returns 404 for /opendata paths and intermittently resets connections; the awards-search page is dynamic. Internet Archive snapshots used and recorded as evidence URLs.
+crossref,ACADEMIC,Crossref,partial,rest_api,1900.0,2026.0,0,0,0.0,Publication metadata only; no funding inference.
+openalex,ACADEMIC,OpenAlex,partial,rest_api,1900.0,2026.0,0,0,0.0,Publication and author metadata only. Used for potential researcher enrichment; it does not establish grant funding.
+orcid,ACADEMIC,ORCID,partial,public_api,2012.0,2026.0,0,0,0.0,Public ORCID records only. Matching is by name and affiliation and is never asserted without a confident match.
+alberta_innovates,B,Alberta Innovates,partial,html_announcements,,,0,0,0.0,No consolidated historical award API. Many announcements omit amounts.
+frq,B,Fonds de recherche du Québec,integrated,ckan_api + bulk_csv,2018.0,2024.0,78,164,8744656.0,Open datasets start in 2018; earlier competition results exist only as HTML/PDF announcements. FRQSC title/description fields may be partly redacted for ethics/privacy.
+innovate_bc,B,Innovate BC,partial,html_announcements,,,0,0,0.0,No public award-level bulk dataset identified.
+nbif,B,New Brunswick Innovation Foundation,partial,html_announcements,,,0,0,0.0,Investment amounts often confidential; only disclosed values collected.
+nunavut_research,B,Nunavut Research Institute,partial,html_announcements,,,0,0,0.0,No cybersecurity research grants identified; licensing records are not funding awards.
+nwt_research,B,Government of Northwest Territories research programs,partial,html_announcements,,,0,0,0.0,No cybersecurity research funding stream identified.
+ontario_centre_innovation,B,Ontario Centre of Innovation,partial,html_announcements,,,0,0,0.0,Award-level recipient/value data is sparse and mostly described in news releases. Values recorded only when explicitly disclosed.
+research_manitoba,B,Research Manitoba,partial,html_announcements,,,0,0,0.0,Results published as PDF/HTML lists; no API.
+research_nova_scotia,B,Research Nova Scotia,partial,html_announcements,,,0,0,0.0,Project pages provide descriptions but not always amounts or identifiers.
+saskatchewan_innovation,B,Saskatchewan Innovation and Opportunity Fund / Innovation Saskatchewan,partial,html_announcements,,,0,0,0.0,No award-level open dataset identified; amounts rarely disclosed.
+yukon_research,B,Yukon Government / Yukon Research Centre,partial,html_announcements,,,0,0,0.0,No cybersecurity-specific research funding identified; territorial research programs are small and rarely cyber-focused.
+csin,C,Cyber Security Innovation Network,integrated,html_announcements,,,0,0,0.0,CSIN is the program under which the National Cybersecurity Consortium awards projects; those records are collected by the NCC collector. No separate CSIN project database exists.
+ncc,C,National Cybersecurity Consortium,integrated,html_tables,2023.0,2025.0,81,81,49815733.41,"Tables list recipient, collaborators and committed funds; project descriptions are separate headings/tables. Some projects list total consortium commitment rather than per-partner amounts."
+nrc,C,National Research Council Canada,partial,html + grants_search_api,,,0,0,0.0,Direct site blocked (403). Only disclosed grant/contribution records and cached public pages are usable.
+unb_cic,D,Canadian Institute for Cybersecurity (University of New Brunswick),partial,html,2017.0,2026.0,0,0,0.0,"Institute pages list people and projects but rarely publish award values; used for discovery, not for funding totals."
+university_registry,D,Canadian university faculty and research-centre registry,partial,html_faculty_directories,,,0,0,0.0,"Discovery source: university and research-centre pages are used for researcher/centre discovery only. No award-level dataset is published, so no funding totals are derived."
+uwaterloo_cpi,D,Cybersecurity and Privacy Institute (University of Waterloo),partial,html,2016.0,2026.0,0,0,0.0,"Institute pages list affiliated researchers and news but not award values; used for discovery, not for funding totals."
+cccs,E,Canadian Centre for Cyber Security,partial,html,,,0,0,0.0,"CCCS does not publish an award-level research funding database. Pages are used for program and partnership discovery, not as grant records."
+cse,E,Communications Security Establishment,partial,html,,,0,0,0.0,Most operational and procurement data is not public. Only explicitly announced partnerships/research are recorded.
+drdc,E,Defence Research and Development Canada,partial,html + grants_search_api,,,0,0,0.0,"Defence procurement data is often redacted; contracts are tagged as contracts, not grants."
+gc_grants,E,Government of Canada proactive disclosure - grants and contributions,integrated,search_api,2018.0,2026.0,263,292,196590282.95,"Full CSV is ~2.4 GB; the search endpoint is used with targeted keywords. Records include grants, contributions and other transfer payments, not only research grants."
+ised,E,"Innovation, Science and Economic Development Canada",partial,html + grants_search_api,,,0,0,0.0,Program spending is not necessarily academic research funding; record types are separated.
+provincial_governments,E,Provincial and territorial governments,partial,html_announcements,,,0,0,0.0,Award-level data is published inconsistently; only explicit amounts are recorded.
+public_safety,E,Public Safety Canada,partial,html + grants_search_api,,,0,0,0.0,Contract and contribution data are distinguished from research grants.
+bell,F,Bell Canada,partial,html_announcements,,,0,0,0.0,Values rarely disclosed.
+cisco,F,Cisco Canada,partial,html_announcements,,,0,0,0.0,Financial contributions usually undisclosed.
+fortinet,F,Fortinet,partial,html_announcements,,,0,0,0.0,Values rarely disclosed.
+ibm,F,IBM Canada,partial,html_announcements,,,0,0,0.0,Contribution amounts generally undisclosed.
+industry_discovery,F,Other Canadian and international technology companies with Canadian academic partnerships,partial,partner_data + html_search,,,0,0,0.0,Partner names are discovered from NSERC partner records and NCC collaborator lists. Contributions are usually undisclosed and are never imputed.
+rogers_cybersecure_catalyst,F,Rogers Cybersecure Catalyst (Toronto Metropolitan University),partial,html,,,0,0,0.0,Program and partnership pages do not publish a project-level funding dataset; training and commercialisation programs are out of scope for research-award totals.
+telus,F,TELUS,partial,html_announcements,,,0,0,0.0,Values rarely disclosed.

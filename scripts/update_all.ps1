@@ -26,4 +26,5 @@ python main.py dedup
 python main.py report
 python main.py export
 python main.py inventory
+python main.py analysis
 python main.py status

@@ -100,8 +100,9 @@ reports/ANALYSIS_REPORT.md          narrative with caveats
 
 ## 6. First release checklist
 
-- [ ] `analysis/queries.py` covered by tests.
-- [ ] All notebooks execute from a clean checkout.
-- [ ] `reports/ANALYSIS_REPORT.md` reviewed for caveats.
-- [ ] Figures and tables committed.
-- [ ] README links to the analysis report.
+- [x] `analysis/queries.py` covered by tests (`tests/test_queries.py`).
+- [x] `reports/ANALYSIS_REPORT.md` reviewed for caveats.
+- [x] README links to the analysis report.
+- [x] CSV tables committed under `reports/analysis/`.
+- [ ] All seven notebooks execute from a clean checkout.
+- [ ] Figures committed for every notebook.

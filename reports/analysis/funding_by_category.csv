@@ -1,0 +1,25 @@
+﻿Category,Amount_CAD,Award_Records,Projects,Share_Pct,Category_Label
+emerging,342954114.26,1204,590,31.95,Other Emerging Cybersecurity Topics
+privacy_data_protection,230959696.2,3021,1219,21.52,Privacy and Data Protection
+secure_communications,123323662.33,706,272,11.49,Secure Communications
+cryptography,110378488.92,2264,686,10.28,Cryptography
+awareness_social_engineering,60212526.47,527,293,5.61,Security Awareness and Social Engineering
+network_security,29132640.26,610,200,2.71,Network Security
+malware,26699641.94,317,170,2.49,Malware Detection
+critical_infrastructure,19870009.95,254,101,1.85,Critical Infrastructure Security
+identity_access,19380954.71,364,139,1.81,Identity and Access Management
+authentication,17387167.0,365,148,1.62,Authentication
+iot_security,16473523.4,297,98,1.53,Internet of Things Security
+software_app_security,15078787.33,289,103,1.4,Software and Application Security
+cybercrime,13684639.8,291,155,1.27,Cybercrime
+ai_cybersecurity,9337295.5,131,69,0.87,Artificial Intelligence and Cybersecurity
+post_quantum,9009962.0,111,50,0.84,Post-Quantum Cryptography
+governance_policy,6807725.15,93,47,0.63,Cybersecurity Governance and Policy
+intrusion_detection,5257411.0,123,59,0.49,Intrusion Detection
+blockchain_security,3846598.12,46,16,0.36,Blockchain Security
+ics_security,3668047.0,55,29,0.34,Industrial Control Systems Security
+cloud_security,2836216.0,37,14,0.26,Cloud Security
+digital_forensics,1931517.54,25,11,0.18,Digital Forensics
+human_centric,1868597.0,33,11,0.17,Human-Centric Cybersecurity
+distributed_systems_security,1864289.0,42,14,0.17,Distributed Systems Security
+ml_security,1509241.5,35,13,0.14,Machine Learning Security

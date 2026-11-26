@@ -12,7 +12,7 @@ then a public dashboard and API.
 |---|---|---|
 | 0 | Project setup, licensing, CI, documentation | ✅ complete |
 | 1 | Data collection, normalisation, classification, deduplication, workbook | ✅ complete |
-| 2 | Reproducible analysis and published findings | 🔜 next |
+| 2 | Reproducible analysis and published findings | 🚧 in progress |
 | 3 | ML/NLP for classification, topic discovery and entity resolution | planned |
 | 4 | Public dashboard (Streamlit MVP → Next.js/FastAPI) | planned |
 | 5 | Read-only API, scheduled ingestion, PostgreSQL deployment | planned |
@@ -92,10 +92,12 @@ Add to `analysis/`:
 
 ### 2.4 Definition of done
 
-- Six or more notebooks run end-to-end from a clean checkout plus the database.
-- Every number in `reports/ANALYSIS_REPORT.md` is reproducible by one command.
-- Figures are exported as SVG/PNG and committed under `reports/analysis/`.
-- A short “what the data can and cannot say” section is published.
+- [x] `analysis/queries.py` and `analysis/metrics.py` implemented and tested.
+- [x] `python main.py analysis` regenerates every number in the report.
+- [x] A “what the data can and cannot say” section is published.
+- [x] Two of seven notebooks run end-to-end from a clean checkout plus the database.
+- [ ] Remaining five notebooks (`03`–`07`) completed.
+- [ ] Figures committed for every notebook.
 
 ---
 
@@ -200,16 +202,16 @@ Goal: a public, bilingual, accessible view of the data.
 
 ## Immediate next 10 tasks
 
-- [ ] Create `analysis/queries.py` and `analysis/metrics.py`.
-- [ ] Add `notebooks/01_coverage_and_quality.ipynb`.
-- [ ] Add `notebooks/02_funding_trends.ipynb`.
+- [x] Create `analysis/queries.py` and `analysis/metrics.py`.
+- [x] Add `notebooks/01_coverage_and_quality.ipynb`.
+- [x] Add `notebooks/02_funding_trends.ipynb`.
+- [x] Publish `reports/ANALYSIS_REPORT.md` with caveats.
+- [x] Tag `v0.1.0` and attach the workbook to a GitHub release.
 - [ ] Add `notebooks/03_institutions_and_pis.ipynb`.
 - [ ] Add `notebooks/04_categories_and_emerging_topics.ipynb`.
 - [ ] Add `notebooks/05_collaboration_and_cofunding.ipynb`.
-- [ ] Publish `reports/ANALYSIS_REPORT.md` with caveats.
 - [ ] Build the Streamlit MVP.
 - [ ] Label the first 200 projects for ML evaluation.
-- [ ] Tag `v0.1.0` and attach the workbook to a GitHub release.
 
 ---
 

@@ -14,7 +14,9 @@ researchers; and exports a ten-sheet Excel workbook plus audit reports.
 The runtime database is SQLite for portability. The SQLAlchemy models are
 database-agnostic and a generated PostgreSQL DDL file is included.
 
-**Status:** `v0.1.0` — data foundation complete. The next phases are analysis,
+**Status:** `v0.1.0` — data foundation complete. Phase 2 (reproducible analysis)
+is under way: the query layer, notebooks and a generated
+[analysis report](reports/ANALYSIS_REPORT.md) are in place. The next phases are
 ML/NLP and a public dashboard. See [ROADMAP.md](ROADMAP.md),
 [docs/ANALYSIS_PLAN.md](docs/ANALYSIS_PLAN.md),
 [docs/ML_PLAN.md](docs/ML_PLAN.md) and
@@ -121,7 +123,14 @@ python main.py report        # Markdown audit reports
 python main.py export        # ten-sheet research workbook
 python main.py inventory     # standalone source inventory workbook
 python main.py status        # counts and per-source coverage
+
+# Analysis (Phase 2): regenerate reports/ANALYSIS_REPORT.md and reports/analysis/*.csv
+python main.py analysis
 ```
+
+The analysis layer reads the database through `analysis/queries.py` and never
+writes to it. See [reports/ANALYSIS_REPORT.md](reports/ANALYSIS_REPORT.md) and
+[notebooks/](notebooks).
 
 Default output paths (from `config/settings.json`):
 
@@ -190,6 +199,9 @@ processing/
 analysis/
   summary.py           aggregations used by the workbook and reports
   reports.py           Markdown audit reports
+  queries.py           shared, tested Phase 2 analysis queries
+  metrics.py           HHI, Gini, growth, index and CPI-deflation metrics
+  narrative.py         generates reports/ANALYSIS_REPORT.md and CSV tables
 export/
   excel_export.py      ten-sheet research workbook
   source_inventory.py  standalone source inventory workbook
@@ -198,11 +210,15 @@ docs/
   ANALYSIS_PLAN.md     Phase 2 questions, methods and outputs
   ML_PLAN.md           Phase 3 classification, topics and entity resolution
   DASHBOARD_SPEC.md    Phase 4 Streamlit/Next.js dashboard specification
-notebooks/             numbered, reproducible analyses (Phase 2)
+notebooks/
+  01_coverage_and_quality.ipynb
+  02_funding_trends.ipynb
 scripts/
   update_all.ps1       run incremental/full pipeline and post-processing
 data/exports/          published workbook and source-inventory snapshots
-tests/                 pytest suite (parsers, classifier, dedup, export)
+reports/ANALYSIS_REPORT.md    generated analysis narrative
+reports/analysis/             generated CSV tables and figures
+tests/                 pytest suite (parsers, classifier, dedup, export, queries)
 .github/workflows/     CI test workflow
 ROADMAP.md             phased plan and immediate next tasks
 CONTRIBUTING.md        development and data policy

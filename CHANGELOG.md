@@ -3,6 +3,31 @@
 All notable changes are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [Unreleased] — Phase 2 analysis
+
+### Added
+
+- `analysis/queries.py`: shared, tested analysis queries (funding by year,
+  funder, amount type, category, institution, province and researcher;
+  coverage, missingness, co-funding and collaboration).
+- `analysis/metrics.py`: HHI, Gini, top-n share, growth, index and CPI-deflation
+  helpers.
+- `analysis/narrative.py` and the `python main.py analysis` command, which
+  regenerate `reports/ANALYSIS_REPORT.md` and `reports/analysis/*.csv`.
+- `notebooks/01_coverage_and_quality.ipynb` and
+  `notebooks/02_funding_trends.ipynb`.
+- Province canonicalisation (`ON` → Ontario, `Qu?bec` → Quebec) and grouping of
+  non-Canadian institutions as *Outside Canada*.
+- 29 new tests covering metrics, queries and report generation.
+
+### Changed
+
+- Level A/B totals now follow project verification levels, matching the
+  published workbook exactly (Level A CAD 1,073,472,752.38; Level B
+  CAD 8,744,656.00).
+- Coverage tables include all evidence levels by default so collected amounts
+  are visible; Level A-only views are opt-in.
+
 ## [0.1.0] — 2026-11-26
 
 ### Added
