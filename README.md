@@ -76,6 +76,7 @@ recorded as blocked rather than scraped.
 | Projects | 4,585 |
 | Award records (all components) | 11,970 |
 | Researchers | 6,057 |
+| Researchers with ORCID (OpenAlex/Crossref) | 120 |
 | Institutions | 640 |
 | Research centres (discovery) | 2 |
 | Partnerships | 2,239 |
@@ -418,8 +419,9 @@ python -m pytest -q tests
 
 The suite covers amount/date parsing and accent folding, English/French
 classification, generic-machine-learning rejection, dedup auto-merge and
-non-merge cases, researcher merging, FRQ/SSHRC column resolution, and the
-ten-sheet workbook contract.
+non-merge cases, researcher merging, FRQ/SSHRC column resolution, the
+ten-sheet workbook contract, analysis metrics and query totals, and report
+generation.
 
 ---
 
@@ -434,6 +436,10 @@ ten-sheet workbook contract.
   captured only through federal proactive disclosure.
 - **Universities, industry and academic APIs** are discovery sources. They do
   not publish award values, so they are not used for funding totals.
+- **OpenAlex** enrichment may hit a shared free budget (HTTP 401); set
+  `OPENALEX_API_KEY` to use a personal key. A keyed run enriched 119 existing
+  researchers and raised ORCID coverage to 120. **ORCID** remains blocked by
+  its own `robots.txt`.
 - **CIHR** publishes one workbook per fiscal year. All 27 published workbooks
   (2000-01 through 2026-27 Q2) were downloaded and processed. Downloads are
   resumable and validated against `Content-Length` plus a completion marker, so

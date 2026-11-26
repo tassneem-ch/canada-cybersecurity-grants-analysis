@@ -1,6 +1,6 @@
 # Data Quality Report
 
-Generated: 2026-11-25 18:42 UTC
+Generated: 2026-11-26 21:25 UTC
 
 ## Totals
 

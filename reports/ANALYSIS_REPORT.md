@@ -1,6 +1,6 @@
 # Canadian Cybersecurity Research Funding — Analysis Report
 
-Generated: 2026-11-26 20:53 UTC
+Generated: 2026-11-26 21:27 UTC
 
 Database snapshot: **4,585 projects**, **11,970 award records**,
 **6,057 researchers**, **640 institutions**,
@@ -213,9 +213,9 @@ Province concentration across displayed groups:
 |---|---|---|---|---|
 | Dean, Charmaine | University of Waterloo | 2 | 30,016,556.50 | 18.71 |
 | Barker, Andrew | University of Waterloo | 1 | 18,033,146.50 | 11.24 |
-| Diamantoudi, Effrosyni | Concordia University | 1 | 13,071,606.88 | 8.15 |
 | Evans, Tim | Concordia University | 1 | 13,071,606.88 | 8.15 |
 | Bérubé, Dominique | Concordia University | 1 | 13,071,606.88 | 8.15 |
+| Diamantoudi, Effrosyni | Concordia University | 1 | 13,071,606.88 | 8.15 |
 | Concordia University | Concordia University | 1 | 13,071,606.88 | 8.15 |
 | Forrest, Tracey | University of Waterloo | 1 | 9,207,594.00 | 5.74 |
 | Université de Montréal | Université de Montréal | 4 | 6,053,612.00 | 3.77 |
@@ -266,7 +266,7 @@ Top institution collaboration pairs:
 | Award amount missing | 11,970 | 0 | 0.00 |
 | Award fiscal year missing | 11,970 | 0 | 0.00 |
 | Award grant identifier missing | 11,970 | 866 | 7.23 |
-| Researcher ORCID missing | 6,057 | 6,039 | 99.70 |
+| Researcher ORCID missing | 6,057 | 5,937 | 98.02 |
 
 Key gaps:
 

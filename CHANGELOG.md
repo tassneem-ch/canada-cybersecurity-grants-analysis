@@ -28,6 +28,17 @@ All notable changes are documented here. The format follows
 - Coverage tables include all evidence levels by default so collected amounts
   are visible; Level A-only views are opt-in.
 
+### Data snapshot
+
+- OpenAlex enrichment ran successfully with a personal API key: 600 Canadian
+  cybersecurity works, 1,477 unique authors and **119 existing researchers**
+  enriched with ORCID/profile data. ORCID coverage rose from **18 to 120**
+  researchers.
+- Funding totals are unchanged: 4,585 projects, 11,970 award records,
+  CAD 1,082,217,408.38 preferred total.
+- Dedup, validation, audit reports, the ten-sheet workbook, the source
+  inventory and the analysis report were regenerated.
+
 ## [0.1.0] — 2026-11-26
 
 ### Added

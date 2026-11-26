@@ -1,6 +1,6 @@
 # Collection Report
 
-Generated: 2026-11-25 18:42 UTC
+Generated: 2026-11-26 21:25 UTC
 
 Coverage is reported for every source in `config/sources.json`, including sources that
 could not be integrated. A source is only marked *integrated* when records were persisted.

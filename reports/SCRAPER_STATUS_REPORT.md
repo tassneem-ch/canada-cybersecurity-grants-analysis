@@ -1,6 +1,6 @@
 # Scraper Status Report
 
-Generated: 2026-11-25 18:42 UTC
+Generated: 2026-11-26 21:25 UTC
 
 | Group | Source | Registry status | Collector | Implemented | Last run | Records kept | Why / last message |
 |---|---|---|---|---|---|---|---|
@@ -39,7 +39,7 @@ Generated: 2026-11-25 18:42 UTC
 | F | Bell Canada | partial | scrapers.discovery | yes | partial | 0 | No award-level funding dataset is published by this source. It is retained for discovery/context only. Availability probe: HTTP 200 for https://www.bell.ca/. |
 | F | Rogers Cybersecure Catalyst (Toronto Metropolitan University) | partial | scrapers.discovery | yes | blocked | 0 | No award-level funding dataset is published by this source. It is retained for discovery/context only. Access blocked: HTTP 403 for https://www.cybersecurecatalyst.ca/. |
 | F | Other Canadian and international technology companies with Canadian academic partnerships | partial | scrapers.discovery | yes | success | 0 | 1062 distinct partner names already discovered from NSERC partner records and NCC collaborator lists. Industry contributions are usually undisclosed, so no award values are created or imputed. |
-| ACADEMIC | OpenAlex | partial | scrapers.discovery | yes | blocked | 0 | OpenAlex refused access (HTTP 401 for https://api.openalex.org/works). The shared free API budget may be exhausted; set OPENALEX_API_KEY to use a personal key. No records collected and no awards created. |
+| ACADEMIC | OpenAlex | partial | scrapers.discovery | yes | success | 119 | 600 cybersecurity works with Canadian affiliations; 1477 unique authors; 119 existing researchers enriched with ORCID/profile data. No awards created (publication metadata only). |
 | ACADEMIC | ORCID | partial | scrapers.discovery | yes | blocked | 0 | ORCID's public API disallows automated access in robots.txt; no ORCID lookups were performed. Existing ORCIDs from official award records are retained. |
 | ACADEMIC | Crossref | partial | scrapers.discovery | yes | success | 14 | 100 Crossref works; 278 author records; 14 existing researchers enriched. No awards created. |
 
