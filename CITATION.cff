@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this dataset or code, please cite it using these metadata."
+title: "Canada Cybersecurity Grants and Funds Analysis"
+abstract: >-
+  A reproducible collection, normalisation and analysis pipeline for Canadian
+  cybersecurity research funding. It covers federal agencies, provincial funds,
+  dedicated cybersecurity programs and federal proactive disclosure, with
+  bilingual classification, evidence grading, deduplication and a ten-sheet
+  Excel workbook.
+authors:
+  - name: "Canada Cybersecurity Funding Analysis contributors"
+version: 0.1.0
+date-released: 2026-11-26
+license: MIT
+repository-code: "https://github.com/tassneem-ch/canada-cybersecurity-grants-analysis"
+url: "https://github.com/tassneem-ch/canada-cybersecurity-grants-analysis"
+keywords:
+  - cybersecurity
+  - research funding
+  - Canada
+  - open data
+  - NSERC
+  - SSHRC
+  - CIHR
+  - FRQ
+  - NCC

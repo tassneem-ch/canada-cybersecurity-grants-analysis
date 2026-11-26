@@ -1,0 +1,72 @@
+{
+  "project": {
+    "name": "Canadian Cybersecurity Research Funding Database",
+    "version": "1.0.0",
+    "contact": "research-data-pipeline",
+    "languages": ["en", "fr"],
+    "country": "CA"
+  },
+  "paths": {
+    "raw": "data/raw",
+    "processed": "data/processed",
+    "exports": "data/exports",
+    "db": "data/db",
+    "logs": "logs",
+    "reports": "reports",
+    "fixtures": "tests/fixtures"
+  },
+  "http": {
+    "user_agent": "CanadianCybersecurityResearchBot/1.0 (+https://example.org/research-data; research use only)",
+    "timeout_seconds": 120,
+    "retries": 4,
+    "backoff_seconds": 2.0,
+    "max_redirects": 5,
+    "default_delay_seconds": 1.0,
+    "max_concurrency": 8,
+    "obey_robots_txt": true,
+    "cache_ttl_hours": 168,
+    "per_domain_delay": {
+      "www.nserc-crsng.gc.ca": 0.5,
+      "www.sshrc-crsh.gc.ca": 1.0,
+      "open.canada.ca": 0.5,
+      "www.donneesquebec.ca": 0.5,
+      "ncc-cnc.ca": 1.0,
+      "api.openalex.org": 0.2,
+      "pub.orcid.org": 1.0,
+      "api.crossref.org": 0.5
+    }
+  },
+  "classification": {
+    "min_relevance_score": 3.0,
+    "strong_term_score": 3.0,
+    "ambiguity_margin": 1.0,
+    "require_strong_term": true,
+    "max_secondary_categories": 3,
+    "semantic_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "semantic_enabled": false,
+    "semantic_threshold": 0.42
+  },
+  "deduplication": {
+    "auto_merge_threshold": 95,
+    "review_threshold": 80,
+    "title_weight": 0.5,
+    "name_weight": 0.3,
+    "institution_weight": 0.2
+  },
+  "collection": {
+    "default_start_year": null,
+    "nserc_years": "all",
+    "sshrc_years": "all",
+    "cihr_years": "all",
+    "frq_years": "all",
+    "max_records_per_source": null,
+    "download_workers": 12,
+    "keep_raw_files": true,
+    "resume": true
+  },
+  "export": {
+    "filename": "Canadian_Cybersecurity_Research_Funding.xlsx",
+    "include_levels": ["A", "B", "C"],
+    "max_rows_per_sheet": 1048570
+  }
+}

@@ -1,0 +1,799 @@
+{
+  "A": {
+    "label": "Federal research funding agencies",
+    "sources": [
+      {
+        "id": "nserc",
+        "name": "Natural Sciences and Engineering Research Council of Canada",
+        "name_fr": "Conseil de recherches en sciences naturelles et en génie du Canada",
+        "acronym": "NSERC",
+        "website": "https://nserc-crsng.canada.ca/en/awards-database",
+        "programs": [
+          "Discovery Grants",
+          "Alliance Grants",
+          "Collaborative Research and Development",
+          "Strategic Project Grants",
+          "Partnership Grants",
+          "Research Tools and Instruments",
+          "CREATE",
+          "Canada Research Chairs (NSERC)"
+        ],
+        "access_method": "bulk_csv + ckan_api",
+        "status": "integrated",
+        "datasets": [
+          {
+            "name": "NSERC Awards Data 1991-present (awards, co-applicants, partners)",
+            "url": "https://open.canada.ca/data/en/dataset/c1b0f627-8c29-427c-ab73-33968ad9176e",
+            "format": "CSV",
+            "earliest_year": 1991,
+            "latest_year": 2025
+          }
+        ],
+        "historical_coverage": "1991-2025 fiscal years; annual expenditure files plus co-applicant and partner files",
+        "limitations": "Award database web UI is JS/AJAX and anti-bot protected; bulk open-data files provide equivalent coverage. Amounts are fiscal-year expenditures, not necessarily total award value.",
+        "collector": "scrapers.nserc_scraper",
+        "evidence_level": "A"
+      },
+      {
+        "id": "sshrc",
+        "name": "Social Sciences and Humanities Research Council of Canada",
+        "name_fr": "Conseil de recherches en sciences humaines du Canada",
+        "acronym": "SSHRC",
+        "website": "https://www.sshrc-crsh.canada.ca/en/funding/awards-search.aspx",
+        "programs": [
+          "Insight Grants",
+          "Partnership Grants",
+          "Connection Grants",
+          "Partnership Development Grants",
+          "Partnership Engage Grants",
+          "Doctoral/Postdoctoral Fellowships"
+        ],
+        "access_method": "bulk_csv + wayback_archive",
+        "status": "integrated",
+        "datasets": [
+          {
+            "name": "SSHRC Expenditures File 1998-2024 (payments, co-applicants, partners)",
+            "url": "https://open.canada.ca/data/en/dataset/b4e2b302-9bc6-4b33-b880-6496f8cef0f1",
+            "format": "CSV",
+            "earliest_year": 1998,
+            "latest_year": 2024
+          }
+        ],
+        "historical_coverage": "1998-2024 fiscal years via open-data catalogue; binary files are retrieved from the Internet Archive when the live host returns 404/connection reset",
+        "limitations": "sshrc-crsh.gc.ca now returns 404 for /opendata paths and intermittently resets connections; the awards-search page is dynamic. Internet Archive snapshots used and recorded as evidence URLs.",
+        "collector": "scrapers.sshrc_scraper",
+        "evidence_level": "A"
+      },
+      {
+        "id": "cihr",
+        "name": "Canadian Institutes of Health Research",
+        "name_fr": "Instituts de recherche en santé du Canada",
+        "acronym": "CIHR",
+        "website": "https://cihr-irsc.gc.ca/e/193.html",
+        "programs": [
+          "Project Grants",
+          "Foundation Grants",
+          "Team Grants",
+          "Operating Grants",
+          "Health System Impact",
+          "eHealth/Health Informatics"
+        ],
+        "access_method": "bulk_xlsx + ckan_api",
+        "status": "integrated",
+        "datasets": [
+          {
+            "name": "CIHR Grants and Awards / Investments 2000-01 to 2026-27",
+            "url": "https://open.canada.ca/data/en/dataset/49edb1d7-5cb4-4fa7-897c-515d1aad5da3",
+            "format": "XLSX",
+            "earliest_year": 2000,
+            "latest_year": 2026
+          }
+        ],
+        "historical_coverage": "Fiscal 2000-01 through 2026-27 (annual and quarterly files)",
+        "limitations": "Includes amounts paid, total awarded, and multi-year commitments in separate columns; approved awards are distinguished from expenditures by amount_type. One archive workbook duplicates 2000-01..2022-23.",
+        "collector": "scrapers.cihr_scraper",
+        "evidence_level": "A"
+      },
+      {
+        "id": "cfi",
+        "name": "Canada Foundation for Innovation",
+        "name_fr": "Fondation canadienne pour l'innovation",
+        "acronym": "CFI",
+        "website": "https://www.innovation.ca/",
+        "programs": [
+          "Innovation Fund",
+          "Canada Foundation for Innovation",
+          "Cyberinfrastructure Initiative",
+          "College Fund",
+          "John R. Evans Leaders Fund",
+          "Major Science Initiatives"
+        ],
+        "access_method": "html + site_search",
+        "status": "partial",
+        "datasets": [],
+        "historical_coverage": "Project announcements and research stories on innovation.ca; funded-projects dashboard is behind a Cloudflare challenge",
+        "limitations": "CFI funded-projects dashboard returned HTTP 403 (Cloudflare) and has no public bulk API found. Only public HTML pages (past competitions, news, research stories) are collectable. Infrastructure awards are not automatically treated as cybersecurity research.",
+        "collector": "scrapers.discovery",
+        "evidence_level": "B"
+      }
+    ]
+  },
+  "B": {
+    "label": "Provincial and territorial funding agencies",
+    "sources": [
+      {
+        "id": "frq",
+        "name": "Fonds de recherche du Québec",
+        "name_fr": "Fonds de recherche du Québec",
+        "acronym": "FRQ",
+        "website": "https://frq.gouv.qc.ca/",
+        "programs": [
+          "FRQNT",
+          "FRQS",
+          "FRQSC",
+          "Team research grants",
+          "New university researchers",
+          "Collaborative research"
+        ],
+        "access_method": "ckan_api + bulk_csv",
+        "status": "integrated",
+        "datasets": [
+          {
+            "name": "Liste du financement accordé par le FRQ - Nature et technologies",
+            "url": "https://www.donneesquebec.ca/recherche/dataset/liste-du-financement-accorde-par-le-fonds-de-recherche-du-quebec-nature-et-technologies",
+            "format": "CSV",
+            "earliest_year": 2018,
+            "latest_year": 2024
+          },
+          {
+            "name": "Liste du financement accordé par le FRQ - Santé",
+            "url": "https://www.donneesquebec.ca/recherche/dataset/liste-du-financement-accorde-par-le-fonds-de-recherche-du-quebec-sante",
+            "format": "CSV",
+            "earliest_year": 2018,
+            "latest_year": 2024
+          },
+          {
+            "name": "Liste du financement accordé par le FRQ - Société et culture",
+            "url": "https://www.donneesquebec.ca/recherche/dataset/liste-du-financement-accorde-par-le-fonds-de-recherche-du-quebec-societe-et-culture",
+            "format": "CSV",
+            "earliest_year": 2018,
+            "latest_year": 2024
+          }
+        ],
+        "historical_coverage": "Annual funding lists 2018-19 to 2023-24 (three sectors), plus competition results pages on frq.gouv.qc.ca",
+        "limitations": "Open datasets start in 2018; earlier competition results exist only as HTML/PDF announcements. FRQSC title/description fields may be partly redacted for ethics/privacy.",
+        "collector": "scrapers.frq_scraper",
+        "evidence_level": "A"
+      },
+      {
+        "id": "ontario_centre_innovation",
+        "name": "Ontario Centre of Innovation",
+        "name_fr": "Centre d'innovation de l'Ontario",
+        "acronym": "OCI",
+        "website": "https://www.oc-innovation.ca/",
+        "programs": [
+          "Ontario Vehicle Innovation Network",
+          "Collaborative Research",
+          "Market Readiness",
+          "Investing in Canadian startups"
+        ],
+        "access_method": "html_announcements",
+        "status": "partial",
+        "datasets": [],
+        "historical_coverage": "Public news and portfolio pages; no downloadable award-level dataset identified",
+        "limitations": "Award-level recipient/value data is sparse and mostly described in news releases. Values recorded only when explicitly disclosed.",
+        "collector": "scrapers.discovery",
+        "evidence_level": "C"
+      },
+      {
+        "id": "alberta_innovates",
+        "name": "Alberta Innovates",
+        "name_fr": "Alberta Innovates",
+        "website": "https://albertainnovates.ca/",
+        "programs": [
+          "Accelerating Innovations into CarE",
+          "Digital Health",
+          "Clean Resources",
+          "Alberta Innovates Technology Futures"
+        ],
+        "access_method": "html_announcements",
+        "status": "partial",
+        "datasets": [],
+        "historical_coverage": "News releases and program pages; project lists vary by program",
+        "limitations": "No consolidated historical award API. Many announcements omit amounts.",
+        "collector": "scrapers.discovery",
+        "evidence_level": "C"
+      },
+      {
+        "id": "innovate_bc",
+        "name": "Innovate BC",
+        "name_fr": "Innovate BC",
+        "website": "https://innovatebc.ca/",
+        "programs": [
+          "Ignite",
+          "Innovation Challenge",
+          "RISE",
+          "STEM outreach"
+        ],
+        "access_method": "html_announcements",
+        "status": "partial",
+        "datasets": [],
+        "historical_coverage": "Program pages and news; awardees often listed without amounts",
+        "limitations": "No public award-level bulk dataset identified.",
+        "collector": "scrapers.discovery",
+        "evidence_level": "C"
+      },
+      {
+        "id": "saskatchewan_innovation",
+        "name": "Saskatchewan Innovation and Opportunity Fund / Innovation Saskatchewan",
+        "name_fr": "Fonds d'innovation et de perspectives de la Saskatchewan",
+        "website": "https://innovationsask.ca/",
+        "programs": [
+          "Innovation and Opportunity Fund",
+          "Saskatchewan Research Council partnerships",
+          "Research and development programs"
+        ],
+        "access_method": "html_announcements",
+        "status": "partial",
+        "datasets": [],
+        "historical_coverage": "Program and announcement pages",
+        "limitations": "No award-level open dataset identified; amounts rarely disclosed.",
+        "collector": "scrapers.discovery",
+        "evidence_level": "C"
+      },
+      {
+        "id": "research_manitoba",
+        "name": "Research Manitoba",
+        "name_fr": "Recherche Manitoba",
+        "website": "https://researchmanitoba.ca/",
+        "programs": [
+          "New Investigator Operating Grants",
+          "Graduate Studentships",
+          "Innovation Proof of Concept",
+          "Health Research"
+        ],
+        "access_method": "html_announcements",
+        "status": "partial",
+        "datasets": [],
+        "historical_coverage": "Annual competition results and news releases",
+        "limitations": "Results published as PDF/HTML lists; no API.",
+        "collector": "scrapers.discovery",
+        "evidence_level": "B"
+      },
+      {
+        "id": "research_nova_scotia",
+        "name": "Research Nova Scotia",
+        "name_fr": "Recherche Nouvelle-Écosse",
+        "website": "https://researchns.ca/",
+        "programs": [
+          "New Investigator Awards",
+          "Research Opportunities",
+          "Capacity Building"
+        ],
+        "access_method": "html_announcements",
+        "status": "partial",
+        "datasets": [],
+        "historical_coverage": "News, funded-project listings and annual reports",
+        "limitations": "Project pages provide descriptions but not always amounts or identifiers.",
+        "collector": "scrapers.discovery",
+        "evidence_level": "B"
+      },
+      {
+        "id": "nbif",
+        "name": "New Brunswick Innovation Foundation",
+        "name_fr": "Fondation de l'innovation du Nouveau-Brunswick",
+        "website": "https://nbif.ca/",
+        "programs": [
+          "Research Innovation Fund",
+          "NBIF Startup",
+          "Venture Capital",
+          "Collaborative Research"
+        ],
+        "access_method": "html_announcements",
+        "status": "partial",
+        "datasets": [],
+        "historical_coverage": "Portfolio and news pages",
+        "limitations": "Investment amounts often confidential; only disclosed values collected.",
+        "collector": "scrapers.discovery",
+        "evidence_level": "C"
+      },
+      {
+        "id": "yukon_research",
+        "name": "Yukon Government / Yukon Research Centre",
+        "name_fr": "Gouvernement du Yukon / Centre de recherche du Yukon",
+        "website": "https://yukon.ca/en/research",
+        "programs": [
+          "Yukon Research Centre",
+          "Northern research funding",
+          "Innovation Yukon"
+        ],
+        "access_method": "html_announcements",
+        "status": "partial",
+        "datasets": [],
+        "historical_coverage": "Program and news pages",
+        "limitations": "No cybersecurity-specific research funding identified; territorial research programs are small and rarely cyber-focused.",
+        "collector": "scrapers.discovery",
+        "evidence_level": "C"
+      },
+      {
+        "id": "nwt_research",
+        "name": "Government of Northwest Territories research programs",
+        "name_fr": "Programmes de recherche du gouvernement des Territoires du Nord-Ouest",
+        "website": "https://www.gov.nt.ca/en/services/research",
+        "programs": [
+          "NWT Research Agenda",
+          "Aurora Research Institute partnerships"
+        ],
+        "access_method": "html_announcements",
+        "status": "partial",
+        "datasets": [],
+        "historical_coverage": "Program pages",
+        "limitations": "No cybersecurity research funding stream identified.",
+        "collector": "scrapers.discovery",
+        "evidence_level": "C"
+      },
+      {
+        "id": "nunavut_research",
+        "name": "Nunavut Research Institute",
+        "name_fr": "Institut de recherche du Nunavut",
+        "website": "https://www.nri.nu.ca/",
+        "programs": [
+          "Nunavut Research Institute",
+          "Northern research licensing"
+        ],
+        "access_method": "html_announcements",
+        "status": "partial",
+        "datasets": [],
+        "historical_coverage": "Institute and licensing pages",
+        "limitations": "No cybersecurity research grants identified; licensing records are not funding awards.",
+        "collector": "scrapers.discovery",
+        "evidence_level": "C"
+      }
+    ]
+  },
+  "C": {
+    "label": "Dedicated cybersecurity funding initiatives",
+    "sources": [
+      {
+        "id": "ncc",
+        "name": "National Cybersecurity Consortium",
+        "name_fr": "Consortium national de cybersécurité",
+        "acronym": "NCC-CNC",
+        "website": "https://ncc-cnc.ca/",
+        "programs": [
+          "Research & Development",
+          "Commercialization",
+          "Training and Workforce Development",
+          "Accelerated Projects",
+          "Top-up funding"
+        ],
+        "access_method": "html_tables",
+        "status": "integrated",
+        "datasets": [
+          {
+            "name": "2023 Funded Projects",
+            "url": "https://ncc-cnc.ca/2023-funded-projects-national-cybersecurity-consortium/",
+            "format": "HTML",
+            "earliest_year": 2023,
+            "latest_year": 2023
+          },
+          {
+            "name": "2024 Funded Projects",
+            "url": "https://ncc-cnc.ca/2024-funded-projects-national-cybersecurity-consortium/",
+            "format": "HTML",
+            "earliest_year": 2024,
+            "latest_year": 2024
+          },
+          {
+            "name": "2025 Funded Projects",
+            "url": "https://ncc-cnc.ca/2025-funded-projects/",
+            "format": "HTML",
+            "earliest_year": 2025,
+            "latest_year": 2025
+          }
+        ],
+        "historical_coverage": "2023, 2024 and 2025 funded-project directories; earlier announcements via site news archive",
+        "limitations": "Tables list recipient, collaborators and committed funds; project descriptions are separate headings/tables. Some projects list total consortium commitment rather than per-partner amounts.",
+        "collector": "scrapers.ncc_scraper",
+        "evidence_level": "A"
+      },
+      {
+        "id": "csin",
+        "name": "Cyber Security Innovation Network",
+        "name_fr": "Réseau d'innovation en cybersécurité",
+        "acronym": "CSIN",
+        "website": "https://ncc-cnc.ca/",
+        "programs": [
+          "CSIN research projects",
+          "CSIN training",
+          "CSIN commercialization"
+        ],
+        "access_method": "html_announcements",
+        "status": "integrated",
+        "datasets": [],
+        "historical_coverage": "CSIN-funded projects are delivered through the National Cybersecurity Consortium; project records are captured by the NCC collector and tagged network=CSIN where announced",
+        "limitations": "CSIN is the program under which the National Cybersecurity Consortium awards projects; those records are collected by the NCC collector. No separate CSIN project database exists.",
+        "collector": "scrapers.csin_scraper",
+        "evidence_level": "A"
+      },
+      {
+        "id": "nrc",
+        "name": "National Research Council Canada",
+        "name_fr": "Conseil national de recherches Canada",
+        "acronym": "NRC",
+        "website": "https://nrc.canada.ca/",
+        "programs": [
+          "Collaborative Research and Development",
+          "Industrial Research Assistance Program",
+          "Aerospace/Defence research",
+          "Digital technologies"
+        ],
+        "access_method": "html + grants_search_api",
+        "status": "partial",
+        "datasets": [],
+        "historical_coverage": "nrc.canada.ca returns HTTP 403 to automated clients; NRC grants/contributions are captured through the Government of Canada proactive-disclosure search API",
+        "limitations": "Direct site blocked (403). Only disclosed grant/contribution records and cached public pages are usable.",
+        "collector": "scrapers.discovery",
+        "evidence_level": "A"
+      }
+    ]
+  },
+  "D": {
+    "label": "Canadian universities and research centres",
+    "sources": [
+      {
+        "id": "university_registry",
+        "name": "Canadian university faculty and research-centre registry",
+        "name_fr": "Répertoire des universités et centres de recherche canadiens",
+        "website": "https://univcan.ca/",
+        "access_method": "html_faculty_directories",
+        "status": "partial",
+        "datasets": [],
+        "historical_coverage": "Current faculty directories and research-centre pages; project histories where published",
+        "limitations": "Discovery source: university and research-centre pages are used for researcher/centre discovery only. No award-level dataset is published, so no funding totals are derived.",
+        "collector": "scrapers.discovery",
+        "evidence_level": "B"
+      },
+      {
+        "id": "unb_cic",
+        "name": "Canadian Institute for Cybersecurity (University of New Brunswick)",
+        "name_fr": "Institut canadien de cybersécurité",
+        "website": "https://www.unb.ca/cic/",
+        "access_method": "html",
+        "status": "partial",
+        "datasets": [
+          {
+            "name": "CIC research, people and projects",
+            "url": "https://www.unb.ca/cic/",
+            "format": "HTML",
+            "earliest_year": 2017,
+            "latest_year": 2026
+          }
+        ],
+        "historical_coverage": "Institute pages, people directory and project summaries",
+        "limitations": "Institute pages list people and projects but rarely publish award values; used for discovery, not for funding totals.",
+        "collector": "scrapers.discovery",
+        "evidence_level": "B"
+      },
+      {
+        "id": "uwaterloo_cpi",
+        "name": "Cybersecurity and Privacy Institute (University of Waterloo)",
+        "name_fr": "Institut de cybersécurité et de protection de la vie privée",
+        "website": "https://uwaterloo.ca/cybersecurity-privacy-institute/",
+        "access_method": "html",
+        "status": "partial",
+        "datasets": [
+          {
+            "name": "CPI people, research and news",
+            "url": "https://uwaterloo.ca/cybersecurity-privacy-institute/",
+            "format": "HTML",
+            "earliest_year": 2016,
+            "latest_year": 2026
+          }
+        ],
+        "historical_coverage": "Institute pages and affiliated researchers",
+        "limitations": "Institute pages list affiliated researchers and news but not award values; used for discovery, not for funding totals.",
+        "collector": "scrapers.discovery",
+        "evidence_level": "B"
+      }
+    ]
+  },
+  "E": {
+    "label": "Government and public-sector research",
+    "sources": [
+      {
+        "id": "cccs",
+        "name": "Canadian Centre for Cyber Security",
+        "name_fr": "Centre canadien pour la cybersécurité",
+        "acronym": "CCCS",
+        "website": "https://www.cyber.gc.ca/en",
+        "programs": [
+          "Cyber security guidance",
+          "Threat analysis",
+          "Research partnerships"
+        ],
+        "access_method": "html",
+        "status": "partial",
+        "datasets": [],
+        "historical_coverage": "Public guidance, research and partnership pages",
+        "limitations": "CCCS does not publish an award-level research funding database. Pages are used for program and partnership discovery, not as grant records.",
+        "collector": "scrapers.discovery",
+        "evidence_level": "B"
+      },
+      {
+        "id": "cse",
+        "name": "Communications Security Establishment",
+        "name_fr": "Centre de la sécurité des télécommunications",
+        "acronym": "CSE",
+        "website": "https://www.cse-cst.gc.ca/en",
+        "programs": [
+          "Cyber security research",
+          "Academic partnerships"
+        ],
+        "access_method": "html",
+        "status": "partial",
+        "datasets": [],
+        "historical_coverage": "Public research and partnership pages",
+        "limitations": "Most operational and procurement data is not public. Only explicitly announced partnerships/research are recorded.",
+        "collector": "scrapers.discovery",
+        "evidence_level": "B"
+      },
+      {
+        "id": "ised",
+        "name": "Innovation, Science and Economic Development Canada",
+        "name_fr": "Innovation, Sciences et Développement économique Canada",
+        "acronym": "ISED",
+        "website": "https://ised-isde.canada.ca/",
+        "programs": [
+          "Digital Charter",
+          "Cyber Security Innovation Network",
+          "Strategic Innovation Fund"
+        ],
+        "access_method": "html + grants_search_api",
+        "status": "partial",
+        "datasets": [],
+        "historical_coverage": "Program pages and proactive-disclosure grants/contributions",
+        "limitations": "Program spending is not necessarily academic research funding; record types are separated.",
+        "collector": "scrapers.discovery",
+        "evidence_level": "A"
+      },
+      {
+        "id": "public_safety",
+        "name": "Public Safety Canada",
+        "name_fr": "Sécurité publique Canada",
+        "acronym": "PS",
+        "website": "https://www.publicsafety.gc.ca/",
+        "programs": [
+          "National Cyber Security Strategy",
+          "Cyber Security Cooperation Program",
+          "Research partnerships"
+        ],
+        "access_method": "html + grants_search_api",
+        "status": "partial",
+        "datasets": [],
+        "historical_coverage": "Program pages and disclosed grants/contributions",
+        "limitations": "Contract and contribution data are distinguished from research grants.",
+        "collector": "scrapers.discovery",
+        "evidence_level": "A"
+      },
+      {
+        "id": "drdc",
+        "name": "Defence Research and Development Canada",
+        "name_fr": "Recherche et développement pour la défense Canada",
+        "acronym": "DRDC",
+        "website": "https://www.canada.ca/en/defence-research-development.html",
+        "programs": [
+          "Innovation for Defence Excellence and Security (IDEaS)",
+          "Defence research partnerships",
+          "Contract research"
+        ],
+        "access_method": "html + grants_search_api",
+        "status": "partial",
+        "datasets": [],
+        "historical_coverage": "Program pages, IDEaS challenge pages and disclosed contracts",
+        "limitations": "Defence procurement data is often redacted; contracts are tagged as contracts, not grants.",
+        "collector": "scrapers.discovery",
+        "evidence_level": "A"
+      },
+      {
+        "id": "provincial_governments",
+        "name": "Provincial and territorial governments",
+        "name_fr": "Gouvernements provinciaux et territoriaux",
+        "website": "",
+        "programs": [
+          "Provincial research and innovation programs",
+          "Territorial research programs"
+        ],
+        "access_method": "html_announcements",
+        "status": "partial",
+        "datasets": [],
+        "historical_coverage": "Relevant program and announcement pages",
+        "limitations": "Award-level data is published inconsistently; only explicit amounts are recorded.",
+        "collector": "scrapers.discovery",
+        "evidence_level": "C"
+      },
+      {
+        "id": "gc_grants",
+        "name": "Government of Canada proactive disclosure - grants and contributions",
+        "name_fr": "Divulgation proactive - subventions et contributions",
+        "website": "https://search.open.canada.ca/grants/",
+        "programs": [
+          "All federal grants and contributions"
+        ],
+        "access_method": "search_api",
+        "status": "integrated",
+        "datasets": [
+          {
+            "name": "Proactive Disclosure - Grants and Contributions",
+            "url": "https://open.canada.ca/data/en/dataset/432527ab-7aac-45b5-81d6-7597107a7013",
+            "format": "CSV/JSON",
+            "earliest_year": 2018,
+            "latest_year": 2026
+          }
+        ],
+        "historical_coverage": "Rolling proactive-disclosure records; keyword search returns agreement-level records",
+        "limitations": "Full CSV is ~2.4 GB; the search endpoint is used with targeted keywords. Records include grants, contributions and other transfer payments, not only research grants.",
+        "collector": "scrapers.government_scraper",
+        "evidence_level": "A"
+      }
+    ]
+  },
+  "F": {
+    "label": "Private industry and academic partnerships",
+    "sources": [
+      {
+        "id": "cisco",
+        "name": "Cisco Canada",
+        "name_fr": "Cisco Canada",
+        "website": "https://www.cisco.com/c/en_ca/index.html",
+        "access_method": "html_announcements",
+        "status": "partial",
+        "datasets": [],
+        "historical_coverage": "Partnership and research announcements; NSERC partner records",
+        "limitations": "Financial contributions usually undisclosed.",
+        "collector": "scrapers.discovery",
+        "evidence_level": "C"
+      },
+      {
+        "id": "ibm",
+        "name": "IBM Canada",
+        "name_fr": "IBM Canada",
+        "website": "https://www.ibm.com/ca-en",
+        "access_method": "html_announcements",
+        "status": "partial",
+        "datasets": [],
+        "historical_coverage": "Research partnership announcements; NSERC/CIFAR partner records",
+        "limitations": "Contribution amounts generally undisclosed.",
+        "collector": "scrapers.discovery",
+        "evidence_level": "C"
+      },
+      {
+        "id": "fortinet",
+        "name": "Fortinet",
+        "name_fr": "Fortinet",
+        "website": "https://www.fortinet.com/corporate/about-us/partners",
+        "access_method": "html_announcements",
+        "status": "partial",
+        "datasets": [],
+        "historical_coverage": "Academic partnership and training announcements",
+        "limitations": "Values rarely disclosed.",
+        "collector": "scrapers.discovery",
+        "evidence_level": "C"
+      },
+      {
+        "id": "telus",
+        "name": "TELUS",
+        "name_fr": "TELUS",
+        "website": "https://www.telus.com/en",
+        "access_method": "html_announcements",
+        "status": "partial",
+        "datasets": [],
+        "historical_coverage": "Partnership and research announcements",
+        "limitations": "Values rarely disclosed.",
+        "collector": "scrapers.discovery",
+        "evidence_level": "C"
+      },
+      {
+        "id": "bell",
+        "name": "Bell Canada",
+        "name_fr": "Bell Canada",
+        "website": "https://www.bell.ca/",
+        "access_method": "html_announcements",
+        "status": "partial",
+        "datasets": [],
+        "historical_coverage": "Partnership announcements",
+        "limitations": "Values rarely disclosed.",
+        "collector": "scrapers.discovery",
+        "evidence_level": "C"
+      },
+      {
+        "id": "rogers_cybersecure_catalyst",
+        "name": "Rogers Cybersecure Catalyst (Toronto Metropolitan University)",
+        "name_fr": "Rogers Cybersecure Catalyst",
+        "website": "https://www.cybersecurecatalyst.ca/",
+        "access_method": "html",
+        "status": "partial",
+        "datasets": [],
+        "historical_coverage": "Programs, research and partnership pages",
+        "limitations": "Program and partnership pages do not publish a project-level funding dataset; training and commercialisation programs are out of scope for research-award totals.",
+        "collector": "scrapers.discovery",
+        "evidence_level": "B"
+      },
+      {
+        "id": "industry_discovery",
+        "name": "Other Canadian and international technology companies with Canadian academic partnerships",
+        "name_fr": "Autres entreprises technologiques partenaires",
+        "website": "",
+        "access_method": "partner_data + html_search",
+        "status": "partial",
+        "datasets": [],
+        "historical_coverage": "Discovered from NSERC partner records, NCC collaborator lists and announcement pages",
+        "limitations": "Partner names are discovered from NSERC partner records and NCC collaborator lists. Contributions are usually undisclosed and are never imputed.",
+        "collector": "scrapers.discovery",
+        "evidence_level": "C"
+      }
+    ]
+  },
+  "ACADEMIC": {
+    "label": "Academic discovery and enrichment sources",
+    "sources": [
+      {
+        "id": "openalex",
+        "name": "OpenAlex",
+        "website": "https://openalex.org/",
+        "access_method": "rest_api",
+        "status": "partial",
+        "datasets": [
+          {
+            "name": "OpenAlex Works/Authors/Institutions API",
+            "url": "https://api.openalex.org/",
+            "format": "JSON",
+            "earliest_year": 1900,
+            "latest_year": 2026
+          }
+        ],
+        "limitations": "Publication and author metadata only. Used for potential researcher enrichment; it does not establish grant funding.",
+        "collector": "scrapers.discovery",
+        "evidence_level": "C"
+      },
+      {
+        "id": "orcid",
+        "name": "ORCID",
+        "website": "https://orcid.org/",
+        "access_method": "public_api",
+        "status": "partial",
+        "datasets": [
+          {
+            "name": "ORCID public API",
+            "url": "https://pub.orcid.org/v3.0/",
+            "format": "JSON",
+            "earliest_year": 2012,
+            "latest_year": 2026
+          }
+        ],
+        "limitations": "Public ORCID records only. Matching is by name and affiliation and is never asserted without a confident match.",
+        "collector": "scrapers.discovery",
+        "evidence_level": "C"
+      },
+      {
+        "id": "crossref",
+        "name": "Crossref",
+        "website": "https://www.crossref.org/",
+        "access_method": "rest_api",
+        "status": "partial",
+        "datasets": [
+          {
+            "name": "Crossref REST API",
+            "url": "https://api.crossref.org/",
+            "format": "JSON",
+            "earliest_year": 1900,
+            "latest_year": 2026
+          }
+        ],
+        "limitations": "Publication metadata only; no funding inference.",
+        "collector": "scrapers.discovery",
+        "evidence_level": "C"
+      }
+    ]
+  }
+}

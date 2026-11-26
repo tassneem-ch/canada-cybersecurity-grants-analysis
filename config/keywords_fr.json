@@ -1,0 +1,678 @@
+{
+  "language": "fr",
+  "version": "1.0",
+  "notes": "Pondération : fort=3 (suffisant pour la pertinence), moyen=2 (deux termes ou plus nécessaires), faible=1 (preuve d'appui seulement). Les accents sont normalisés lors de la recherche; les deux formes sont conservées.",
+  "categories": {
+    "network_security": {
+      "label": "Sécurité des réseaux",
+      "strong": [
+        "sécurité des réseaux",
+        "securite des reseaux",
+        "sécurité réseau",
+        "pare-feu",
+        "intrusion réseau",
+        "attaque par déni de service",
+        "déni de service",
+        "zero trust",
+        "sécurité dns",
+        "sécurité bgp"
+      ],
+      "medium": [
+        "trafic réseau",
+        "protocole réseau",
+        "surveillance du réseau",
+        "sécurité sans fil",
+        "sécurité 5g",
+        "réseautage défini par logiciel",
+        "botnet",
+        "analyse de paquets"
+      ],
+      "weak": [
+        "réseau",
+        "protocole",
+        "routage"
+      ]
+    },
+    "ai_cybersecurity": {
+      "label": "Intelligence artificielle et cybersécurité",
+      "strong": [
+        "sécurité de l'ia",
+        "sécurité de l'intelligence artificielle",
+        "apprentissage automatique adversarial",
+        "ia de confiance",
+        "apprentissage fédéré sécurisé",
+        "apprentissage automatique respectueux de la vie privée"
+      ],
+      "medium": [
+        "empoisonnement de données",
+        "empoisonnement de modèle",
+        "attaque par évasion",
+        "inférence d'appartenance",
+        "extraction de modèle",
+        "sécurité des grands modèles de langage",
+        "injection d'invite"
+      ],
+      "weak": [
+        "intelligence artificielle",
+        "apprentissage automatique",
+        "apprentissage profond",
+        "réseau de neurones"
+      ]
+    },
+    "ml_security": {
+      "label": "Sécurité de l'apprentissage automatique",
+      "strong": [
+        "exemples adversariaux",
+        "robustesse adversariale",
+        "inversion de modèle",
+        "attaque par porte dérobée",
+        "attaque par empoisonnement"
+      ],
+      "medium": [
+        "apprentissage automatique robuste",
+        "attaque par inférence",
+        "confidentialité du modèle",
+        "vie privée des modèles"
+      ],
+      "weak": [
+        "robustesse",
+        "classificateur",
+        "données d'entraînement"
+      ]
+    },
+    "cryptography": {
+      "label": "Cryptographie",
+      "strong": [
+        "cryptographie",
+        "cryptographique",
+        "chiffrement",
+        "cryptanalyse",
+        "courbe elliptique",
+        "chiffrement homomorphe",
+        "calcul multipartite sécurisé",
+        "preuve à divulgation nulle",
+        "partage de secret",
+        "protocole cryptographique"
+      ],
+      "medium": [
+        "clé publique",
+        "clé privée",
+        "clé symétrique",
+        "fonction de hachage",
+        "signature numérique",
+        "génération de nombres aléatoires",
+        "canal auxiliaire",
+        "attaque par canal auxiliaire"
+      ],
+      "weak": [
+        "théorie des codes",
+        "théorie des nombres",
+        "algèbre"
+      ]
+    },
+    "post_quantum": {
+      "label": "Cryptographie post-quantique",
+      "strong": [
+        "post-quantique",
+        "post quantique",
+        "résistant aux ordinateurs quantiques",
+        "cryptographie basée sur les réseaux",
+        "cryptographie à base de codes",
+        "isogénie"
+      ],
+      "medium": [
+        "distribution quantique de clés",
+        "cryptographie quantique",
+        "sécurité quantique",
+        "migration cryptographique"
+      ],
+      "weak": [
+        "informatique quantique",
+        "algorithme quantique"
+      ]
+    },
+    "privacy_data_protection": {
+      "label": "Vie privée et protection des données",
+      "strong": [
+        "vie privée",
+        "protection des données",
+        "données personnelles",
+        "respect de la vie privée",
+        "confidentialité différentielle",
+        "anonymisation",
+        "déanonymisation",
+        "rgpd",
+        "lprpde",
+        "droit à la vie privée"
+      ],
+      "medium": [
+        "confidentialité",
+        "fuite de données",
+        "fuite d'information",
+        "surveillance",
+        "consentement",
+        "gouvernance des données",
+        "données sensibles",
+        "partage de données"
+      ],
+      "weak": [
+        "données",
+        "éthique",
+        "confiance"
+      ]
+    },
+    "cloud_security": {
+      "label": "Sécurité infonuagique",
+      "strong": [
+        "sécurité infonuagique",
+        "sécurité du nuage",
+        "infonuagique sécurisé",
+        "sécurité des conteneurs",
+        "sécurité kubernetes",
+        "sécurité sans serveur"
+      ],
+      "medium": [
+        "infrastructure infonuagique",
+        "sécurité de la virtualisation",
+        "hyperviseur",
+        "stockage infonuagique",
+        "migration infonuagique",
+        "investigation infonuagique"
+      ],
+      "weak": [
+        "nuage",
+        "centre de données",
+        "cloud"
+      ]
+    },
+    "distributed_systems_security": {
+      "label": "Sécurité des systèmes distribués",
+      "strong": [
+        "sécurité des systèmes distribués",
+        "faute byzantine",
+        "sécurité du consensus",
+        "registre distribué sécurisé",
+        "système distribué sécurisé"
+      ],
+      "medium": [
+        "tolérance aux pannes",
+        "consensus distribué",
+        "attaque par réplication",
+        "confiance distribuée"
+      ],
+      "weak": [
+        "distribué",
+        "consensus",
+        "pair-à-pair"
+      ]
+    },
+    "software_app_security": {
+      "label": "Sécurité des logiciels et des applications",
+      "strong": [
+        "sécurité logicielle",
+        "sécurité des applications",
+        "logiciel sécurisé",
+        "détection de vulnérabilités",
+        "analyse de vulnérabilités",
+        "développement d'exploit",
+        "exploitation de vulnérabilité",
+        "code malveillant",
+        "injection de code",
+        "débordement de tampon",
+        "chaîne d'approvisionnement logicielle"
+      ],
+      "medium": [
+        "analyse statique",
+        "analyse dynamique",
+        "analyse binaire",
+        "rétro-ingénierie",
+        "bac à sable",
+        "gestion des correctifs",
+        "sécurité web",
+        "injection sql",
+        "sécurité mobile",
+        "exploit",
+        "chaîne d'exploit"
+      ],
+      "weak": [
+        "génie logiciel",
+        "tests",
+        "vérification",
+        "compilateur"
+      ]
+    },
+    "malware": {
+      "label": "Détection des logiciels malveillants",
+      "strong": [
+        "logiciel malveillant",
+        "maliciel",
+        "rançongiciel",
+        "ransomware",
+        "cheval de troie",
+        "logiciel espion",
+        "rootkit",
+        "analyse de logiciels malveillants",
+        "détection de maliciels"
+      ],
+      "medium": [
+        "antivirus",
+        "détection des menaces",
+        "charge utile",
+        "commande et contrôle",
+        "kit d'exploitation"
+      ],
+      "weak": [
+        "menace",
+        "attaque"
+      ]
+    },
+    "intrusion_detection": {
+      "label": "Détection d'intrusion",
+      "strong": [
+        "détection d'intrusion",
+        "détection d'anomalies de sécurité",
+        "surveillance de la sécurité",
+        "centre des opérations de sécurité",
+        "siem",
+        "chasse aux menaces"
+      ],
+      "medium": [
+        "analyse de journaux",
+        "corrélation d'alertes",
+        "détection d'incidents",
+        "télémétrie"
+      ],
+      "weak": [
+        "surveillance",
+        "anomalie"
+      ]
+    },
+    "digital_forensics": {
+      "label": "Informatique judiciaire",
+      "strong": [
+        "informatique judiciaire",
+        "investigation numérique",
+        "analyse judiciaire numérique",
+        "investigation de la mémoire",
+        "investigation mobile",
+        "investigation réseau",
+        "outil judiciaire",
+        "acquisition de preuves"
+      ],
+      "medium": [
+        "réponse aux incidents",
+        "preuve",
+        "chaîne de possession",
+        "anti-forensique",
+        "récupération de fichiers"
+      ],
+      "weak": [
+        "judiciaire",
+        "enquête"
+      ]
+    },
+    "cybercrime": {
+      "label": "Cybercriminalité",
+      "strong": [
+        "cybercriminalité",
+        "cyber criminalité",
+        "fraude en ligne",
+        "hameçonnage",
+        "phishing",
+        "fraude",
+        "vol d'identité",
+        "piratage",
+        "web clandestin",
+        "cyberintimidation"
+      ],
+      "medium": [
+        "détection de la fraude",
+        "crime financier",
+        "blanchiment d'argent",
+        "réseau criminel",
+        "application de la loi",
+        "victimisation"
+      ],
+      "weak": [
+        "crime",
+        "police"
+      ]
+    },
+    "iot_security": {
+      "label": "Sécurité de l'Internet des objets",
+      "strong": [
+        "sécurité de l'internet des objets",
+        "sécurité des objets connectés",
+        "sécurité embarquée",
+        "sécurité des micrologiciels",
+        "sécurité des véhicules",
+        "sécurité automobile",
+        "sécurité des drones",
+        "sécurité cyber-physique"
+      ],
+      "medium": [
+        "internet des objets",
+        "objets connectés",
+        "système embarqué",
+        "micrologiciel",
+        "réseau de capteurs",
+        "appareil intelligent",
+        "objet connecté"
+      ],
+      "weak": [
+        "embarqué",
+        "capteur",
+        "appareil"
+      ]
+    },
+    "ics_security": {
+      "label": "Sécurité des systèmes de contrôle industriels",
+      "strong": [
+        "système de contrôle industriel",
+        "scada",
+        "sécurité des systèmes de contrôle",
+        "sécurité des technologies opérationnelles",
+        "sécurité des automates",
+        "modbus",
+        "sécurité du réseau électrique",
+        "sécurité des réseaux intelligents"
+      ],
+      "medium": [
+        "réseau industriel",
+        "contrôle de procédé",
+        "infrastructure critique",
+        "sécurité des services publics",
+        "sécurité énergétique"
+      ],
+      "weak": [
+        "industriel",
+        "automatisation",
+        "système de contrôle"
+      ]
+    },
+    "critical_infrastructure": {
+      "label": "Sécurité des infrastructures essentielles",
+      "strong": [
+        "protection des infrastructures essentielles",
+        "sécurité des infrastructures critiques",
+        "infrastructure résiliente",
+        "résilience des infrastructures"
+      ],
+      "medium": [
+        "infrastructure critique",
+        "infrastructure essentielle",
+        "réseau électrique",
+        "système d'eau",
+        "sécurité des transports",
+        "gestion des urgences",
+        "réseau de sécurité publique"
+      ],
+      "weak": [
+        "infrastructure",
+        "résilience"
+      ]
+    },
+    "blockchain_security": {
+      "label": "Sécurité de la chaîne de blocs",
+      "strong": [
+        "sécurité de la chaîne de blocs",
+        "sécurité des contrats intelligents",
+        "vulnérabilité des contrats intelligents",
+        "sécurité des cryptomonnaies",
+        "confidentialité de la chaîne de blocs"
+      ],
+      "medium": [
+        "chaîne de blocs",
+        "blockchain",
+        "registre distribué",
+        "contrat intelligent",
+        "cryptomonnaie",
+        "bitcoin",
+        "ethereum"
+      ],
+      "weak": [
+        "registre",
+        "jeton"
+      ]
+    },
+    "identity_access": {
+      "label": "Gestion des identités et des accès",
+      "strong": [
+        "gestion des identités",
+        "contrôle d'accès",
+        "identité et accès",
+        "accès privilégié",
+        "accès basé sur les attributs",
+        "identité fédérée",
+        "authentification unique"
+      ],
+      "medium": [
+        "autorisation",
+        "justificatif",
+        "fournisseur d'identité",
+        "politique d'accès",
+        "moindre privilège"
+      ],
+      "weak": [
+        "identité",
+        "permission",
+        "rôle"
+      ]
+    },
+    "authentication": {
+      "label": "Authentification",
+      "strong": [
+        "authentification",
+        "authentification multifacteur",
+        "multifacteur",
+        "authentification biométrique",
+        "sécurité des mots de passe",
+        "sans mot de passe",
+        "authentification continue"
+      ],
+      "medium": [
+        "biométrie",
+        "mot de passe",
+        "phrase de passe",
+        "connexion",
+        "mot de passe à usage unique",
+        "captcha"
+      ],
+      "weak": [
+        "vérification",
+        "justificatif"
+      ]
+    },
+    "human_centric": {
+      "label": "Cybersécurité centrée sur l'humain",
+      "strong": [
+        "facteurs humains en sécurité",
+        "sécurité utilisable",
+        "cybersécurité centrée sur l'humain",
+        "comportement de sécurité",
+        "sécurité conviviale"
+      ],
+      "medium": [
+        "culture de sécurité",
+        "comportement des employés",
+        "perception du risque",
+        "décision de sécurité"
+      ],
+      "weak": [
+        "étude utilisateur",
+        "comportement",
+        "convivialité"
+      ]
+    },
+    "awareness_social_engineering": {
+      "label": "Sensibilisation et ingénierie sociale",
+      "strong": [
+        "ingénierie sociale",
+        "sensibilisation à la sécurité",
+        "menace interne",
+        "désinformation",
+        "mésinformation",
+        "opération d'influence",
+        "prétexte"
+      ],
+      "medium": [
+        "formation en sécurité",
+        "hygiène numérique",
+        "campagne de sensibilisation",
+        "tromperie",
+        "manipulation",
+        "fausses nouvelles"
+      ],
+      "weak": [
+        "formation",
+        "sensibilisation",
+        "persuasion"
+      ]
+    },
+    "secure_communications": {
+      "label": "Communications sécurisées",
+      "strong": [
+        "communication sécurisée",
+        "messagerie sécurisée",
+        "chiffrement de bout en bout",
+        "communication anonyme",
+        "analyse de trafic",
+        "canal caché",
+        "canal sécurisé",
+        "communication quantique"
+      ],
+      "medium": [
+        "sécurité des communications",
+        "protection des métadonnées",
+        "anonymat",
+        "réseau de mélange",
+        "tor",
+        "rvp",
+        "vpn"
+      ],
+      "weak": [
+        "communication",
+        "réseau"
+      ]
+    },
+    "governance_policy": {
+      "label": "Gouvernance et politiques de cybersécurité",
+      "strong": [
+        "politique de cybersécurité",
+        "politique cyber",
+        "gouvernance cyber",
+        "gouvernance de la sécurité",
+        "stratégie cyber",
+        "droit cyber",
+        "réglementation de la cybersécurité",
+        "cyberdiplomatie",
+        "normes cyber",
+        "souveraineté numérique"
+      ],
+      "medium": [
+        "gestion des risques",
+        "norme de sécurité",
+        "certification",
+        "audit",
+        "conformité",
+        "cadre politique",
+        "assurance cyber",
+        "économie de la sécurité"
+      ],
+      "weak": [
+        "gouvernance",
+        "politique",
+        "réglementation",
+        "droit"
+      ]
+    },
+    "emerging": {
+      "label": "Autres sujets émergents en cybersécurité",
+      "strong": [
+        "cybersécurité",
+        "cyber sécurité",
+        "cyberattaque",
+        "cyber attaque",
+        "cybermenace",
+        "cyberdéfense",
+        "cyber résilience",
+        "cyberrisque",
+        "sécurité informatique",
+        "sécurité de l'information",
+        "sécurité des systèmes d'information"
+      ],
+      "medium": [
+        "cyber",
+        "renseignement sur les menaces",
+        "vulnérabilité",
+        "violation de données",
+        "fuite de données",
+        "jour zéro",
+        "architecture de sécurité",
+        "informatique de confiance",
+        "informatique confidentielle"
+      ],
+      "weak": [
+        "sécurité",
+        "protection",
+        "confiance",
+        "résilience"
+      ]
+    }
+  },
+  "negative_context": {
+    "notes": "Expressions où « sécurité » n'a pas le sens informatique.",
+    "terms": [
+      "sécurité alimentaire",
+      "sécurité énergétique",
+      "sécurité du logement",
+      "sécurité de l'eau",
+      "sécurité d'emploi",
+      "sécurité du revenu",
+      "sécurité sociale",
+      "sécurité nationale",
+      "sécurité frontalière",
+      "sécurité humaine",
+      "sécurité sanitaire",
+      "sécurité environnementale"
+    ]
+  },
+  "positive_context_boosters": [
+    "cyber",
+    "numérique",
+    "informatique",
+    "réseau",
+    "logiciel",
+    "données",
+    "internet",
+    "en ligne",
+    "chiffrement",
+    "maliciel",
+    "attaque",
+    "menace",
+    "vulnérabilité",
+    "vie privée"
+  ],
+  "role_terms": {
+    "pi": [
+      "chercheur principal",
+      "chercheuse principale",
+      "candidat principal",
+      "responsable du projet",
+      "directeur de recherche",
+      "directrice de recherche"
+    ],
+    "co_investigator": [
+      "cochercheur",
+      "cochercheuse",
+      "candidat collaborateur",
+      "collaborateur",
+      "coinvestigateur"
+    ],
+    "partner": [
+      "partenaire",
+      "organisation partenaire",
+      "entreprise partenaire"
+    ]
+  }
+}
