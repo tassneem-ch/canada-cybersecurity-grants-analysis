@@ -1,9 +1,9 @@
 # Canadian Cybersecurity Research Funding — Analysis Report
 
-Generated: 2026-11-26 21:27 UTC
+Generated: 2026-11-27 22:52 UTC
 
-Database snapshot: **4,585 projects**, **11,970 award records**,
-**6,057 researchers**, **640 institutions**,
+Database snapshot: **4,739 projects**, **12,138 award records**,
+**6,057 researchers**, **765 institutions**,
 **38 registered sources**. Fiscal years
 1991–2027.
 
@@ -20,15 +20,15 @@ research spending.
 
 | Metric | Value |
 |---|---|
-| Projects | 4,585 |
-| Award records | 11,970 |
-| Preferred award rows used in totals | 11,376 |
+| Projects | 4,739 |
+| Award records | 12,138 |
+| Preferred award rows used in totals | 11,544 |
 | Researchers | 6,057 |
-| Institutions | 640 |
+| Institutions | 765 |
 | Partnerships | 2,239 |
 | Research centres (discovery) | 2 |
-| Preferred-award total | CAD 1,082,217,408.38 |
-| Level A total (official first-party records) | CAD 1,073,472,752.38 |
+| Preferred-award total | CAD 1,247,650,299.74 |
+| Level A total (official first-party records) | CAD 1,238,905,643.74 |
 | Level B total (derived FRQ labels) | CAD 8,744,656.00 |
 
 Level A records alone drive definitive rankings. Level B records are shown
@@ -38,10 +38,10 @@ separately and are **not** mixed into the Level A total.
 
 | Source group | Sources | Projects | Award_Records | Amount (CAD) | Share (%) |
 |---|---|---|---|---|---|
-| A | 3 | 4,163 | 11,433 | 827,066,736.02 | 76.42 |
-| E | 1 | 263 | 292 | 196,590,282.95 | 18.17 |
-| C | 1 | 81 | 81 | 49,815,733.41 | 4.60 |
-| B | 1 | 78 | 164 | 8,744,656.00 | 0.81 |
+| A | 3 | 4,163 | 11,433 | 827,066,736.02 | 66.29 |
+| E | 1 | 417 | 460 | 362,023,174.31 | 29.02 |
+| C | 1 | 81 | 81 | 49,815,733.41 | 3.99 |
+| B | 1 | 78 | 164 | 8,744,656.00 | 0.70 |
 
 Only sources with at least one collected project are shown. The full 38-source
 registry, including blocked and discovery-only sources, is in
@@ -51,12 +51,12 @@ Sources with collected awards (all evidence levels, including Level B FRQ):
 
 | Source_ID | Funder | Projects | Award_Records | Amount (CAD) | Share (%) |
 |---|---|---|---|---|---|
-| nserc | Natural Sciences and Engineering Research Council of Canada | 3,080 | 9,001 | 610,901,011.11 | 56.45 |
-| gc_grants | Government of Canada proactive disclosure - grants and contributions | 276 | 292 | 196,590,282.95 | 18.17 |
-| cihr | Canadian Institutes of Health Research | 304 | 313 | 120,684,959.11 | 11.15 |
-| sshrc | Social Sciences and Humanities Research Council of Canada | 769 | 1,553 | 95,480,765.80 | 8.82 |
-| ncc | National Cybersecurity Consortium | 81 | 81 | 49,815,733.41 | 4.60 |
-| frq | Fonds de recherche du Québec | 78 | 136 | 8,744,656.00 | 0.81 |
+| nserc | Natural Sciences and Engineering Research Council of Canada | 3,080 | 9,001 | 610,901,011.11 | 48.96 |
+| gc_grants | Government of Canada proactive disclosure - grants and contributions | 430 | 460 | 362,023,174.31 | 29.02 |
+| cihr | Canadian Institutes of Health Research | 304 | 313 | 120,684,959.11 | 9.67 |
+| sshrc | Social Sciences and Humanities Research Council of Canada | 769 | 1,553 | 95,480,765.80 | 7.65 |
+| ncc | National Cybersecurity Consortium | 81 | 81 | 49,815,733.41 | 3.99 |
+| frq | Fonds de recherche du Québec | 78 | 136 | 8,744,656.00 | 0.70 |
 
 ## 3. Funding over time
 
@@ -64,33 +64,33 @@ Fiscal years 2026 and 2027 contain only partial or forward-committed records and
 
 | Fiscal_Year | Amount (CAD) | Award_Records | Projects | Share (%) |
 |---|---|---|---|---|
-| 2018 | 46,316,916.00 | 597 | 583 | 4.31 |
-| 2019 | 91,854,592.00 | 661 | 633 | 8.56 |
-| 2020 | 109,984,294.71 | 710 | 687 | 10.25 |
-| 2021 | 66,366,709.98 | 700 | 681 | 6.18 |
-| 2022 | 79,224,161.77 | 838 | 811 | 7.38 |
-| 2023 | 139,155,838.31 | 927 | 909 | 12.96 |
-| 2024 | 149,555,530.90 | 1,015 | 957 | 13.93 |
-| 2025 | 122,004,232.22 | 928 | 875 | 11.37 |
-| 2026 | 24,077,571.21 | 40 | 40 | 2.24 |
-| 2027 | 8,237,673.54 | 25 | 25 | 0.77 |
+| 2018 | 68,364,490.77 | 643 | 629 | 5.52 |
+| 2019 | 133,074,434.70 | 662 | 635 | 10.74 |
+| 2020 | 74,173,628.39 | 732 | 710 | 5.99 |
+| 2021 | 70,850,129.88 | 717 | 699 | 5.72 |
+| 2022 | 110,801,013.64 | 869 | 834 | 8.94 |
+| 2023 | 139,618,966.86 | 939 | 914 | 11.27 |
+| 2024 | 234,170,551.56 | 1,036 | 981 | 18.90 |
+| 2025 | 147,911,370.55 | 971 | 919 | 11.94 |
+| 2026 | 19,856,788.79 | 36 | 35 | 1.60 |
+| 2027 | 10,000.00 | 1 | 1 | 0.00 |
 
 Indexed series (2000 = 100) and year-over-year growth:
 
 | Fiscal_Year | Amount (CAD) | YoY (%) | Index (2000=100) |
 |---|---|---|---|
-| 2016 | 22,656,692.96 | 15.84 | 1,064.62 |
-| 2017 | 35,667,304.00 | 57.43 | 1,675.98 |
-| 2018 | 46,316,916.00 | 29.86 | 2,176.40 |
-| 2019 | 91,854,592.00 | 98.32 | 4,316.18 |
-| 2020 | 109,984,294.71 | 19.74 | 5,168.08 |
-| 2021 | 66,366,709.98 | -39.66 | 3,118.52 |
-| 2022 | 79,224,161.77 | 19.37 | 3,722.69 |
-| 2023 | 139,155,838.31 | 75.65 | 6,538.83 |
-| 2024 | 149,555,530.90 | 7.47 | 7,027.51 |
-| 2025 | 122,004,232.22 | -18.42 | 5,732.89 |
-| 2026 | 24,077,571.21 | -80.26 | 1,131.39 |
-| 2027 | 8,237,673.54 | -65.79 | 387.08 |
+| 2016 | 22,540,092.96 | 14.18 | 1,059.14 |
+| 2017 | 38,830,990.86 | 72.28 | 1,824.64 |
+| 2018 | 68,364,490.77 | 76.06 | 3,212.40 |
+| 2019 | 133,074,434.70 | 94.65 | 6,253.07 |
+| 2020 | 74,173,628.39 | -44.26 | 3,485.37 |
+| 2021 | 70,850,129.88 | -4.48 | 3,329.20 |
+| 2022 | 110,801,013.64 | 56.39 | 5,206.46 |
+| 2023 | 139,618,966.86 | 26.01 | 6,560.59 |
+| 2024 | 234,170,551.56 | 67.72 | 11,003.50 |
+| 2025 | 147,911,370.55 | -36.84 | 6,950.25 |
+| 2026 | 19,856,788.79 | -86.58 | 933.06 |
+| 2027 | 10,000.00 | -99.95 | 0.47 |
 
 The series mixes annual expenditures (NSERC, SSHRC, CIHR payments) with total
 commitments (NCC, GC agreements, CIHR totals). It is a consistent sum of the
@@ -101,22 +101,22 @@ comparison.
 
 | Source_ID | Funder | Projects | Award_Records | Amount (CAD) | Share (%) |
 |---|---|---|---|---|---|
-| nserc | Natural Sciences and Engineering Research Council of Canada | 3,080 | 9,001 | 610,901,011.11 | 56.91 |
-| gc_grants | Government of Canada proactive disclosure - grants and contributions | 276 | 292 | 196,590,282.95 | 18.31 |
-| cihr | Canadian Institutes of Health Research | 304 | 313 | 120,684,959.11 | 11.24 |
-| sshrc | Social Sciences and Humanities Research Council of Canada | 769 | 1,553 | 95,480,765.80 | 8.89 |
-| ncc | National Cybersecurity Consortium | 81 | 81 | 49,815,733.41 | 4.64 |
+| nserc | Natural Sciences and Engineering Research Council of Canada | 3,080 | 9,001 | 610,901,011.11 | 49.31 |
+| gc_grants | Government of Canada proactive disclosure - grants and contributions | 430 | 460 | 362,023,174.31 | 29.22 |
+| cihr | Canadian Institutes of Health Research | 304 | 313 | 120,684,959.11 | 9.74 |
+| sshrc | Social Sciences and Humanities Research Council of Canada | 769 | 1,553 | 95,480,765.80 | 7.71 |
+| ncc | National Cybersecurity Consortium | 81 | 81 | 49,815,733.41 | 4.02 |
 
 FRQ (Level B, derived labels) is excluded from this Level A table and appears
 only in the all-level coverage table above.
 
 | Amount_Type | Amount (CAD) | Award_Records | Projects | Share (%) |
 |---|---|---|---|---|
-| expenditure | 610,901,011.11 | 9,001 | 3,080 | 56.91 |
-| agreement_value | 196,590,282.95 | 292 | 276 | 18.31 |
-| total_awarded | 120,684,959.11 | 313 | 304 | 11.24 |
-| payment | 95,480,765.80 | 1,553 | 769 | 8.89 |
-| committed | 49,815,733.41 | 81 | 81 | 4.64 |
+| expenditure | 610,901,011.11 | 9,001 | 3,080 | 49.31 |
+| agreement_value | 362,023,174.31 | 460 | 430 | 29.22 |
+| total_awarded | 120,684,959.11 | 313 | 304 | 9.74 |
+| payment | 95,480,765.80 | 1,553 | 769 | 7.71 |
+| committed | 49,815,733.41 | 81 | 81 | 4.02 |
 
 Annual expenditures and total commitments cannot be added as if they were the
 same measure. The amount-type table makes the composition explicit.
@@ -125,18 +125,18 @@ same measure. The amount-type table makes the composition explicit.
 
 | Category | Key | Projects | Award_Records | Amount (CAD) | Share (%) |
 |---|---|---|---|---|---|
-| Other Emerging Cybersecurity Topics | emerging | 590 | 1,204 | 342,954,114.26 | 31.95 |
-| Privacy and Data Protection | privacy_data_protection | 1,219 | 3,021 | 230,959,696.20 | 21.52 |
-| Secure Communications | secure_communications | 272 | 706 | 123,323,662.33 | 11.49 |
-| Cryptography | cryptography | 686 | 2,264 | 110,378,488.92 | 10.28 |
-| Security Awareness and Social Engineering | awareness_social_engineering | 293 | 527 | 60,212,526.47 | 5.61 |
-| Network Security | network_security | 200 | 610 | 29,132,640.26 | 2.71 |
-| Malware Detection | malware | 170 | 317 | 26,699,641.94 | 2.49 |
-| Critical Infrastructure Security | critical_infrastructure | 101 | 254 | 19,870,009.95 | 1.85 |
-| Identity and Access Management | identity_access | 139 | 364 | 19,380,954.71 | 1.81 |
-| Authentication | authentication | 148 | 365 | 17,387,167.00 | 1.62 |
-| Internet of Things Security | iot_security | 98 | 297 | 16,473,523.40 | 1.53 |
-| Software and Application Security | software_app_security | 103 | 289 | 15,078,787.33 | 1.40 |
+| Other Emerging Cybersecurity Topics | emerging | 668 | 1,294 | 440,670,234.82 | 35.57 |
+| Privacy and Data Protection | privacy_data_protection | 1,236 | 3,040 | 236,734,286.45 | 19.11 |
+| Secure Communications | secure_communications | 275 | 709 | 125,225,488.33 | 10.11 |
+| Cryptography | cryptography | 689 | 2,267 | 110,778,885.20 | 8.94 |
+| Security Awareness and Social Engineering | awareness_social_engineering | 296 | 530 | 60,574,081.47 | 4.89 |
+| Artificial Intelligence and Cybersecurity | ai_cybersecurity | 72 | 134 | 36,437,295.50 | 2.94 |
+| Cybercrime | cybercrime | 167 | 303 | 30,416,584.00 | 2.46 |
+| Network Security | network_security | 202 | 612 | 28,092,015.33 | 2.27 |
+| Malware Detection | malware | 169 | 316 | 26,469,141.94 | 2.14 |
+| Identity and Access Management | identity_access | 139 | 364 | 19,380,954.71 | 1.56 |
+| Critical Infrastructure Security | critical_infrastructure | 99 | 252 | 19,273,749.95 | 1.56 |
+| Software and Application Security | software_app_security | 108 | 294 | 17,903,330.33 | 1.45 |
 
 `emerging` is a residual bucket for projects that match cybersecurity language
 but not a specific sub-category; it should not be read as a technology area.
@@ -147,30 +147,30 @@ Category totals over time are exported to `reports/analysis/category_trends.csv`
 
 | Institution | Province | Type | Projects | Award_Records | Amount (CAD) | Share (%) |
 |---|---|---|---|---|---|---|
-| University of Waterloo | Ontario | university | 446 | 1,348 | 140,797,296.71 | 13.26 |
-| University of Toronto | Ontario | university | 410 | 938 | 88,795,861.43 | 8.36 |
-| Concordia University | Quebec | university | 133 | 377 | 75,706,183.00 | 7.13 |
-| University of Ottawa | Ontario | university | 241 | 643 | 50,280,694.50 | 4.73 |
-| Mastercard Technologies Canada ULC | Unknown | company | 1 | 1 | 49,000,000.00 | 4.61 |
-| PUC DISTRIBUTION INC. | Unknown | company | 5 | 5 | 48,073,660.00 | 4.53 |
-| University of British Columbia | British Columbia | university | 279 | 622 | 47,243,715.39 | 4.45 |
-| Dalhousie University | Nova Scotia | university | 103 | 267 | 36,554,299.50 | 3.44 |
-| Université de Montréal | Quebec | university | 98 | 287 | 36,481,476.83 | 3.44 |
-| University of Calgary | Alberta | university | 185 | 579 | 33,102,780.15 | 3.12 |
-| McGill University | Quebec | university | 147 | 358 | 28,446,839.82 | 2.68 |
-| Polytechnique Montréal | Quebec | university | 95 | 281 | 24,925,855.50 | 2.35 |
-| Carleton University | Ontario | university | 171 | 535 | 24,603,823.33 | 2.32 |
-| Queen's University | Ontario | university | 123 | 323 | 22,600,856.67 | 2.13 |
-| Simon Fraser University | British Columbia | university | 121 | 327 | 19,761,168.99 | 1.86 |
+| University of Waterloo | Ontario | university | 449 | 1,351 | 141,124,046.71 | 11.50 |
+| University of Toronto | Ontario | university | 412 | 940 | 88,829,970.93 | 7.24 |
+| Concordia University | Quebec | university | 134 | 378 | 75,971,183.00 | 6.19 |
+| University of Ottawa | Ontario | university | 244 | 646 | 52,501,784.00 | 4.28 |
+| Mastercard Technologies Canada ULC | British Columbia | company | 1 | 1 | 49,000,000.00 | 3.99 |
+| University of British Columbia | British Columbia | university | 279 | 622 | 47,243,715.39 | 3.85 |
+| PUC DISTRIBUTION INC. | Ontario | company | 5 | 5 | 45,105,382.00 | 3.68 |
+| Nokia Canada Inc. | Ontario | company | 1 | 1 | 40,000,000.00 | 3.26 |
+| Dalhousie University | Nova Scotia | university | 103 | 267 | 36,554,299.50 | 2.98 |
+| Université de Montréal | Quebec | university | 98 | 287 | 36,481,476.83 | 2.97 |
+| University of Calgary | Alberta | university | 185 | 579 | 33,102,780.15 | 2.70 |
+| McGill University | Quebec | university | 148 | 359 | 28,504,139.82 | 2.32 |
+| Canadian Institute for Advanced Research | Ontario | research_centre | 1 | 1 | 27,000,000.00 | 2.20 |
+| Polytechnique Montréal | Quebec | university | 95 | 281 | 24,855,855.50 | 2.03 |
+| Carleton University | Ontario | university | 172 | 536 | 24,738,947.83 | 2.02 |
 
-Institution concentration across 391 funded institutions:
+Institution concentration across 516 funded institutions:
 
 | Metric | Value |
 |---|---|
-| Total attributed | CAD 1,061,906,432.36 |
-| HHI (0–1) | 0.0463 |
-| Gini (0 = equal) | 0.9032 |
-| Top-10 share | 57.07% |
+| Total attributed | CAD 1,227,339,323.70 |
+| HHI (0–1) | 0.0367 |
+| Gini (0 = equal) | 0.9000 |
+| Top-10 share | 49.93% |
 
 Multi-institution projects split their amount equally across linked
 institutions, so institution totals are additive with the overall total.
@@ -179,19 +179,20 @@ institutions, so institution totals are additive with the overall total.
 
 | Province | Amount (CAD) | Award_Records | Projects | Share (%) |
 |---|---|---|---|---|
-| Ontario | 439,316,895.72 | 5,724 | 2,109 | 41.37 |
-| Quebec | 222,786,831.49 | 2,183 | 823 | 20.98 |
-| Unknown | 178,933,530.76 | 277 | 232 | 16.85 |
-| British Columbia | 86,404,075.38 | 1,317 | 544 | 8.14 |
-| Alberta | 57,786,410.82 | 917 | 327 | 5.44 |
-| Nova Scotia | 39,070,545.50 | 342 | 132 | 3.68 |
-| New Brunswick | 11,564,914.17 | 195 | 76 | 1.09 |
-| Manitoba | 8,834,695.12 | 264 | 81 | 0.83 |
-| Saskatchewan | 8,082,052.11 | 203 | 78 | 0.76 |
-| Newfoundland and Labrador | 4,822,447.01 | 132 | 44 | 0.45 |
-| Outside Canada | 2,747,388.28 | 117 | 49 | 0.26 |
-| Other / unrecognised | 1,206,135.00 | 47 | 22 | 0.11 |
-| Prince Edward Island | 350,511.00 | 18 | 5 | 0.03 |
+| Ontario | 619,082,770.12 | 5,930 | 2,274 | 50.44 |
+| Quebec | 256,986,092.13 | 2,262 | 888 | 20.94 |
+| British Columbia | 143,476,515.08 | 1,404 | 582 | 11.69 |
+| Alberta | 70,854,730.32 | 964 | 358 | 5.77 |
+| Nova Scotia | 41,232,585.15 | 347 | 137 | 3.36 |
+| Outside Canada | 26,341,144.53 | 136 | 66 | 2.15 |
+| Unknown | 24,627,316.96 | 47 | 39 | 2.01 |
+| New Brunswick | 18,627,830.17 | 217 | 98 | 1.52 |
+| Manitoba | 9,435,038.12 | 267 | 83 | 0.77 |
+| Saskatchewan | 8,707,996.61 | 223 | 81 | 0.71 |
+| Newfoundland and Labrador | 5,376,802.51 | 147 | 52 | 0.44 |
+| Prince Edward Island | 1,382,367.00 | 23 | 10 | 0.11 |
+| Other / unrecognised | 1,206,135.00 | 47 | 22 | 0.10 |
+| Northwest Territories | 2,000.00 | 1 | 1 | 0.00 |
 
 Province labels are canonicalised (`ON` → Ontario, `Qu?bec` → Quebec).
 Institutions outside Canada are grouped as **Outside Canada**; values that
@@ -203,9 +204,9 @@ Province concentration across displayed groups:
 
 | Metric | Value |
 |---|---|
-| HHI (0–1) | 0.2548 |
-| Gini (0 = equal) | 0.6984 |
-| Top-3 share | 79.20% |
+| HHI (0–1) | 0.3176 |
+| Gini (0 = equal) | 0.7460 |
+| Top-3 share | 83.07% |
 
 ## 8. Researchers
 
@@ -213,10 +214,10 @@ Province concentration across displayed groups:
 |---|---|---|---|---|
 | Dean, Charmaine | University of Waterloo | 2 | 30,016,556.50 | 18.71 |
 | Barker, Andrew | University of Waterloo | 1 | 18,033,146.50 | 11.24 |
-| Evans, Tim | Concordia University | 1 | 13,071,606.88 | 8.15 |
 | Bérubé, Dominique | Concordia University | 1 | 13,071,606.88 | 8.15 |
-| Diamantoudi, Effrosyni | Concordia University | 1 | 13,071,606.88 | 8.15 |
+| Evans, Tim | Concordia University | 1 | 13,071,606.88 | 8.15 |
 | Concordia University | Concordia University | 1 | 13,071,606.88 | 8.15 |
+| Diamantoudi, Effrosyni | Concordia University | 1 | 13,071,606.88 | 8.15 |
 | Forrest, Tracey | University of Waterloo | 1 | 9,207,594.00 | 5.74 |
 | Université de Montréal | Université de Montréal | 4 | 6,053,612.00 | 3.77 |
 | Lyon, David | Queen's University | 10 | 4,887,197.00 | 3.05 |
@@ -245,27 +246,27 @@ Top institution collaboration pairs:
 | Institution_A | Institution_B | Projects | Amount (CAD) |
 |---|---|---|---|
 | Toronto Metropolitan University | University of Toronto | 16 | 5,735,667.03 |
-| University of Regina | University of Calgary | 2 | 217,540.00 |
 | Toronto Metropolitan University | McMaster University | 2 | 245,250.00 |
+| University of Regina | University of Calgary | 2 | 217,540.00 |
 | Concordia University | McGill University | 2 | 240,347.50 |
-| McGill University | Université de Montréal | 2 | 71,271.50 |
 | Dalhousie University | University of Ottawa | 2 | 269,257.50 |
 | Université de Sherbrooke | Polytechnique Montréal | 2 | 260,874.00 |
+| McGill University | Université de Montréal | 2 | 71,271.50 |
 | Toronto Metropolitan University | University of Ottawa | 2 | 110,560.00 |
-| Dalhousie University | York University | 1 | 82,500.00 |
 | Saint Mary's University | University of Manitoba | 1 | 38,250.00 |
+| University of Lethbridge | University of Waterloo | 1 | 42,500.00 |
 
 ## 10. Data quality
 
 | Field | Total | Missing | Missing (%) |
 |---|---|---|---|
-| Project title missing | 4,585 | 0 | 0.00 |
-| Project start date missing | 4,585 | 3,940 | 85.93 |
-| Project has no institution link | 4,585 | 32 | 0.70 |
-| Project has no researcher link | 4,585 | 344 | 7.50 |
-| Award amount missing | 11,970 | 0 | 0.00 |
-| Award fiscal year missing | 11,970 | 0 | 0.00 |
-| Award grant identifier missing | 11,970 | 866 | 7.23 |
+| Project title missing | 4,739 | 0 | 0.00 |
+| Project start date missing | 4,739 | 3,933 | 82.99 |
+| Project has no institution link | 4,739 | 32 | 0.68 |
+| Project has no researcher link | 4,739 | 498 | 10.51 |
+| Award amount missing | 12,138 | 0 | 0.00 |
+| Award fiscal year missing | 12,138 | 0 | 0.00 |
+| Award grant identifier missing | 12,138 | 866 | 7.13 |
 | Researcher ORCID missing | 6,057 | 5,937 | 98.02 |
 
 Key gaps:

@@ -14,30 +14,58 @@ All notable changes are documented here. The format follows
   helpers.
 - `analysis/narrative.py` and the `python main.py analysis` command, which
   regenerate `reports/ANALYSIS_REPORT.md` and `reports/analysis/*.csv`.
+- `python main.py gc-bulk`: streams the full 2.4 GB federal proactive-disclosure
+  CSV (about 1.38 million rows), filters cyber agreements locally and collapses
+  amendments to the latest amendment number. Cached and resumable; the default
+  search mode remains for quick incremental runs.
+- Aho-Corasick prefilter (`pyahocorasick`) over a **curated cyber-specific
+  anchor list** for the bulk CSV. Generic taxonomy terms (`securite`,
+  `identity`, `data`, `awareness`, `misinformation`) are not sufficient;
+  throughput is about 7,000 rows/s.
 - `notebooks/01_coverage_and_quality.ipynb` and
   `notebooks/02_funding_trends.ipynb`.
 - Province canonicalisation (`ON` → Ontario, `Qu?bec` → Quebec) and grouping of
   non-Canadian institutions as *Outside Canada*.
 - 29 new tests covering metrics, queries and report generation.
 
+### Fixed
+
+- An initial broad bulk run was rolled back after a false-positive audit: it
+  included boating-safety, pride-event and misinformation grants because
+  generic taxonomy terms scored as cyber-relevant. The loader now requires a
+  curated cyber anchor before the full classifier runs.
+- Bulk relevance requires a **core cyber anchor in the title**. Numeric or
+  placeholder titles are recovered only for a very confident core-technical
+  classification. Ambiguous anchors (`cipher`, `trojan horse`, `exploit`,
+  `payload`, `supply chain security`) are excluded from title matching. This
+  removed physical access-control infrastructure, identity-strategy,
+  women's-program, police-training, drug-discovery and oilseed grants.
+- Bulk download uses resumable 32 MB range requests, retries each chunk, and
+  validates against the server's `Content-Range` total. Connection resets and
+  DNS blips no longer restart the transfer, and a partial file is never
+  mistaken for a complete one.
 ### Changed
 
-- Level A/B totals now follow project verification levels, matching the
-  published workbook exactly (Level A CAD 1,073,472,752.38; Level B
-  CAD 8,744,656.00).
+- Level A/B totals follow project verification levels and were refreshed after
+  the federal bulk load: Level A CAD 1,238,905,643.74; Level B
+  CAD 8,744,656.00.
 - Coverage tables include all evidence levels by default so collected amounts
   are visible; Level A-only views are opt-in.
 
 ### Data snapshot
 
-- OpenAlex enrichment ran successfully with a personal API key: 600 Canadian
-  cybersecurity works, 1,477 unique authors and **119 existing researchers**
-  enriched with ORCID/profile data. ORCID coverage rose from **18 to 120**
-  researchers.
-- Funding totals are unchanged: 4,585 projects, 11,970 award records,
-  CAD 1,082,217,408.38 preferred total.
-- Dedup, validation, audit reports, the ten-sheet workbook, the source
-  inventory and the analysis report were regenerated.
+- Projects **4,739**; award records **12,138**; researchers **6,057**;
+  institutions **765**; partnerships **2,239**; raw source records **23,046**.
+- Preferred-award total **CAD 1,247,650,299.74** (Level A CAD 1,238,905,643.74;
+  Level B CAD 8,744,656.00). Fiscal years 1991–2027.
+- Federal proactive disclosure after the bulk load: **417 projects / 460 award
+  records / CAD 362,023,174**, up from 263 / 292 / CAD 196,590,283.
+- OpenAlex enrichment: 600 Canadian cybersecurity works, 1,477 authors and
+  **119 existing researchers** enriched; ORCID coverage **120**.
+- Dedup merged **827 projects** and **40 researchers**; 972 project pairs and
+  939 researcher pairs remain for review.
+- Audit reports, the ten-sheet workbook, the source inventory and the analysis
+  report were regenerated.
 
 ## [0.1.0] — 2026-11-26
 

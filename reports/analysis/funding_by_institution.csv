@@ -1,324 +1,425 @@
 ﻿Institution,Province,Country,Type,Amount_CAD,Award_Records,Projects,Share_Pct
-University of Waterloo,Ontario,Canada,university,140797296.71,1348,446,13.26
-University of Toronto,Ontario,Canada,university,88795861.43,938,410,8.36
-Concordia University,Quebec,Canada,university,75706183.0,377,133,7.13
-University of Ottawa,Ontario,Canada,university,50280694.5,643,241,4.73
-Mastercard Technologies Canada ULC,Unknown,Canada,company,49000000.0,1,1,4.61
-PUC DISTRIBUTION INC.,Unknown,Canada,company,48073660.0,5,5,4.53
-University of British Columbia,British Columbia,Canada,university,47243715.39,622,279,4.45
-Dalhousie University,Nova Scotia,Canada,university,36554299.5,267,103,3.44
-Université de Montréal,Quebec,Canada,university,36481476.83,287,98,3.44
-University of Calgary,Alberta,Canada,university,33102780.15,579,185,3.12
-McGill University,Quebec,Canada,university,28446839.82,358,147,2.68
-Polytechnique Montréal,Quebec,Canada,university,24925855.5,281,95,2.35
-Carleton University,Ontario,Canada,university,24603823.33,535,171,2.32
-Queen's University,Ontario,Canada,university,22600856.67,323,123,2.13
-Simon Fraser University,British Columbia,Canada,university,19761168.99,327,121,1.86
-McMaster University,Ontario,Canada,university,19243470.44,263,100,1.81
-University of Alberta,Alberta,Canada,university,17750797.67,267,109,1.67
-Western University,Ontario,Canada,university,15971256.76,252,91,1.5
-Toronto Metropolitan University,Ontario,Canada,university,15722467.03,298,112,1.48
-"In-Sec-M, Security Research and Innovation",Unknown,Canada,company,15064100.0,14,12,1.42
-University of Victoria,British Columbia,Canada,university,13621983.0,320,109,1.28
-Institut national de la recherche scientifique,Quebec,Canada,university,11560801.0,68,39,1.09
-École de technologie supérieure,Quebec,Canada,university,11277997.0,155,62,1.06
-Université Laval,Quebec,Canada,university,11066781.33,182,66,1.04
-York University,Ontario,Canada,university,9630904.66,247,94,0.91
-University of New Brunswick,New Brunswick,Canada,university,8398649.17,127,51,0.79
-University of Manitoba,Manitoba,Canada,university,7446547.12,181,58,0.7
-Université de Sherbrooke,Quebec,Canada,university,6035746.67,124,44,0.57
-University of Guelph,Ontario,Canada,university,5940133.66,160,57,0.56
-University of Ontario Institute of Technology,Ontario,Canada,university,5258689.37,191,67,0.5
-University of Saskatchewan,Saskatchewan,Canada,university,5002854.11,106,44,0.47
-Internet Society,Unknown,Canada,company,5000000.0,1,1,0.47
-Memorial University of Newfoundland,Newfoundland and Labrador,Canada,university,4822447.01,132,44,0.45
-International Atomic Energy Agency Nuclear Security Fund,Unknown,Canada,other,4654501.0,1,1,0.44
-University of Windsor,Ontario,Canada,university,4412020.5,143,48,0.42
-ENFOCOM International Corporation,Alberta,Canada,company,4000000.0,3,3,0.38
-Université du Québec à Montréal,Quebec,Canada,university,3856615.0,103,35,0.36
-ISARA Corporation,Ontario,Canada,university,3517718.0,6,6,0.33
-Sapper Labs Group Inc.,Unknown,Canada,company,3500000.0,1,1,0.33
-"Think On, Inc.",Unknown,Canada,company,3300000.0,3,2,0.31
-University of Regina,Saskatchewan,Canada,university,2779198.0,91,30,0.26
-Grantee,Outside Canada,Canada,university,2508888.28,115,47,0.24
-UNDP - United Nations Development Programme,Unknown,Canada,company,2500000.0,1,1,0.24
-Protexxa Inc.,Ontario,Canada,company,2476280.0,3,3,0.23
-Otekha Health Corporation,Ontario,Canada,company,2384650.0,1,1,0.22
-Brock University,Ontario,Canada,university,2376158.0,44,22,0.22
-Durham College of Applied Arts and Technology,Ontario,Canada,university,2160913.9,9,3,0.2
-Université du Québec à Chicoutimi,Quebec,Canada,university,2139852.5,26,11,0.2
-Collège La Cité,Ontario,Canada,university,2120913.9,8,2,0.2
-British Columbia Institute of Technology,British Columbia,Canada,university,2065000.0,11,6,0.19
-Ottawa Hospital Research Institute,Ontario,Canada,Hospital,1976905.0,7,7,0.19
-Cégep de Trois-Rivières,Quebec,Canada,university,1949960.0,33,24,0.18
-Willowglen Systems Inc.,Unknown,Canada,company,1946000.0,1,1,0.18
-Young Women's Christian Association of Halifax (YWCA Halifax),Unknown,Canada,company,1869475.65,1,1,0.18
-U.N. Institute for Disarmament,Unknown,Canada,company,1725624.93,1,1,0.16
-Université de Moncton,New Brunswick,Canada,university,1665208.0,31,13,0.16
-Conestoga College Institute of Technology and Advanced Learning,Ontario,Canada,university,1629421.0,8,2,0.15
-Université du Québec en Outaouais,Quebec,Canada,university,1608225.0,51,15,0.15
-Lakehead University,Ontario,Canada,university,1531719.0,69,21,0.14
-Wilfrid Laurier University,Ontario,Canada,university,1513729.33,61,24,0.14
-WITNESS,Unknown,Canada,company,1500197.0,1,1,0.14
-President and Fellows of Middlebury College,Unknown,Canada,university,1471086.0,1,1,0.14
-Durham College,Ontario,Canada,university,1464984.0,9,3,0.14
-CIO STRATEGY COUNCIL,Unknown,Canada,other,1458939.0,2,1,0.14
-Mohawk College of Applied Arts and Technology,Ontario,Canada,university,1385944.0,7,5,0.13
-Saint Mary's University,Nova Scotia,Canada,university,1378443.0,36,14,0.13
-Trent University,Ontario,Canada,university,1279162.0,11,6,0.12
-B.C. Centre for Disease Control (Vancouver),British Columbia,Canada,Provincial Government,1275000.0,2,2,0.12
-THE CITY OF LETHBRIDGE,Unknown,Canada,government,1224750.0,3,2,0.12
-KDM Analytics Inc.,Unknown,Canada,company,1200000.0,2,2,0.11
-Quantized Technologies Inc.,Alberta,Canada,company,1060000.0,2,2,0.1
-Conestoga College Institute of Technology & Advanced Learning,Ontario,Canada,university,1040000.0,7,2,0.1
-Oxford Information Labs Limited,Unknown,Canada,company,1029361.54,1,1,0.1
-New Brunswick Community College,New Brunswick,Canada,university,1024265.0,5,2,0.1
-Seneca College of Applied Arts and Technology,Ontario,Canada,university,1005797.0,10,7,0.09
-Quantum Algorithms Institute,British Columbia,Canada,research_centre,1000000.0,1,1,0.09
-Portage CyberTech Inc.,Quebec,Canada,company,1000000.0,1,1,0.09
-La Cité collégiale,Ontario,Canada,university,1000000.0,6,1,0.09
-Palitronica Inc.,Unknown,Canada,company,1000000.0,1,1,0.09
-Protexxa Inc. Aurora,Ontario,Canada,company,1000000.0,1,1,0.09
-Trustcore Technologies inc.,Unknown,Canada,company,1000000.0,3,3,0.09
-Deloitte,Unknown,Canada,company,1000000.0,1,1,0.09
-Collège Ahuntsic,Quebec,Canada,university,1000000.0,5,1,0.09
-D3 Security Management Systems Inc.,Unknown,Canada,company,999000.0,1,1,0.09
-U.S. Civilian Research and Development Foundation,Unknown,Canada,company,996694.0,1,1,0.09
-Youth Association for Academic Athletics and Character Education (YAAACE),Unknown,Canada,company,954353.0,1,1,0.09
-Cégep Edouard-Montpetit,Quebec,Canada,university,931141.84,4,1,0.09
-Field Effect Software,Unknown,Canada,company,900000.0,1,1,0.08
-Université du Québec à Trois-Rivières,Quebec,Canada,university,899534.0,41,14,0.08
-Canadian Internet Registration Authority,Unknown,Canada,company,897224.0,2,1,0.08
-Ontario Tech University,Ontario,Canada,university,823366.0,9,4,0.08
-University of Lethbridge,Alberta,Canada,university,791176.0,36,10,0.07
-University of Winnipeg,Manitoba,Canada,university,757000.0,47,10,0.07
-www.TrustScience.com Inc.,Unknown,Canada,company,750000.0,1,1,0.07
-QEYnet Inc.,Unknown,Canada,company,749888.0,2,2,0.07
-Canadian Cyber Threat Exchange,Unknown,Canada,company,738380.0,1,1,0.07
-Les 3 sex*,Unknown,Canada,company,730163.0,1,1,0.07
-Solana Networks Inc.,Unknown,Canada,company,681044.0,1,1,0.06
-Lambton College of Applied Arts and Technology,Ontario,Canada,university,645000.0,8,6,0.06
-Centre de recherche informatique de Montréal,Quebec,Canada,university,628500.0,25,4,0.06
-Koat.ai Incorporated,Alberta,Canada,company,625000.0,1,1,0.06
-MediaSmarts / HabiloMedias,Unknown,Canada,company,621480.0,1,1,0.06
-Royal Roads University,British Columbia,Canada,university,611546.0,10,4,0.06
-QUANTUM eMOTION CORP.,Unknown,Canada,company,600000.0,1,1,0.06
-SHIELD Crypto Systems Inc.,Unknown,Canada,company,600000.0,4,3,0.06
-Rainbow Railroad,Unknown,Canada,company,589015.0,1,1,0.06
-Efficient Protection Inc.,Unknown,Canada,company,580000.0,2,2,0.05
+University of Waterloo,Ontario,Canada,university,141124046.71,1351,449,11.5
+University of Toronto,Ontario,Canada,university,88829970.93,940,412,7.24
+Concordia University,Quebec,Canada,university,75971183.0,378,134,6.19
+University of Ottawa,Ontario,Canada,university,52501784.0,646,244,4.28
+Mastercard Technologies Canada ULC,British Columbia,Canada,company,49000000.0,1,1,3.99
+University of British Columbia,British Columbia,Canada,university,47243715.39,622,279,3.85
+PUC DISTRIBUTION INC.,Ontario,Canada,company,45105382.0,5,5,3.68
+Nokia Canada Inc.,Ontario,Canada,company,40000000.0,1,1,3.26
+Dalhousie University,Nova Scotia,Canada,university,36554299.5,267,103,2.98
+Université de Montréal,Quebec,Canada,university,36481476.83,287,98,2.97
+University of Calgary,Alberta,Canada,university,33102780.15,579,185,2.7
+McGill University,Quebec,Canada,university,28504139.82,359,148,2.32
+Canadian Institute for Advanced Research,Ontario,Canada,research_centre,27000000.0,1,1,2.2
+Polytechnique Montréal,Quebec,Canada,university,24855855.5,281,95,2.03
+Carleton University,Ontario,Canada,university,24738947.83,536,172,2.02
+Queen's University,Ontario,Canada,university,22600856.67,323,123,1.84
+"In-Sec-M, Security Research and Innovation",Quebec,Canada,company,21434100.0,15,12,1.75
+Simon Fraser University,British Columbia,Canada,university,19761168.99,327,121,1.61
+McMaster University,Ontario,Canada,university,19243470.44,263,100,1.57
+University of Alberta,Alberta,Canada,university,17750797.67,267,109,1.45
+Western University,Ontario,Canada,university,16276067.26,254,93,1.33
+Toronto Metropolitan University,Ontario,Canada,university,15722467.03,298,112,1.28
+University of Victoria,British Columbia,Canada,university,13634912.38,322,111,1.11
+Institut national de la recherche scientifique,Quebec,Canada,university,11560801.0,68,39,0.94
+École de technologie supérieure,Quebec,Canada,university,11277997.0,155,62,0.92
+Université Laval,Quebec,Canada,university,11066781.33,182,66,0.9
+ISARA Corporation,Ontario,Canada,university,10973718.0,8,8,0.89
+UNODC - United Nations Office on Drugs and Crime,Outside Canada,AT,other,10270950.51,3,3,0.84
+York University,Ontario,Canada,university,9824654.66,250,96,0.8
+University of New Brunswick,New Brunswick,Canada,university,8818649.17,129,53,0.72
+University of Manitoba,Manitoba,Canada,university,7446547.12,181,58,0.61
+Edmonton Regional Airports Authority,Alberta,Canada,other,6500000.0,1,1,0.53
+Université de Sherbrooke,Quebec,Canada,university,6450489.92,126,46,0.53
+University of Guelph,Ontario,Canada,university,5972083.66,161,58,0.49
+International Atomic Energy Agency Nuclear Security Fund,Unknown,Canada,other,5966821.0,2,2,0.49
+University of Ontario Institute of Technology,Ontario,Canada,university,5258689.37,191,67,0.43
+Internet Society,Unknown,Canada,company,5000000.0,1,1,0.41
+University of Saskatchewan,Saskatchewan,Canada,university,4998691.61,106,44,0.41
+Memorial University of Newfoundland,Newfoundland and Labrador,Canada,university,4822447.01,132,44,0.39
+Joint Economic Development Initiative Inc.,New Brunswick,Canada,company,4526825.0,1,1,0.37
+Qorsa Corp.,Ontario,Canada,other,4500000.0,1,1,0.37
+University of Windsor,Ontario,Canada,university,4492032.5,144,48,0.37
+BlackBerry Limited,Ontario,Canada,other,4155380.16,1,1,0.34
+ENFOCOM International Corporation,Alberta,Canada,company,4000000.0,3,3,0.33
+Université du Québec à Montréal,Quebec,Canada,university,3856615.0,103,35,0.31
+International Criminal Police Organization,Outside Canada,FR,other,3671015.86,1,1,0.3
+Sapper Labs Group Inc.,Ontario,Canada,company,3500000.0,1,1,0.29
+"Think On, Inc.",Ontario,Canada,company,3300000.0,3,2,0.27
+Magnet Forensics Inc.,Ontario,Canada,company,3000000.0,2,2,0.24
+D3 Security Management Systems Inc.,British Columbia,Canada,company,2999000.0,2,2,0.24
+(A.C.C.E.S) Accessible Community Counselling and Employment Services,Ontario,Canada,other,2959004.04,2,2,0.24
+OAS - Organization of American States,Outside Canada,US,other,2815936.86,1,1,0.23
+University of Regina,Saskatchewan,Canada,university,2787948.0,92,31,0.23
+Wisedocs Inc,Ontario,Canada,other,2521543.0,1,1,0.21
+Grantee,Outside Canada,Canada,university,2508888.28,115,47,0.2
+UNDP - United Nations Development Programme,Unknown,Canada,company,2500000.0,1,1,0.2
+Protexxa Inc.,Ontario,Canada,company,2476280.0,3,3,0.2
+Otekha Health Corporation,Ontario,Canada,company,2384650.0,1,1,0.19
+Brock University,Ontario,Canada,university,2376158.0,44,22,0.19
+QEYnet Inc.,Ontario,Canada,company,2212368.88,4,3,0.18
+Durham College of Applied Arts and Technology,Ontario,Canada,university,2160913.9,9,3,0.18
+Université du Québec à Chicoutimi,Quebec,Canada,university,2139852.5,26,11,0.17
+Collège La Cité,Ontario,Canada,university,2120913.9,8,2,0.17
+British Columbia Institute of Technology,British Columbia,Canada,university,2065000.0,11,6,0.17
+Information Technology Association of Canada,Ontario,Canada,other,1980358.0,1,1,0.16
+Ottawa Hospital Research Institute,Ontario,Canada,Hospital,1976905.0,7,7,0.16
+Young Women's Christian Association of Halifax (YWCA Halifax),Nova Scotia,Canada,company,1957443.65,1,1,0.16
+Cégep de Trois-Rivières,Quebec,Canada,university,1949960.0,33,24,0.16
+Willowglen Systems Inc.,Alberta,Canada,company,1946000.0,1,1,0.16
+Chatham House The Royal Institute of Internationa,Outside Canada,GB,research_centre,1792535.23,2,2,0.15
+U.N. Institute for Disarmament,Unknown,Canada,company,1725624.93,1,1,0.14
+Université de Moncton,New Brunswick,Canada,university,1665208.0,31,13,0.14
+Conestoga College Institute of Technology and Advanced Learning,Ontario,Canada,university,1629421.0,8,2,0.13
+Université du Québec en Outaouais,Quebec,Canada,university,1608225.0,51,15,0.13
+Lakehead University,Ontario,Canada,university,1531719.0,69,21,0.12
+Wilfrid Laurier University,Ontario,Canada,university,1513729.33,61,24,0.12
+WITNESS,Unknown,Canada,company,1500197.0,1,1,0.12
+Flashfood Inc,Ontario,Canada,other,1500000.0,2,2,0.12
+Cyber Catalyst,Ontario,Canada,other,1500000.0,1,1,0.12
+The Trustees of Purdue University,Outside Canada,US,university,1493603.0,1,1,0.12
+President and Fellows of Middlebury College,Unknown,Canada,university,1471086.0,1,1,0.12
+Durham College,Ontario,Canada,university,1464984.0,9,3,0.12
+CIO STRATEGY COUNCIL,Ontario,Canada,other,1458939.0,2,1,0.12
+Immigrant Services Society of BC (ISSofBC),British Columbia,Canada,other,1444042.32,1,1,0.12
+Mohawk College of Applied Arts and Technology,Ontario,Canada,university,1385944.0,7,5,0.11
+Saint Mary's University,Nova Scotia,Canada,university,1378443.0,36,14,0.11
+Nokiiwin Tribal Council,Ontario,Canada,other,1317215.0,1,1,0.11
+Trent University,Ontario,Canada,university,1279162.0,11,6,0.1
+B.C. Centre for Disease Control (Vancouver),British Columbia,Canada,Provincial Government,1275000.0,2,2,0.1
+THE CITY OF LETHBRIDGE,Alberta,Canada,government,1224750.0,3,2,0.1
+U.S. Civilian Researchand Development Foundation,Outside Canada,US,research_centre,1202228.0,1,1,0.1
+Coding for Veterans,Ontario,Canada,other,1200000.0,1,1,0.1
+KDM Analytics Inc.,Ontario,Canada,company,1200000.0,2,2,0.1
+evolutionQ Inc.,Ontario,Canada,company,1191530.5,4,4,0.1
+Kelvin Zero Inc.,Quebec,Canada,company,1190000.0,2,1,0.1
+Perceiv Research inc.,Quebec,Canada,company,1190000.0,2,1,0.1
+Quantized Technologies Inc.,Alberta,Canada,company,1060000.0,2,2,0.09
+Conestoga College Institute of Technology & Advanced Learning,Ontario,Canada,university,1040000.0,7,2,0.08
+Oxford Information Labs Limited,Unknown,Canada,company,1029361.54,1,1,0.08
+New Brunswick Community College,New Brunswick,Canada,university,1024265.0,5,2,0.08
+Seneca College of Applied Arts and Technology,Ontario,Canada,university,1005797.0,10,7,0.08
+Quantum Algorithms Institute,British Columbia,Canada,research_centre,1000000.0,1,1,0.08
+Trustcore Technologies inc.,Quebec,Canada,company,1000000.0,3,3,0.08
+Palitronica Inc.,Unknown,Canada,company,1000000.0,1,1,0.08
+Collège Ahuntsic,Quebec,Canada,university,1000000.0,5,1,0.08
+Portage CyberTech Inc.,Quebec,Canada,company,1000000.0,1,1,0.08
+Deloitte,Unknown,Canada,company,1000000.0,1,1,0.08
+Protexxa Inc. Aurora,Ontario,Canada,company,1000000.0,1,1,0.08
+La Cité collégiale,Ontario,Canada,university,1000000.0,6,1,0.08
+9374-0587 Quebec Inc.,Quebec,Canada,company,1000000.0,1,1,0.08
+U.S. Civilian Research and Development Foundation,Unknown,Canada,company,996694.0,1,1,0.08
+Youth Association for Academic Athletics and Character Education (YAAACE),Ontario,Canada,company,954353.0,1,1,0.08
+Cégep Edouard-Montpetit,Quebec,Canada,university,931141.84,4,1,0.08
+HENRY L. STIMSON CENTER,Outside Canada,US,other,907351.24,1,1,0.07
+CCX Technologies Inc.,Ontario,Canada,company,906932.0,4,4,0.07
+Field Effect Software,Unknown,Canada,company,900000.0,1,1,0.07
+Université du Québec à Trois-Rivières,Quebec,Canada,university,899534.0,41,14,0.07
+Canadian Internet Registration Authority,Ontario,Canada,company,897224.0,2,1,0.07
+"Community Legal Information Association of PEI, Inc.",Prince Edward Island,Canada,company,834924.0,2,2,0.07
+Ontario Tech University,Ontario,Canada,university,823366.0,9,4,0.07
+Inter-American Defense Board,Outside Canada,US,other,799834.01,1,1,0.07
+University of Lethbridge,Alberta,Canada,university,791176.0,36,10,0.06
+University of Winnipeg,Manitoba,Canada,university,757000.0,47,10,0.06
+www.TrustScience.com Inc.,Alberta,Canada,company,750000.0,1,1,0.06
+CANADA-ISRAEL INDUSTRIAL RESEARCH & DEVELOPMENT FOUNDATION,Ontario,Canada,research_centre,750000.0,1,1,0.06
+Canadian Cyber Threat Exchange,Ontario,Canada,company,738380.0,1,1,0.06
+Les 3 sex*,Quebec,Canada,company,730163.0,1,1,0.06
+Solana Networks Inc.,Ontario,Canada,company,681044.0,1,1,0.06
+Lambton College of Applied Arts and Technology,Ontario,Canada,university,645000.0,8,6,0.05
+SecDev Group Corp,Ontario,Canada,other,638467.59,1,1,0.05
+Centre de recherche informatique de Montréal,Quebec,Canada,university,628500.0,25,4,0.05
+Koat.ai Incorporated,Alberta,Canada,company,625000.0,1,1,0.05
+MediaSmarts / HabiloMedias,Ontario,Canada,company,621480.0,1,1,0.05
+Royal Roads University,British Columbia,Canada,university,611546.0,10,4,0.05
+QUANTUM eMOTION CORP.,Quebec,Canada,company,600000.0,1,1,0.05
+SHIELD Crypto Systems Inc.,Ontario,Canada,company,600000.0,4,3,0.05
+IDENTOS Inc.,Ontario,Canada,company,600000.0,1,1,0.05
+Ontario College of Art and Design University,Ontario,Canada,university,599997.0,1,1,0.05
+Rainbow Railroad,Ontario,Canada,company,589015.0,1,1,0.05
+Crypto4A Technologies Inc.,Ontario,Canada,company,585000.0,4,4,0.05
+Efficient Protection Inc.,Quebec,Canada,company,580000.0,2,2,0.05
 Children's Hospital of Eastern Ontario Research Institute Inc,Ontario,Canada,Hospital,561617.0,2,2,0.05
-CyberNB Inc,Unknown,Canada,company,558000.0,1,1,0.05
-MRnet Networking Inc,Unknown,Canada,company,552343.0,2,1,0.05
-Community Safety Knowledge Alliance Inc.,Unknown,Canada,company,525422.5,2,1,0.05
-evolutionQ Inc.,Unknown,Canada,company,509141.0,2,2,0.05
-Palitronica,Ontario,Canada,company,500000.0,1,1,0.05
-Single Quantum Systems Inc.,Unknown,Canada,company,500000.0,1,1,0.05
-Field Effect Software Inc.,Unknown,Canada,company,499000.0,1,1,0.05
-Digital Nova Scotia,Nova Scotia,Canada,company,498943.0,1,1,0.05
-Cégep de Sept-Îles,Quebec,Canada,university,497960.0,4,3,0.05
-Open North Inc.,Unknown,Canada,company,495000.0,1,1,0.05
-Lady Davis Institute for Medical Research (Mtl),Quebec,Canada,Research Institution,485774.0,1,1,0.05
-The Humber College Institute of Technology and Advanced Learning,Ontario,Canada,university,482375.0,1,1,0.05
-Innovations Northforge inc.,Unknown,Canada,company,480000.0,1,1,0.05
+CyberNB Inc,New Brunswick,Canada,company,558000.0,1,1,0.05
+MRnet Networking Inc,Manitoba,Canada,company,552343.0,2,1,0.05
+Community Safety Knowledge Alliance Inc.,Saskatchewan,Canada,company,521260.0,2,1,0.04
+The Global Initiative against Transnational Organized Crime,Outside Canada,CH,other,518001.0,1,1,0.04
+"Young, Julie E.E. (University of Lethbridge)",Unknown,Canada,university,500000.0,1,1,0.04
+Palitronica,Ontario,Canada,company,500000.0,1,1,0.04
+Single Quantum Systems Inc.,Ontario,Canada,company,500000.0,1,1,0.04
+Field Effect Software Inc.,Ontario,Canada,company,499000.0,1,1,0.04
+Digital Nova Scotia,Nova Scotia,Canada,company,498943.0,1,1,0.04
+Cégep de Sept-Îles,Quebec,Canada,university,497960.0,4,3,0.04
+Open North Inc.,Quebec,Canada,company,495000.0,1,1,0.04
+PivoHub inc.,Quebec,Canada,company,487000.0,1,1,0.04
+Lady Davis Institute for Medical Research (Mtl),Quebec,Canada,Research Institution,485774.0,1,1,0.04
+The Humber College Institute of Technology and Advanced Learning,Ontario,Canada,university,482375.0,1,1,0.04
+Innovations Northforge inc.,Quebec,Canada,company,480000.0,1,1,0.04
+Wunnumin Lake First Nation,Ontario,Canada,other,472399.0,1,1,0.04
 Mount Allison University,New Brunswick,Canada,university,467792.0,30,8,0.04
 CIUSSS de l'Ouest-de-l'Ile-de-Montréal-Douglas Hospital,Quebec,Canada,Hospital,461588.0,2,2,0.04
-Difenda Inc.,Unknown,Canada,company,450000.0,1,1,0.04
-RHEA Technologies Lab Inc.,Unknown,Canada,company,450000.0,1,1,0.04
-Beauceron Security Inc,Unknown,Canada,company,443652.0,3,3,0.04
-GOUVERNEMENT DU NOUVEAU-BRUNSWICK / GOVERNMENT OF NEW BRUNSWICK,Unknown,Canada,government,439435.0,1,1,0.04
-Beaufort Solutions Inc.,Unknown,Canada,company,385904.0,3,3,0.04
-Quantropi Inc.,Unknown,Canada,company,381330.0,4,4,0.04
-HEC Montréal,Quebec,Canada,university,380000.0,13,6,0.04
-Sera4 Ltd.,Unknown,Canada,company,380000.0,1,1,0.04
-SyncMed Technologies Inc.,Unknown,Canada,company,370000.0,1,1,0.03
+Corporation Inno-Centre du Québec,Quebec,Canada,other,450000.0,1,1,0.04
+RHEA Technologies Lab Inc.,Quebec,Canada,company,450000.0,1,1,0.04
+Difenda Inc.,Ontario,Canada,company,450000.0,1,1,0.04
+Beauceron Security Inc,New Brunswick,Canada,company,443652.0,3,3,0.04
+GOUVERNEMENT DU NOUVEAU-BRUNSWICK / GOVERNMENT OF NEW BRUNSWICK,New Brunswick,Canada,government,439435.0,1,1,0.04
+"McGrail, Kimberlyn M",British Columbia,Canada,other,413100.0,1,1,0.03
+Providius Corp,Ontario,Canada,company,389000.0,2,2,0.03
+Beaufort Solutions Inc.,Newfoundland and Labrador,Canada,company,385904.0,3,3,0.03
+Quantropi Inc.,Ontario,Canada,company,381330.0,4,4,0.03
+Sera4 Ltd.,Ontario,Canada,company,380000.0,1,1,0.03
+HEC Montréal,Quebec,Canada,university,380000.0,13,6,0.03
+SyncMed Technologies Inc.,Alberta,Canada,company,370000.0,1,1,0.03
 The University of Winnipeg,Manitoba,Canada,university,353148.0,20,8,0.03
-DLS Technology Corporation,Unknown,Canada,company,350000.0,1,1,0.03
+DLS Technology Corporation,Ontario,Canada,company,350000.0,1,1,0.03
+Centre for International Governance Innovation,Ontario,Canada,other,350000.0,2,2,0.03
+Bluewrist Inc.,Ontario,Canada,company,346500.0,1,1,0.03
 University of Prince Edward Island,Prince Edward Island,Canada,university,329511.0,17,4,0.03
 Sir Sandford Fleming College of Applied Arts and Technology,Ontario,Canada,university,324805.0,3,3,0.03
 Centennial College,Ontario,Canada,university,324328.0,7,6,0.03
-Greek Orthodox Community of Mississauga,Unknown,Canada,company,324260.0,1,1,0.03
+Greek Orthodox Community of Mississauga,Ontario,Canada,company,324260.0,1,1,0.03
+BBA ENGINEERING LTD.,British Columbia,Canada,company,316547.0,2,2,0.03
 Acadia University,Nova Scotia,Canada,university,310726.0,26,5,0.03
-3096-3227 Québec Inc.,Unknown,Canada,company,310000.0,1,1,0.03
+3096-3227 Québec Inc.,Quebec,Canada,company,310000.0,1,1,0.03
 École nationale d'administration publique,Quebec,Canada,university,309586.0,9,5,0.03
-Sheridan Institute of Technology and Advanced Learning,Ontario,Canada,university,302330.0,6,4,0.03
-Saskatchewan Polytechnic,Saskatchewan,Canada,university,300000.0,6,4,0.03
-Canadian Dental Association,Unknown,Canada,company,300000.0,1,1,0.03
-Centre for International Governance Innovation,Unknown,Canada,other,300000.0,1,1,0.03
-Centre d’Innovation des Premiers Peuples,Unknown,Canada,company,299928.63,1,1,0.03
-Savvy Knowledge Corporation,Unknown,Canada,company,295280.0,1,1,0.03
-Brandon University,Manitoba,Canada,university,273500.0,15,5,0.03
-WISR AI Solutions Inc.,Unknown,Canada,company,261000.0,1,1,0.02
-Tidal Point Software Inc.,Unknown,Canada,company,250000.0,1,1,0.02
-Secure Exchanges inc.,Unknown,Canada,company,250000.0,1,1,0.02
-Dr. Kash Khorasani,Unknown,Canada,other,250000.0,1,1,0.02
-CyberSci Cyber Security Challenge Canada,Unknown,Canada,company,246909.58,1,1,0.02
-Face4 Systems Inc.,Unknown,Canada,company,240000.0,1,1,0.02
+Sheridan Institute of Technology and Advanced Learning,Ontario,Canada,university,302330.0,6,4,0.02
+Canadian Dental Association,Ontario,Canada,company,300000.0,1,1,0.02
+Bentek Systems Ltd.,Alberta,Canada,other,300000.0,1,1,0.02
+Saskatchewan Polytechnic,Saskatchewan,Canada,university,300000.0,6,4,0.02
+Vanmok Inc.,Alberta,Canada,company,300000.0,1,1,0.02
+Centre d’Innovation des Premiers Peuples,Quebec,Canada,company,299928.63,1,1,0.02
+Savvy Knowledge Corporation,Alberta,Canada,company,295280.0,1,1,0.02
+LES 3 SEX*/THE 3 SEX*,Quebec,Canada,other,282555.0,1,1,0.02
+Sanoliving Inc,Ontario,Canada,other,279975.0,1,1,0.02
+Brandon University,Manitoba,Canada,university,273500.0,15,5,0.02
+WISR AI Solutions Inc.,British Columbia,Canada,company,261000.0,1,1,0.02
+Dr. Kash Khorasani,Quebec,Canada,other,260500.0,2,2,0.02
+Secure Exchanges inc.,Quebec,Canada,company,250000.0,1,1,0.02
+Tidal Point Software Inc.,Ontario,Canada,company,250000.0,1,1,0.02
+CyberSci Cyber Security Challenge Canada,Ontario,Canada,company,246909.58,1,1,0.02
+Face4 Systems Inc.,Ontario,Canada,company,240000.0,1,1,0.02
 Cégep de Drummondville,Quebec,Canada,university,239984.0,2,1,0.02
 Cégep de Sainte-Foy,Quebec,Canada,university,239950.0,7,7,0.02
-Algonquin College of Applied Arts and Technology,Ontario,Canada,university,225000.0,3,1,0.02
 "Fraser Health Authority (Surrey, BC)",British Columbia,Canada,Hospital,225000.0,2,2,0.02
-Opportunities New Brunswick,Unknown,Canada,other,210576.0,3,3,0.02
-Complex System Inc.,Unknown,Canada,company,200000.0,1,1,0.02
-"Community Legal Information Association of PEI, Inc.",Unknown,Canada,company,200000.0,1,1,0.02
-Biogeniq inc.,Unknown,Canada,company,200000.0,1,1,0.02
-Nordikeau Inc.,Unknown,Canada,company,200000.0,1,1,0.02
-ProserveIT Corporation,Unknown,Canada,company,200000.0,1,1,0.02
+Algonquin College of Applied Arts and Technology,Ontario,Canada,university,225000.0,3,1,0.02
+LES SOLUTIONS VUMETRIC INC.,Quebec,Canada,company,222889.0,3,3,0.02
+Opportunities New Brunswick,New Brunswick,Canada,other,210576.0,3,3,0.02
+Complex System Inc.,Alberta,Canada,company,200000.0,1,1,0.02
+INETCO Systems Ltd.,British Columbia,Canada,other,200000.0,1,1,0.02
+ProserveIT Corporation,Ontario,Canada,company,200000.0,1,1,0.02
+Biogeniq inc.,Quebec,Canada,company,200000.0,1,1,0.02
+Nordikeau Inc.,Quebec,Canada,company,200000.0,1,1,0.02
+NXM Technologies Inc.,Ontario,Canada,company,200000.0,1,1,0.02
 North Island College,British Columbia,Canada,university,199464.0,2,1,0.02
-Quester Tangent Corporation,Unknown,Canada,company,195000.0,1,1,0.02
-BTQ Technologies Corp.,Unknown,Canada,company,187500.0,2,1,0.02
-Lastwall Networks Inc.,Unknown,Canada,company,187500.0,2,1,0.02
+Quester Tangent Corporation,British Columbia,Canada,company,195000.0,1,1,0.02
+Lastwall Networks Inc.,British Columbia,Canada,company,187500.0,2,1,0.02
+BTQ Technologies Corp.,British Columbia,Canada,company,187500.0,2,1,0.02
 Nova Scotia College of Art and Design University,Nova Scotia,Canada,university,185000.0,3,3,0.02
-LES SOLUTIONS VUMETRIC INC.,Unknown,Canada,company,182889.0,2,2,0.02
-Seneca College (Seneca College of Applied Arts and Technology),Ontario,Canada,university,180000.0,3,1,0.02
-Bloombase Canada Inc.,Unknown,Canada,company,179179.0,1,1,0.02
-Royal Military College of Canada,Ontario,Canada,university,177017.0,11,5,0.02
-Algoma University,Ontario,Canada,university,165500.0,5,2,0.02
-BBA ENGINEERING LTD.,Unknown,Canada,company,160033.0,1,1,0.02
-Infosec Global Inc.,Unknown,Canada,company,157879.0,1,1,0.01
+Forward Security Inc.,British Columbia,Canada,company,185000.0,1,1,0.02
+Seneca College (Seneca College of Applied Arts and Technology),Ontario,Canada,university,180000.0,3,1,0.01
+Bloombase Canada Inc.,British Columbia,Canada,company,179179.0,1,1,0.01
+Royal Military College of Canada,Ontario,Canada,university,177017.0,11,5,0.01
+Workbench Corp,Ontario,Canada,other,171600.0,2,2,0.01
+SDQ Solutions Canada,Alberta,Canada,other,169000.0,1,1,0.01
+Algoma University,Ontario,Canada,university,165500.0,5,2,0.01
+Infosec Global Inc.,Ontario,Canada,company,157879.0,1,1,0.01
+SD Elements Inc.,Ontario,Canada,company,156000.0,1,1,0.01
 Georgian College of Applied Arts and Technology,Ontario,Canada,university,154747.0,2,2,0.01
+Wildfire Robotics Inc,Alberta,Canada,other,150000.0,1,1,0.01
+"REIMER, Christian",Quebec,Canada,other,150000.0,1,1,0.01
+ePIC Blockchain Technologies Inc,Ontario,Canada,other,150000.0,1,1,0.01
 Canadian Institutes of Health Research,Ontario,Canada,university,150000.0,6,2,0.01
-BALANCED+ INC,Unknown,Canada,company,150000.0,1,1,0.01
-Tsuut’ina Nation Police Service,Unknown,Canada,other,150000.0,1,1,0.01
+BALANCED+ INC,Ontario,Canada,company,150000.0,1,1,0.01
+Tsuut’ina Nation Police Service,Alberta,Canada,other,150000.0,1,1,0.01
 "Bruyère Health Research Institute (Ottawa, ON)",Ontario,Canada,Research Institution,144716.0,2,2,0.01
 CYBERDEFENSE AI,Quebec,Canada,company,142250.0,1,1,0.01
+MergeBase Software Inc.,British Columbia,Canada,company,138000.0,9,2,0.01
 Hospital for Sick Children,Ontario,Canada,university,135906.2,2,1,0.01
 Université du Québec à Rimouski,Quebec,Canada,university,135600.0,6,1,0.01
-MergeBase Software Inc.,Unknown,Canada,company,135000.0,1,1,0.01
+Edgecom Energy Inc,Ontario,Canada,other,133500.0,2,2,0.01
 Stanford University,California,Canada,university,132944.0,4,2,0.01
-STYX Intelligence Inc,Unknown,Canada,company,128000.0,1,1,0.01
-CCX Technologies Inc.,Unknown,Canada,company,128000.0,2,2,0.01
+STYX Intelligence Inc,British Columbia,Canada,company,128000.0,1,1,0.01
 Princeton University,New Jersey,Canada,university,127891.0,6,2,0.01
 Massachusetts Institute of Technology,Massachusetts,Canada,university,122300.0,3,2,0.01
 University of California - Berkeley,California,Canada,university,120000.0,3,2,0.01
 London School of Hygiene & Tropical Medicine (UK),Outside Canada,United Kingdom,University,120000.0,1,1,0.01
 "Organisation for Economic Co-operation and Development (Paris, France)",Outside Canada,France,Other,118500.0,1,1,0.01
 Vector Institute,Ontario,Canada,university,117083.33,3,1,0.01
-B4Checkin Limited,Unknown,Canada,company,116008.0,1,1,0.01
-Kristen Csenkey,Unknown,Canada,other,114579.0,3,3,0.01
+B4Checkin Limited,Nova Scotia,Canada,company,116008.0,1,1,0.01
+Kristen Csenkey,Ontario,Canada,other,114579.0,3,3,0.01
 Kungl Tekniska Hogskolan,Unknown,Canada,university,112916.67,2,1,0.01
 Carnegie Mellon University,Pennsylvania,Canada,university,112500.0,4,3,0.01
-Shaarei Zion Community Centre,Unknown,Canada,company,109564.0,1,1,0.01
+Cydarien Security Inc.,New Brunswick,Canada,company,112000.0,1,1,0.01
+Shaarei Zion Community Centre,Ontario,Canada,company,109564.0,1,1,0.01
 Canadian Institute for Health Information/CIHI (Ottawa),Ontario,Canada,Research Institution,108500.0,1,1,0.01
 Acute Care Alberta,Alberta,Canada,Agency,108500.0,1,1,0.01
-Paperdodo Inc,Unknown,Canada,company,102735.0,1,1,0.01
+Paperdodo Inc,Ontario,Canada,company,102735.0,1,1,0.01
 St. Francis Xavier University,Nova Scotia,Canada,university,101845.0,5,2,0.01
-Mercur IT Solutions Inc.,Unknown,Canada,company,101153.0,2,2,0.01
-Metropolitan Technologies Inc.,Unknown,Canada,company,100000.0,2,2,0.01
-London Health Sciences Centre Res. Inc. (Ont.),Ontario,Canada,Research Institution,100000.0,1,1,0.01
-Aspin Kemp & Associates Inc.,Unknown,Canada,company,100000.0,1,1,0.01
-Critical Systems Labs Inc.,Unknown,Canada,company,100000.0,1,1,0.01
+Mercur IT Solutions Inc.,British Columbia,Canada,company,101153.0,2,2,0.01
 "Pacific AIDS Network (Vancouver, BC)",British Columbia,Canada,Provincial Not for Profit,100000.0,1,1,0.01
-Genomadix Inc.,Unknown,Canada,company,100000.0,1,1,0.01
+Genomadix Inc.,Ontario,Canada,company,100000.0,1,1,0.01
+Aspin Kemp & Associates Inc.,Prince Edward Island,Canada,company,100000.0,1,1,0.01
+London Health Sciences Centre Res. Inc. (Ont.),Ontario,Canada,Research Institution,100000.0,1,1,0.01
+Critical Systems Labs Inc.,British Columbia,Canada,company,100000.0,1,1,0.01
+Build Your Blocks Solutions Inc,British Columbia,Canada,other,100000.0,1,1,0.01
+Metropolitan Technologies Inc.,Ontario,Canada,company,100000.0,2,2,0.01
+Cyber Legends Inc.,Ontario,Canada,company,100000.0,1,1,0.01
 HealthCareCAN,Unknown,Canada,other,99450.0,1,1,0.01
-TeejLab Inc.,Unknown,Canada,company,98400.0,1,1,0.01
+Automatisation JRT inc.,Quebec,Canada,company,98750.0,1,1,0.01
+TeejLab Inc.,British Columbia,Canada,company,98400.0,1,1,0.01
+GIRLS INC. OF NORTHERN ALBERTA,Alberta,Canada,company,96000.0,1,1,0.01
+CYBER HYGIENIQUE,Quebec,Canada,company,92267.0,2,2,0.01
+ONTARIO DIGITAL LITERACY AND ACCESS NETWORK,Ontario,Canada,other,90000.0,1,1,0.01
 National University of Singapore,Unknown,Canada,university,90000.0,2,1,0.01
 Ontario Tech Institute,Unknown,Canada,research_centre,89987.5,1,1,0.01
-Centre De La Petite Enfance Simche Kinder,Unknown,Canada,company,87563.0,1,1,0.01
+Centre De La Petite Enfance Simche Kinder,Quebec,Canada,company,87563.0,1,1,0.01
+Clir Renewables Inc.,British Columbia,Canada,company,87000.0,1,1,0.01
 BC Children's Hospital Research Institute,British Columbia,Canada,Research Institution,85000.0,1,1,0.01
-Security Perspectives Inc,Unknown,Canada,company,81000.0,1,1,0.01
-Hebrew Foundation School,Unknown,Canada,company,80251.0,1,1,0.01
-"Bradshaw, Samantha (University of Oxford)",Unknown,Canada,university,80000.0,1,1,0.01
+PwrSwitch Inc.,Alberta,Canada,company,83458.0,2,2,0.01
+Security Perspectives Inc,Ontario,Canada,company,81000.0,1,1,0.01
+Hebrew Foundation School,Quebec,Canada,company,80251.0,1,1,0.01
 Athabasca University,Alberta,Canada,university,79000.0,7,3,0.01
 Perimeter Institute for Theoretical Physics,Ontario,Canada,university,78840.0,3,1,0.01
-St. George and St. Rueiss Coptic Orthodox Church,Unknown,Canada,company,78708.0,1,1,0.01
-B'nai Brith Canada Family Housing Program (Torresdale) Inc.,Unknown,Canada,company,77671.0,1,1,0.01
-Stepscan Technologies Inc.,Unknown,Canada,company,77432.0,1,1,0.01
-Konsent Security Inc.,Unknown,Canada,company,76000.0,1,1,0.01
-ENTEGRUS POWERLINES INC.,Unknown,Canada,company,75343.0,1,1,0.01
-Kehilas Belz,Unknown,Canada,company,75214.0,1,1,0.01
-Valencia IIP Advisors Limited,Unknown,Canada,company,75000.0,1,1,0.01
-Providius Corp,Unknown,Canada,company,75000.0,1,1,0.01
-Retispec Inc.,Unknown,Canada,company,75000.0,1,1,0.01
-NowQuantum Inc.,Unknown,Canada,company,75000.0,1,1,0.01
-Southern Alberta Institute of Technology,Alberta,Canada,university,75000.0,1,1,0.01
-Ultimarii Ltd.,Unknown,Canada,company,75000.0,1,1,0.01
-Sigma Healthtech Inc.,Unknown,Canada,company,75000.0,1,1,0.01
-CycurID Technologies Ltd,Unknown,Canada,company,75000.0,1,1,0.01
+St. George and St. Rueiss Coptic Orthodox Church,Ontario,Canada,company,78708.0,1,1,0.01
+Fibos Inc.,Ontario,Canada,company,78000.0,9,2,0.01
+Wedge Networks Inc.,Alberta,Canada,company,78000.0,9,2,0.01
+B'nai Brith Canada Family Housing Program (Torresdale) Inc.,Ontario,Canada,company,77671.0,1,1,0.01
+Stepscan Technologies Inc.,Prince Edward Island,Canada,company,77432.0,1,1,0.01
+Konsent Security Inc.,Quebec,Canada,company,76000.0,1,1,0.01
+ENTEGRUS POWERLINES INC.,Ontario,Canada,company,75343.0,1,1,0.01
+Kehilas Belz,Quebec,Canada,company,75214.0,1,1,0.01
+17457693 Canada Inc.,Ontario,Canada,company,75000.0,1,1,0.01
+16444997 Canada Inc.,Quebec,Canada,company,75000.0,1,1,0.01
+LES TECHNOLOGIES WAVESHAPER INC.,Quebec,Canada,company,75000.0,1,1,0.01
+FIRESWARM SOLUTIONS INC.,British Columbia,Canada,company,75000.0,1,1,0.01
+Tulmar Safety Systems Inc.,Ontario,Canada,company,75000.0,1,1,0.01
+Masterly Inc.,Ontario,Canada,company,75000.0,1,1,0.01
+TRANSTEX INC.,Quebec,Canada,company,75000.0,1,1,0.01
+Plurilock Security Solutions Inc.,British Columbia,Canada,company,75000.0,1,1,0.01
+Xtended Hydraulic & Machine Inc.,Saskatchewan,Canada,company,75000.0,1,1,0.01
 Cégep de Saint-Hyacinthe,Quebec,Canada,university,75000.0,1,1,0.01
-Skadi Cyber Defense Corporation,Unknown,Canada,company,75000.0,1,1,0.01
-Plurilock Security Solutions Inc.,Unknown,Canada,company,75000.0,1,1,0.01
+Vaultie Inc.,Ontario,Canada,company,75000.0,1,1,0.01
+App8 Incorporated,Ontario,Canada,company,75000.0,1,1,0.01
+Valencia IIP Advisors Limited,Ontario,Canada,company,75000.0,1,1,0.01
+Retispec Inc.,Ontario,Canada,company,75000.0,1,1,0.01
 Sheridan College Institute of Technology and Advanced Learning,Ontario,Canada,university,75000.0,1,1,0.01
-App8 Incorporated,Unknown,Canada,company,75000.0,1,1,0.01
-Wedge Networks Inc.,Unknown,Canada,company,75000.0,1,1,0.01
-NexoData Inc.,Unknown,Canada,company,75000.0,1,1,0.01
+2375336 Alberta Ltd.,Alberta,Canada,other,75000.0,1,1,0.01
+Underdogs Power Corporation,Quebec,Canada,other,75000.0,1,1,0.01
+NexoData Inc.,Alberta,Canada,company,75000.0,1,1,0.01
+CycurID Technologies Ltd,British Columbia,Canada,company,75000.0,1,1,0.01
+Skadi Cyber Defense Corporation,Ontario,Canada,company,75000.0,1,1,0.01
+Southern Alberta Institute of Technology,Alberta,Canada,university,75000.0,1,1,0.01
+NowQuantum Inc.,Quebec,Canada,company,75000.0,1,1,0.01
+Ultimarii Ltd.,Alberta,Canada,company,75000.0,1,1,0.01
+Sigma Healthtech Inc.,Ontario,Canada,company,75000.0,1,1,0.01
+CrewScope Inc.,Ontario,Canada,company,74990.0,1,1,0.01
 Télé-université,Quebec,Canada,university,74500.0,3,1,0.01
-FACETEC Software Inc,Unknown,Canada,company,73712.0,1,1,0.01
+FACETEC Software Inc,British Columbia,Canada,company,73712.0,1,1,0.01
 California Institute of Technology,California,Canada,university,73500.0,4,2,0.01
 Fermi National Accelerator Lab,Illinois,Canada,university,70000.0,1,1,0.01
 Institute for Security and Technology,Unknown,Canada,company,70000.0,1,1,0.01
-Mariner Partners Inc.,Unknown,Canada,company,68976.0,1,1,0.01
-CYBER HYGIENIQUE,Unknown,Canada,company,67600.0,1,1,0.01
+Mariner Partners Inc.,New Brunswick,Canada,company,68976.0,1,1,0.01
 University of Montreal - SERENE RISC,Unknown,Canada,university,67066.0,1,1,0.01
-Crypto4A Technologies Inc.,Unknown,Canada,company,65000.0,2,2,0.01
-University of Chicago,Illinois,Canada,university,63000.0,4,1,0.01
 Louisiana State University,Louisiana,Canada,university,63000.0,3,1,0.01
+University of Chicago,Illinois,Canada,university,63000.0,4,1,0.01
+University of North Carolina at Chapel Hill,North Carolina,Canada,university,63000.0,3,1,0.01
 University of Southern California,California,Canada,university,63000.0,3,1,0.01
 University of California - Irvine,California,Canada,university,63000.0,4,1,0.01
-University of North Carolina at Chapel Hill,North Carolina,Canada,university,63000.0,3,1,0.01
 National Aboriginal Health Organization (Ottawa),Ontario,Canada,Other,62000.0,1,1,0.01
-Technische Universitat Berlin,Unknown,Canada,university,60000.0,2,1,0.01
-Mircom Technologies Ltd,Ontario,Canada,university,60000.0,2,1,0.01
-B'nai Brith Canada Senior Citizen's Residential Program,Unknown,Canada,company,54530.0,1,1,0.01
-Provincial Health Services Authority (British Columbia),British Columbia,Canada,Provincial Government,54250.0,1,1,0.01
+Mircom Technologies Ltd,Ontario,Canada,university,60000.0,2,1,0.0
+Technische Universitat Berlin,Unknown,Canada,university,60000.0,2,1,0.0
+Colony Networks Inc.,British Columbia,Canada,company,60000.0,1,1,0.0
+BC Society of Transition Houses,British Columbia,Canada,other,60000.0,1,1,0.0
+B'nai Brith Canada Senior Citizen's Residential Program,Ontario,Canada,company,54530.0,1,1,0.0
+Provincial Health Services Authority (British Columbia),British Columbia,Canada,Provincial Government,54250.0,1,1,0.0
+Cocoon CS Inc.,Alberta,Canada,company,53000.0,2,2,0.0
 University of Oxford,Unknown,Canada,university,52500.0,3,1,0.0
-National University of Vanuatu,Unknown,Canada,university,50511.2,1,1,0.0
-St. John's Dockyard Limited,Unknown,Canada,company,50000.0,1,1,0.0
-Nautics Technical Surveillance Corporation Limited,Unknown,Canada,company,50000.0,1,1,0.0
-Jeffrey Reeves,Unknown,Canada,company,50000.0,1,1,0.0
-"Canadian Section, Canada-Korea Forum",Unknown,Canada,company,50000.0,1,1,0.0
-Nextologies Limited,Unknown,Canada,company,50000.0,1,1,0.0
-Coinberry Limited,Unknown,Canada,company,50000.0,1,1,0.0
-Root Cellar Technologies Corporation,Unknown,Canada,company,50000.0,1,1,0.0
+St. John's Dockyard Limited,Newfoundland and Labrador,Canada,company,50000.0,1,1,0.0
+Coinberry Limited,Ontario,Canada,company,50000.0,1,1,0.0
+"Canadian Section, Canada-Korea Forum",Ontario,Canada,company,50000.0,1,1,0.0
+Nautics Technical Surveillance Corporation Limited,Nova Scotia,Canada,company,50000.0,1,1,0.0
+IDmelon Technologies Inc.,British Columbia,Canada,company,50000.0,1,1,0.0
+Chartis Remote Sensing Solutions Inc.,Alberta,Canada,company,50000.0,1,1,0.0
+De Marque Inc.,Quebec,Canada,company,50000.0,1,1,0.0
+Archipelago of Design,Ontario,Canada,other,50000.0,1,1,0.0
+i-Open Technologies Inc.,British Columbia,Canada,company,50000.0,1,1,0.0
+Senso.AI Inc.,Ontario,Canada,company,50000.0,1,1,0.0
+2021945 Ontario Inc.,Ontario,Canada,company,50000.0,1,1,0.0
+Technologies Maid Labs inc.,Quebec,Canada,company,50000.0,1,1,0.0
+Swidget Corp,Ontario,Canada,company,50000.0,1,1,0.0
 The Banff Centre,Alberta,Canada,university,50000.0,1,1,0.0
-MES-PMP Solutions inc.,Unknown,Canada,company,50000.0,1,1,0.0
-Swidget Corp,Unknown,Canada,company,50000.0,1,1,0.0
-Archipelago of Design (AOD),Unknown,Canada,other,50000.0,1,1,0.0
-Bessma Momani and Michele Mosca,Unknown,Canada,other,49910.0,1,1,0.0
+Jeffrey Reeves,British Columbia,Canada,company,50000.0,1,1,0.0
+MES-PMP Solutions inc.,Quebec,Canada,company,50000.0,1,1,0.0
+Root Cellar Technologies Corporation,Ontario,Canada,company,50000.0,1,1,0.0
+Nextologies Limited,Ontario,Canada,company,50000.0,1,1,0.0
+Archipelago of Design (AOD),Ontario,Canada,other,50000.0,1,1,0.0
+Bessma Momani and Michele Mosca,Ontario,Canada,other,49910.0,1,1,0.0
 The German Marshall Fund of the United States,Unknown,Canada,government,49800.0,1,1,0.0
-Bulletproof Solutions ULC,Unknown,Canada,company,49500.0,1,1,0.0
-Vista Medical Ltd,Unknown,Canada,company,48000.0,1,1,0.0
-Project Ploughshares,Unknown,Canada,company,47090.0,1,1,0.0
-Milk Moovement Inc.,Unknown,Canada,company,45911.0,1,1,0.0
-Alongside Inc.,Unknown,Canada,company,45340.0,1,1,0.0
+Bulletproof Solutions ULC,New Brunswick,Canada,company,49500.0,1,1,0.0
+Vista Medical Ltd,Manitoba,Canada,company,48000.0,1,1,0.0
+Project Ploughshares,Ontario,Canada,company,47090.0,1,1,0.0
+Milk Moovement Inc.,Newfoundland and Labrador,Canada,company,45911.0,1,1,0.0
+Alongside Inc.,New Brunswick,Canada,company,45340.0,1,1,0.0
 Northwestern University,Illinois,Canada,university,45000.0,2,1,0.0
 University of Pittsburgh,Pennsylvania,Canada,university,45000.0,1,1,0.0
 Imperial College of London,Unknown,Canada,university,45000.0,2,1,0.0
+Kobalt Security Inc.,British Columbia,Canada,company,44500.0,1,1,0.0
 The King's University (Edmonton),Alberta,Canada,university,43720.0,8,3,0.0
-Unidad de Desarrollo Integral de la Mujer y la Familia,Unknown,Canada,company,42731.01,1,1,0.0
-Clear Risk Inc.,Unknown,Canada,company,42515.2,6,2,0.0
-Cornell University,New York,Canada,university,42000.0,2,1,0.0
+Clear Risk Inc.,Newfoundland and Labrador,Canada,company,42548.5,9,2,0.0
 University of Cambridge,Unknown,Canada,university,42000.0,3,1,0.0
-"CYBERNETIQ, Inc.",Unknown,Canada,company,40800.0,1,1,0.0
+Cornell University,New York,Canada,university,42000.0,2,1,0.0
+"CYBERNETIQ, Inc.",Ontario,Canada,company,40800.0,1,1,0.0
 Hubdoc Inc.,Ontario,Canada,university,40500.0,9,2,0.0
-Cliniconex Inc.,Unknown,Canada,company,40000.0,1,1,0.0
-Toledo Foundation,Unknown,Canada,company,39898.0,1,1,0.0
-iTacit Healthcare Inc.,Unknown,Canada,company,39087.0,1,1,0.0
+Cliniconex Inc.,Ontario,Canada,company,40000.0,1,1,0.0
+Moving2Canada.com Consulting Inc.,British Columbia,Canada,company,40000.0,1,1,0.0
+"Choi, Irene (Yale University)",Outside Canada,US,university,40000.0,1,1,0.0
+"Bradshaw, Samantha (University of Oxford)",Unknown,Canada,university,40000.0,1,1,0.0
+The ALRM Group Inc.,Ontario,Canada,company,39975.0,1,1,0.0
+Toledo Foundation,Ontario,Canada,company,39898.0,1,1,0.0
+iTacit Healthcare Inc.,New Brunswick,Canada,company,39087.0,1,1,0.0
 Laurentian University,Ontario,Canada,university,37500.0,3,2,0.0
 Cégep de Sherbrooke,Quebec,Canada,university,37477.0,2,2,0.0
 Canadian Association of Research Ethics Boards (Ottawa),Ontario,Canada,Association,37000.0,1,1,0.0
-TrojAI Inc.,Unknown,Canada,company,36925.0,2,2,0.0
+TrojAI Inc.,New Brunswick,Canada,company,36925.0,2,2,0.0
 Social Technology Institute,Unknown,Canada,company,36639.0,1,1,0.0
-SentRisques Cybersécurité inc.,Unknown,Canada,company,35000.0,1,1,0.0
-Frédérick Gagnon (Louis Collerette),Unknown,Canada,other,34453.51,1,1,0.0
+Cyber Defence QCD Corporation,Ontario,Canada,company,36000.0,2,2,0.0
+SentRisques Cybersécurité inc.,Quebec,Canada,company,35000.0,1,1,0.0
+Frédérick Gagnon (Louis Collerette),Quebec,Canada,other,34453.51,1,1,0.0
 Kwantlen Polytechnic University,British Columbia,Canada,university,33558.0,3,3,0.0
 Cape Breton University,Nova Scotia,Canada,university,32289.0,2,2,0.0
-Canadian Gas Association,Unknown,Canada,other,31280.0,2,2,0.0
-AESI Acumen Engineered Solutions International Inc.,Unknown,Canada,company,30000.0,1,1,0.0
-cloud&more inc.,Unknown,Canada,company,30000.0,1,1,0.0
-EzSec Inc.,Unknown,Canada,company,30000.0,1,1,0.0
-Iceberg Cyber Inc.,Unknown,Canada,company,30000.0,1,1,0.0
-Biodextris Inc.,Unknown,Canada,company,30000.0,1,1,0.0
-Association for Policy Research ANALYTICA think tank,Unknown,Canada,government,29993.39,1,1,0.0
-Delaware Nation Council,Unknown,Canada,other,28941.15,1,1,0.0
-CORPORATION OF THE COUNTY OF NORTHUMBERLAND,Unknown,Canada,company,27400.0,1,1,0.0
-FADOQ-Région Centre-du-Québec,Unknown,Canada,company,25000.0,1,1,0.0
-ImmunoVaccine Technologies Inc.,Unknown,Canada,company,25000.0,1,1,0.0
+CABINET-CONSEIL BRAINSTORM CYBERRISQUE INC.,Quebec,Canada,company,31583.25,1,1,0.0
+Canadian Gas Association,Ontario,Canada,other,31280.0,2,2,0.0
+Biodextris Inc.,Quebec,Canada,company,30000.0,1,1,0.0
+AESI Acumen Engineered Solutions International Inc.,Ontario,Canada,company,30000.0,1,1,0.0
+Iceberg Cyber Inc.,Ontario,Canada,company,30000.0,1,1,0.0
+cloud&more inc.,New Brunswick,Canada,company,30000.0,1,1,0.0
+EzSec Inc.,Ontario,Canada,company,30000.0,1,1,0.0
+Lorica Cybersecurity Inc.,Ontario,Canada,company,30000.0,1,1,0.0
+Tech Helps Ltd.,Alberta,Canada,other,30000.0,1,1,0.0
+Elastalink Corp.,Ontario,Canada,other,30000.0,1,1,0.0
+Terrahub Technologies Inc.,Alberta,Canada,company,30000.0,1,1,0.0
+Iristel Inc.,Ontario,Canada,company,30000.0,1,1,0.0
+Logiciels Hadaly Inc.,Quebec,Canada,company,30000.0,1,1,0.0
+HotSpot Parking Inc.,New Brunswick,Canada,company,30000.0,1,1,0.0
+Dovico Software Inc.,New Brunswick,Canada,company,30000.0,1,1,0.0
+MetaCrust Services Ltd.,Newfoundland and Labrador,Canada,other,29992.0,1,1,0.0
+Cybird Technologies Inc.,British Columbia,Canada,company,29568.0,1,1,0.0
+Delaware Nation Council,Ontario,Canada,other,28941.15,1,1,0.0
+CORPORATION OF THE COUNTY OF NORTHUMBERLAND,Ontario,Canada,company,27400.0,1,1,0.0
+Balkan Investigative Reporting Network – BIRN Serbia,Outside Canada,RS,other,25255.6,1,1,0.0
+National University of Vanuatu,Unknown,Canada,university,25255.6,1,1,0.0
+Complex Systems Inc.,Alberta,Canada,company,25000.0,1,1,0.0
 C.E.G.E.P. Lévis-Lauzon,Quebec,Canada,university,25000.0,1,1,0.0
-Alberta Cancer Board (Calgary),Alberta,Canada,Agency,25000.0,1,1,0.0
-Cégep de l'Outaouais,Quebec,Canada,university,25000.0,1,1,0.0
+Collège Lionel-Groulx,Quebec,Canada,university,25000.0,1,1,0.0
 Cégep de Saint-Laurent,Quebec,Canada,university,25000.0,1,1,0.0
 Cégep de Chicoutimi,Quebec,Canada,university,25000.0,1,1,0.0
-Collège Lionel-Groulx,Quebec,Canada,university,25000.0,1,1,0.0
+Donald Moore Community Services Inc.,Ontario,Canada,company,25000.0,1,1,0.0
+Cégep de l'Outaouais,Quebec,Canada,university,25000.0,1,1,0.0
+Unwrap Theatre,Ontario,Canada,other,25000.0,1,1,0.0
+FADOQ-Région Centre-du-Québec,Quebec,Canada,company,25000.0,1,1,0.0
+ImmunoVaccine Technologies Inc.,Nova Scotia,Canada,company,25000.0,1,1,0.0
+Alberta Cancer Board (Calgary),Alberta,Canada,Agency,25000.0,1,1,0.0
 Mohawk College (Mohawk College of Applied Arts and Technology),Ontario,Canada,university,24998.0,1,1,0.0
 University of the Fraser Valley,British Columbia,Canada,university,24890.0,1,1,0.0
 Bow Valley College,Alberta,Canada,university,24549.0,1,1,0.0
@@ -326,67 +427,91 @@ Bow Valley College,Alberta,Canada,university,24549.0,1,1,0.0
 "Douglas, Daniel (Fanshawe College of Applied Arts and Technology)",Unknown,Canada,university,24224.0,1,1,0.0
 Fanshawe College of Applied Arts & Technology,Ontario,Canada,university,24224.0,1,1,0.0
 CIUSSS de Centre-Ouest-de-l'Ile-de-Montréal-Jewish General,Quebec,Canada,Hospital,24093.0,1,1,0.0
-Ville de L'Ancienne-Lorette,Unknown,Canada,government,24000.0,1,1,0.0
-Cocoon CS Inc.,Unknown,Canada,company,23000.0,1,1,0.0
-CIVIX,Unknown,Canada,company,23000.0,1,1,0.0
-CyberNB Association Inc.,Unknown,Canada,company,22600.0,1,1,0.0
+Ville de L'Ancienne-Lorette,Quebec,Canada,government,24000.0,1,1,0.0
+Screaming Power Inc.,Ontario,Canada,company,23000.0,2,2,0.0
+CIVIX,Ontario,Canada,company,23000.0,1,1,0.0
+CyberNB Association Inc.,New Brunswick,Canada,company,22600.0,1,1,0.0
 Cégep de Sept-?les,Quebec,Canada,university,22060.0,1,1,0.0
-Folio Médian inc.,Unknown,Canada,company,22000.0,1,1,0.0
-Cyber Defence QCD Corporation,Unknown,Canada,company,21000.0,1,1,0.0
+Folio Médian inc.,Quebec,Canada,company,22000.0,1,1,0.0
 Province of Prince Edward Island,Prince Edward Island,Canada,Government,21000.0,1,1,0.0
 Heriot-Watt University,Unknown,Canada,university,21000.0,1,1,0.0
 Cogneto Development Inc.,British Columbia,Canada,university,20000.0,1,1,0.0
-Canadian Police Knowledge Network,Unknown,Canada,other,19500.0,1,1,0.0
+Software Secured Cautus Inc,Ontario,Canada,other,20000.0,1,1,0.0
+Cuda Enterprises Inc.,Alberta,Canada,company,20000.0,1,1,0.0
+Canadian Police Knowledge Network,Prince Edward Island,Canada,other,19500.0,1,1,0.0
 Saint Paul University,Ontario,Canada,university,18850.0,1,1,0.0
 Universität Paderborn,Unknown,Canada,university,18750.0,1,1,0.0
-"The Veteran Friendly Transition Program, in cooperation with Calian Ltd. and the Willis College Cyber Academy and Women in Technology Scholarship Board of Trustees.",Unknown,Canada,university,18300.0,1,1,0.0
+"The Veteran Friendly Transition Program, in cooperation with Calian Ltd. and the Willis College Cyber Academy and Women in Technology Scholarship Board of Trustees.",Ontario,Canada,university,18300.0,1,1,0.0
 Connected Displays Inc.,British Columbia,Canada,university,18000.0,4,3,0.0
-Health Canada (Ottawa),Ontario,Canada,Federal Government,17500.0,1,1,0.0
-OCAD University,Ontario,Canada,university,17500.0,1,1,0.0
 "Emily Carr University of Art & Design (Vancouver, BC)",British Columbia,Canada,University,17500.0,1,1,0.0
+Health Canada (Ottawa),Ontario,Canada,Federal Government,17500.0,1,1,0.0
 Emily Carr University of Art + Design,British Columbia,Canada,university,17500.0,1,1,0.0
+OCAD University,Ontario,Canada,university,17500.0,1,1,0.0
 IBM Canada Ltd,Ontario,Canada,university,17436.0,4,2,0.0
 London School of Economics & Political Science,Unknown,Canada,university,17300.0,1,1,0.0
-"Canadian Nutrition Society (Ottawa, Ontario)",Ontario,Canada,Society,15000.0,1,1,0.0
+The Corporation of the Township of Centre Wellington,Ontario,Canada,other,17000.0,1,1,0.0
 Branch Out Neurological Foundation (Alberta),Alberta,Canada,National Not for Profit,15000.0,1,1,0.0
-StoreToDoor Technology Inc.,Unknown,Canada,company,12515.2,5,1,0.0
-Interware Systems Inc.,Unknown,Canada,company,12515.2,5,1,0.0
-Vize Labs Inc.,Unknown,Canada,company,12515.2,5,1,0.0
-Olbia Software Inc.,Unknown,Canada,company,12515.2,5,1,0.0
-Information and Communication Technology Council (ICTC) of Canada INC.,Unknown,Canada,company,11000.0,1,1,0.0
-2631856 ALBERTA INC.,Unknown,Canada,company,10600.0,1,1,0.0
-"Science and Policy Exchange (Montreal, QC)",Quebec,Canada,National Not for Profit,10000.0,1,1,0.0
+"Canadian Nutrition Society (Ottawa, Ontario)",Ontario,Canada,Society,15000.0,1,1,0.0
+Association for Policy Research ANALYTICA think tank,Unknown,Canada,government,14996.69,1,1,0.0
+Choice Ghana,Outside Canada,GH,other,14996.69,1,1,0.0
+Peer Ledger Inc.,Nova Scotia,Canada,company,13588.0,1,1,0.0
+StoreToDoor Technology Inc.,Saskatchewan,Canada,company,12548.5,8,1,0.0
+Olbia Software Inc.,British Columbia,Canada,company,12548.5,8,1,0.0
+Vize Labs Inc.,Saskatchewan,Canada,company,12548.5,8,1,0.0
+TalentClick Workforce Solutions Inc.,British Columbia,Canada,company,12548.5,8,1,0.0
+ReFrame Financial Group Inc.,British Columbia,Canada,company,12548.5,8,1,0.0
+LearningBranch Inc.,British Columbia,Canada,company,12548.5,8,1,0.0
+Interware Systems Inc.,Ontario,Canada,company,12548.5,8,1,0.0
+Community Innovation Lab,Ontario,Canada,other,11334.0,1,1,0.0
+Information and Communication Technology Council (ICTC) of Canada INC.,Ontario,Canada,company,11000.0,1,1,0.0
+ONG M’PETE / SEDJO,Outside Canada,CI,other,10682.75,1,1,0.0
+Unidad de Desarrollo Integral de la Mujer y la Familia,Unknown,Canada,company,10682.75,1,1,0.0
+Action Jeunesse (AJE) ONG,Outside Canada,BJ,other,10682.75,1,1,0.0
+Radio News Network Ltd T/A Uganda Radio Network,Outside Canada,UG,other,10682.75,1,1,0.0
+2631856 ALBERTA INC.,Alberta,Canada,company,10600.0,1,1,0.0
+Nathalie Furrer,Outside Canada,BE,other,10000.0,1,1,0.0
 Canada's Centre for Wireless and Digital Health Innovation,British Columbia,Canada,university,10000.0,1,1,0.0
-Owen Wong,Unknown,Canada,other,10000.0,1,1,0.0
-Alex Wilner and Casey Babb,Unknown,Canada,other,9900.0,1,1,0.0
+"Science and Policy Exchange (Montreal, QC)",Quebec,Canada,National Not for Profit,10000.0,1,1,0.0
+Owen Wong,Ontario,Canada,other,10000.0,1,1,0.0
+Alex Wilner and Casey Babb,Ontario,Canada,other,9900.0,1,1,0.0
 Alberta Cancer Foundation,Alberta,Canada,Foundation,9638.0,1,1,0.0
 Panda Rose Consulting Studios Inc.,Alberta,Canada,university,9000.0,2,2,0.0
-Genetec Inc.,Quebec,Canada,university,9000.0,2,2,0.0
 WeMesh Inc.,Ontario,Canada,university,9000.0,2,1,0.0
-Nepalese Community Society of Calgary (NCSC),Unknown,Canada,company,8231.5,1,1,0.0
+Genetec Inc.,Quebec,Canada,university,9000.0,2,2,0.0
+Nepalese Community Society of Calgary (NCSC),Alberta,Canada,company,8231.5,1,1,0.0
 OCE Inc.,Ontario,Canada,university,8000.0,1,1,0.0
-Screaming Power Inc.,Unknown,Canada,company,8000.0,1,1,0.0
+"Foucher, Samuel (Centre de recherche informatique de Montréal)",Unknown,Canada,other,7500.0,1,1,0.0
 The King's University College,Alberta,Canada,university,6750.0,3,1,0.0
 Mount Royal University,Alberta,Canada,university,6000.0,1,1,0.0
 Katholieke Universiteit of Leuven,Unknown,Canada,university,5502.0,1,1,0.0
-Blue Spurs Consulting Inc,New Brunswick,Canada,university,4500.0,1,1,0.0
-Aurora Wireless Networks Inc.,Alberta,Canada,university,4500.0,1,1,0.0
+"Larocque, Allison (Zedi Inc.)",Unknown,Canada,company,5147.28,1,1,0.0
+"Blake, Allyson (Invasive Plant Council of BC)",Unknown,Canada,other,5050.0,1,1,0.0
+National Cybersecurity Consortium,Ontario,Canada,other,4816.0,1,1,0.0
+TunnelBear Inc,Ontario,Canada,university,4500.0,1,1,0.0
+Supra Research and Development,British Columbia,Canada,university,4500.0,1,1,0.0
+Colibri Software Inc.,Nova Scotia,Canada,university,4500.0,1,1,0.0
 Brave Control Solutions,Ontario,Canada,university,4500.0,1,1,0.0
+TeamPages Inc,British Columbia,Canada,university,4500.0,1,1,0.0
 Index Exchange Inc.,Ontario,Canada,university,4500.0,1,1,0.0
 Vancosys,British Columbia,Canada,university,4500.0,1,1,0.0
-TunnelBear Inc,Ontario,Canada,university,4500.0,1,1,0.0
-Seccuris Inc.,Manitoba,Canada,university,4500.0,1,1,0.0
-Colibri Software Inc.,Nova Scotia,Canada,university,4500.0,1,1,0.0
-Supra Research and Development,British Columbia,Canada,university,4500.0,1,1,0.0
 Adroit Vista Predictions Inc.,Nova Scotia,Canada,university,4500.0,1,1,0.0
-RtTech Software Inc.,New Brunswick,Canada,university,4500.0,1,1,0.0
 Everynine Inc.,Ontario,Canada,university,4500.0,1,1,0.0
-TeamPages Inc,British Columbia,Canada,university,4500.0,1,1,0.0
+Aurora Wireless Networks Inc.,Alberta,Canada,university,4500.0,1,1,0.0
+RtTech Software Inc.,New Brunswick,Canada,university,4500.0,1,1,0.0
+Blue Spurs Consulting Inc,New Brunswick,Canada,university,4500.0,1,1,0.0
+Neisoft Inc.,Ontario,Canada,university,4500.0,1,1,0.0
+Seccuris Inc.,Manitoba,Canada,university,4500.0,1,1,0.0
 Tangam Gaming Inc,Ontario,Canada,university,4500.0,1,1,0.0
 T2 Systems Canada Inc.,British Columbia,Canada,university,4500.0,1,1,0.0
-Neisoft Inc.,Ontario,Canada,university,4500.0,1,1,0.0
-Quantum Secure Encryption Corp.,Unknown,Canada,company,3115.0,1,1,0.0
-Fibos Inc.,Unknown,Canada,company,3000.0,1,1,0.0
+Quantum Secure Encryption Corp.,British Columbia,Canada,company,3115.0,1,1,0.0
+iFIVEO Canada Inc.,Ontario,Canada,company,3000.0,8,1,0.0
+IPtoki Inc.,Quebec,Canada,company,3000.0,8,1,0.0
+Trulioo Information Services Inc.,British Columbia,Canada,company,3000.0,8,1,0.0
+Cogent Real-Time Systems Inc.,Ontario,Canada,company,3000.0,8,1,0.0
+Zerokey Inc.,Alberta,Canada,company,3000.0,8,1,0.0
+"Kintanar, Justine (ventureLAB)",Unknown,Canada,other,2500.0,1,1,0.0
 B.C. Centre for Excellence in HIV/AIDS (Vancouver),British Columbia,Canada,Research Institution,2500.0,1,1,0.0
 Humber College Institute of Technology & Advanced Learning,Ontario,Canada,university,2487.0,1,1,0.0
+"FÉDÉRATION FRANCO-TÉNOISE, LA",Northwest Territories,Canada,other,2000.0,1,1,0.0
 Montreal Heart Institute,Quebec,Canada,Research Institution,1500.0,1,1,0.0
+Samin Zaman,Alberta,Canada,other,1000.0,1,1,0.0

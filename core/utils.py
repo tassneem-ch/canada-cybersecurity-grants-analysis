@@ -73,6 +73,17 @@ def fast_fold(value: str | None) -> str:
     return _PUNCT_RE.sub(" ", str(value).lower().translate(_FOLD_TABLE)).strip()
 
 
+def fold_accents(value: str | None) -> str:
+    """Lowercase and fold accents only (no punctuation stripping).
+
+    Used by the bulk prefilter, where a full punctuation regex would dominate
+    the cost of scanning millions of rows.
+    """
+    if not value:
+        return ""
+    return str(value).lower().translate(_FOLD_TABLE)
+
+
 def split_name(full_name: str | None) -> tuple[str | None, str | None]:
     """Best-effort split supporting 'Last, First', 'First Last' and French particles."""
     name = clean_text(full_name)

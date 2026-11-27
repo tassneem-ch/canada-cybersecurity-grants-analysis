@@ -1,9 +1,9 @@
 ﻿Field,Total,Missing,Missing_Pct
-Project title missing,4585,0,0.0
-Project start date missing,4585,3940,85.93
-Project has no institution link,4585,32,0.7
-Project has no researcher link,4585,344,7.5
-Award amount missing,11970,0,0.0
-Award fiscal year missing,11970,0,0.0
-Award grant identifier missing,11970,866,7.23
+Project title missing,4739,0,0.0
+Project start date missing,4739,3933,82.99
+Project has no institution link,4739,32,0.68
+Project has no researcher link,4739,498,10.51
+Award amount missing,12138,0,0.0
+Award fiscal year missing,12138,0,0.0
+Award grant identifier missing,12138,866,7.13
 Researcher ORCID missing,6057,5937,98.02

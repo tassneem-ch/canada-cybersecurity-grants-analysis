@@ -26,7 +26,9 @@ Delivered in `v0.1.0`:
 
 - 38-source registry across groups A–F and ACADEMIC, with status and limitations.
 - Award-level collectors for NSERC, SSHRC, CIHR, FRQ, NCC, CSIN attribution and
-  Government of Canada proactive disclosure (`gc_grants`).
+  Government of Canada proactive disclosure (`gc_grants`), including a bulk
+  mode (`python main.py gc-bulk`) that streams the full 2.4 GB federal CSV and
+  collapses amendments to the latest value.
 - Discovery-only collectors for research centres, partner inventory,
   OpenAlex/Crossref enrichment and availability probes for blocked sources.
 - 24-category bilingual taxonomy with exact-keyword classification and an
@@ -37,7 +39,7 @@ Delivered in `v0.1.0`:
 - Ten-sheet Excel workbook, source inventory and audit reports.
 - 27 automated tests and a documented, reproducible CLI.
 
-**Current snapshot:** 4,585 projects · 11,970 award records · CAD 1.08B
+**Current snapshot:** 4,739 projects · 12,138 award records · CAD 1.25B
 preferred-award total · fiscal years 1991–2027.
 
 ---

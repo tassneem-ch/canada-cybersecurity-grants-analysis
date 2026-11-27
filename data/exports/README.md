@@ -19,4 +19,4 @@ Raw source files and the SQLite database are intentionally **not** committed.
 They are large and reproducible with `python main.py full` (or
 `python main.py incremental`).
 
-Snapshot: 2026-11-26 · 4,585 projects · 11,970 award records.
+Snapshot: 2026-11-27 · 4,739 projects · 12,138 award records.

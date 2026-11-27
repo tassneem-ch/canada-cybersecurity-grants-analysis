@@ -14,7 +14,7 @@ scrapers/                polite HTTP, dataset discovery, per-source collectors
   frq_scraper.py         FRQ funding lists (FY2018-19–2023-24)
   ncc_scraper.py         NCC funded projects (2023–2025)
   csin_scraper.py        CSIN attribution on NCC records
-  government_scraper.py  GC proactive disclosure (gc_grants)
+  government_scraper.py  GC proactive disclosure (gc_grants): search + 2.4 GB bulk CSV
   discovery.py           centres, partners, OpenAlex/Crossref, availability probes
         │
         ▼

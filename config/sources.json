@@ -620,7 +620,7 @@
         "programs": [
           "All federal grants and contributions"
         ],
-        "access_method": "search_api",
+        "access_method": "search_api + bulk_csv",
         "status": "integrated",
         "datasets": [
           {
@@ -631,8 +631,8 @@
             "latest_year": 2026
           }
         ],
-        "historical_coverage": "Rolling proactive-disclosure records; keyword search returns agreement-level records",
-        "limitations": "Full CSV is ~2.4 GB; the search endpoint is used with targeted keywords. Records include grants, contributions and other transfer payments, not only research grants.",
+        "historical_coverage": "Rolling proactive-disclosure records; the bulk CSV covers all published agreements, while keyword search is limited to the first result page because robots.txt disallows deep paging.",
+        "limitations": "Full CSV is ~2.4 GB (about 1.38 million rows including amendments); `python main.py gc-bulk` streams and filters it locally. Search mode reads only the first page per keyword/year because robots.txt disallows `page=`. Amendments are collapsed to the latest amendment number. Records include grants, contributions and other transfer payments, not only research grants.",
         "collector": "scrapers.government_scraper",
         "evidence_level": "A"
       }

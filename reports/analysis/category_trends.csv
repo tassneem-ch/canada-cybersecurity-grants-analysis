@@ -199,7 +199,7 @@
 2011,digital_forensics,34175.0,2,Digital Forensics
 2011,iot_security,19000.0,1,Internet of Things Security
 2012,privacy_data_protection,5101802.0,95,Privacy and Data Protection
-2012,cryptography,4591244.0,107,Cryptography
+2012,cryptography,4741244.0,108,Cryptography
 2012,malware,1889752.0,18,Malware Detection
 2012,identity_access,1674094.0,25,Identity and Access Management
 2012,network_security,1077337.0,36,Network Security
@@ -261,7 +261,7 @@
 2014,ai_cybersecurity,35000.0,1,Artificial Intelligence and Cybersecurity
 2014,ics_security,25000.0,1,Industrial Control Systems Security
 2015,privacy_data_protection,6796062.0,125,Privacy and Data Protection
-2015,cryptography,3788162.0,99,Cryptography
+2015,cryptography,3970112.0,100,Cryptography
 2015,emerging,1566650.0,30,Other Emerging Cybersecurity Topics
 2015,malware,1551665.0,16,Malware Detection
 2015,secure_communications,1248518.0,29,Secure Communications
@@ -281,8 +281,8 @@
 2015,ics_security,22000.0,1,Industrial Control Systems Security
 2015,awareness_social_engineering,7326.0,1,Security Awareness and Social Engineering
 2016,privacy_data_protection,9039365.0,140,Privacy and Data Protection
-2016,cryptography,3753261.0,96,Cryptography
-2016,emerging,2758006.0,28,Other Emerging Cybersecurity Topics
+2016,cryptography,3571311.0,95,Cryptography
+2016,emerging,2823356.0,29,Other Emerging Cybersecurity Topics
 2016,secure_communications,1616515.0,28,Secure Communications
 2016,network_security,887878.0,25,Network Security
 2016,identity_access,667357.96,17,Identity and Access Management
@@ -302,9 +302,9 @@
 2016,cloud_security,25000.0,1,Cloud Security
 2016,ai_cybersecurity,23350.0,1,Artificial Intelligence and Cybersecurity
 2017,secure_communications,11615224.0,34,Secure Communications
-2017,privacy_data_protection,9339179.0,147,Privacy and Data Protection
+2017,privacy_data_protection,9752279.0,148,Privacy and Data Protection
+2017,emerging,6258560.86,46,Other Emerging Cybersecurity Topics
 2017,cryptography,4571476.0,99,Cryptography
-2017,emerging,3507974.0,46,Other Emerging Cybersecurity Topics
 2017,authentication,1052608.0,20,Authentication
 2017,malware,789100.0,16,Malware Detection
 2017,critical_infrastructure,788837.0,10,Critical Infrastructure Security
@@ -322,207 +322,203 @@
 2017,ics_security,57000.0,4,Industrial Control Systems Security
 2017,distributed_systems_security,54000.0,1,Distributed Systems Security
 2017,blockchain_security,20000.0,1,Blockchain Security
+2018,emerging,19113357.42,79,Other Emerging Cybersecurity Topics
 2018,secure_communications,14254368.0,43,Secure Communications
-2018,privacy_data_protection,12561836.0,170,Privacy and Data Protection
-2018,emerging,5768258.0,58,Other Emerging Cybersecurity Topics
-2018,cryptography,4172650.0,104,Cryptography
-2018,iot_security,1378214.0,26,Internet of Things Security
+2018,privacy_data_protection,13250836.0,174,Privacy and Data Protection
+2018,cybercrime,5014370.07,27,Cybercrime
+2018,cryptography,4513805.28,109,Cryptography
+2018,iot_security,1595214.0,27,Internet of Things Security
+2018,identity_access,1295500.0,17,Identity and Access Management
+2018,network_security,1239004.0,26,Network Security
 2018,authentication,1183571.0,18,Authentication
-2018,malware,1158473.0,28,Malware Detection
-2018,network_security,740704.0,24,Network Security
-2018,cybercrime,714199.0,22,Cybercrime
+2018,malware,1119973.0,28,Malware Detection
+2018,post_quantum,1041215.0,11,Post-Quantum Cryptography
+2018,digital_forensics,1024074.0,2,Digital Forensics
 2018,cloud_security,672825.0,3,Cloud Security
 2018,critical_infrastructure,612970.0,9,Critical Infrastructure Security
-2018,identity_access,545500.0,16,Identity and Access Management
+2018,software_app_security,506000.0,11,Software and Application Security
 2018,intrusion_detection,401918.0,8,Intrusion Detection
-2018,post_quantum,344345.0,9,Post-Quantum Cryptography
 2018,governance_policy,333299.0,5,Cybersecurity Governance and Policy
-2018,software_app_security,330000.0,9,Software and Application Security
-2018,awareness_social_engineering,282918.0,12,Security Awareness and Social Engineering
-2018,ics_security,228974.0,5,Industrial Control Systems Security
+2018,awareness_social_engineering,305918.0,13,Security Awareness and Social Engineering
+2018,ics_security,278453.0,6,Industrial Control Systems Security
 2018,ai_cybersecurity,199420.0,6,Artificial Intelligence and Cybersecurity
 2018,blockchain_security,182650.0,1,Blockchain Security
 2018,human_centric,143750.0,4,Human-Centric Cybersecurity
 2018,distributed_systems_security,82000.0,2,Distributed Systems Security
-2018,digital_forensics,24074.0,1,Digital Forensics
-2019,emerging,55858893.0,82,Other Emerging Cybersecurity Topics
-2019,privacy_data_protection,10757742.0,171,Privacy and Data Protection
-2019,awareness_social_engineering,5837957.0,37,Security Awareness and Social Engineering
-2019,cryptography,4958302.0,113,Cryptography
-2019,network_security,2448433.0,29,Network Security
+2019,emerging,97936672.55,86,Other Emerging Cybersecurity Topics
+2019,privacy_data_protection,10741742.0,171,Privacy and Data Protection
+2019,awareness_social_engineering,5756957.0,36,Security Awareness and Social Engineering
+2019,cryptography,5137474.0,113,Cryptography
 2019,secure_communications,2098084.0,36,Secure Communications
+2019,network_security,1950133.0,27,Network Security
 2019,authentication,1533477.0,17,Authentication
-2019,identity_access,1365000.0,14,Identity and Access Management
 2019,iot_security,1294440.0,27,Internet of Things Security
+2019,cybercrime,1075002.15,24,Cybercrime
 2019,malware,1010209.0,21,Malware Detection
-2019,cybercrime,865561.0,23,Cybercrime
 2019,critical_infrastructure,735252.0,14,Critical Infrastructure Security
+2019,identity_access,615000.0,13,Identity and Access Management
 2019,intrusion_detection,524249.0,9,Intrusion Detection
 2019,software_app_security,495400.0,8,Software and Application Security
 2019,governance_policy,422792.0,5,Cybersecurity Governance and Policy
 2019,blockchain_security,401667.0,4,Blockchain Security
+2019,ics_security,374581.0,7,Industrial Control Systems Security
 2019,human_centric,288580.0,3,Human-Centric Cybersecurity
-2019,ics_security,275831.0,6,Industrial Control Systems Security
 2019,post_quantum,251025.0,5,Post-Quantum Cryptography
 2019,ai_cybersecurity,218440.0,5,Artificial Intelligence and Cybersecurity
 2019,cloud_security,148000.0,2,Cloud Security
 2019,distributed_systems_security,65258.0,2,Distributed Systems Security
-2020,emerging,62595072.51,93,Other Emerging Cybersecurity Topics
-2020,secure_communications,14140855.0,42,Secure Communications
-2020,privacy_data_protection,12657886.4,198,Privacy and Data Protection
-2020,cryptography,5387764.0,110,Cryptography
-2020,cybercrime,2846914.8,17,Cybercrime
-2020,iot_security,1610900.0,32,Internet of Things Security
-2020,awareness_social_engineering,1549046.0,38,Security Awareness and Social Engineering
-2020,authentication,1267623.0,18,Authentication
+2020,emerging,21632993.99,105,Other Emerging Cybersecurity Topics
+2020,secure_communications,16317835.0,44,Secure Communications
+2020,privacy_data_protection,12907886.4,201,Privacy and Data Protection
+2020,cryptography,5532584.0,108,Cryptography
+2020,awareness_social_engineering,3059143.0,40,Security Awareness and Social Engineering
+2020,digital_forensics,2079000.0,3,Digital Forensics
+2020,iot_security,1669400.0,33,Internet of Things Security
+2020,authentication,1617623.0,19,Authentication
+2020,network_security,1447368.0,27,Network Security
 2020,malware,1262428.0,22,Malware Detection
-2020,network_security,1247368.0,26,Network Security
-2020,software_app_security,911700.0,15,Software and Application Security
+2020,software_app_security,1023700.0,16,Software and Application Security
+2020,identity_access,850840.0,16,Identity and Access Management
 2020,critical_infrastructure,784000.0,16,Critical Infrastructure Security
-2020,identity_access,773408.0,15,Identity and Access Management
+2020,cybercrime,748498.0,14,Cybercrime
 2020,post_quantum,713822.0,9,Post-Quantum Cryptography
 2020,blockchain_security,542567.0,5,Blockchain Security
 2020,ai_cybersecurity,477940.0,9,Artificial Intelligence and Cybersecurity
+2020,ics_security,454000.0,5,Industrial Control Systems Security
 2020,intrusion_detection,335000.0,5,Intrusion Detection
 2020,governance_policy,332000.0,4,Cybersecurity Governance and Policy
 2020,cloud_security,148000.0,2,Cloud Security
-2020,ics_security,134000.0,3,Industrial Control Systems Security
 2020,distributed_systems_security,112000.0,3,Distributed Systems Security
 2020,human_centric,69000.0,2,Human-Centric Cybersecurity
 2020,ml_security,56000.0,2,Machine Learning Security
-2020,digital_forensics,29000.0,1,Digital Forensics
-2021,emerging,14464388.98,95,Other Emerging Cybersecurity Topics
+2021,emerging,17745784.0,107,Other Emerging Cybersecurity Topics
 2021,secure_communications,13411355.0,37,Secure Communications
-2021,privacy_data_protection,10579527.0,187,Privacy and Data Protection
-2021,awareness_social_engineering,6112100.0,62,Security Awareness and Social Engineering
-2021,cryptography,4591624.0,84,Cryptography
-2021,authentication,2892903.0,19,Authentication
-2021,critical_infrastructure,2644536.0,21,Critical Infrastructure Security
-2021,iot_security,2225500.0,32,Internet of Things Security
-2021,malware,1841377.0,18,Malware Detection
+2021,privacy_data_protection,13301527.0,188,Privacy and Data Protection
+2021,cryptography,4861653.0,88,Cryptography
+2021,awareness_social_engineering,4652003.0,61,Security Awareness and Social Engineering
+2021,authentication,2922903.0,20,Authentication
+2021,iot_security,2300500.0,33,Internet of Things Security
+2021,critical_infrastructure,2123276.0,20,Critical Infrastructure Security
+2021,malware,1649377.0,17,Malware Detection
 2021,network_security,1592279.0,24,Network Security
+2021,post_quantum,1222491.0,9,Post-Quantum Cryptography
 2021,software_app_security,886700.0,15,Software and Application Security
 2021,cybercrime,879895.0,19,Cybercrime
-2021,identity_access,771485.0,18,Identity and Access Management
-2021,post_quantum,671667.0,8,Post-Quantum Cryptography
+2021,identity_access,849013.88,20,Identity and Access Management
 2021,ai_cybersecurity,645440.0,10,Artificial Intelligence and Cybersecurity
-2021,ics_security,509000.0,5,Industrial Control Systems Security
 2021,blockchain_security,447913.0,7,Blockchain Security
 2021,governance_policy,422238.0,6,Cybersecurity Governance and Policy
 2021,cloud_security,284000.0,4,Cloud Security
 2021,intrusion_detection,254000.0,3,Intrusion Detection
+2021,ics_security,159000.0,4,Industrial Control Systems Security
 2021,distributed_systems_security,87000.0,2,Distributed Systems Security
 2021,digital_forensics,69782.0,2,Digital Forensics
 2021,ml_security,56000.0,2,Machine Learning Security
 2021,human_centric,26000.0,1,Human-Centric Cybersecurity
-2022,emerging,20066653.0,115,Other Emerging Cybersecurity Topics
+2022,emerging,44300910.0,125,Other Emerging Cybersecurity Topics
 2022,secure_communications,17268172.0,54,Secure Communications
-2022,privacy_data_protection,14531938.19,224,Privacy and Data Protection
-2022,cryptography,6298644.59,112,Cryptography
-2022,awareness_social_engineering,3524570.11,67,Security Awareness and Social Engineering
-2022,malware,2420650.0,15,Malware Detection
-2022,iot_security,2205312.0,39,Internet of Things Security
-2022,identity_access,2025960.88,16,Identity and Access Management
+2022,privacy_data_protection,15051081.44,227,Privacy and Data Protection
+2022,cryptography,6943043.59,113,Cryptography
+2022,malware,5495650.0,17,Malware Detection
+2022,awareness_social_engineering,3574570.11,68,Security Awareness and Social Engineering
+2022,iot_security,2569312.0,41,Internet of Things Security
+2022,ics_security,2249000.0,8,Industrial Control Systems Security
+2022,identity_access,2038190.5,16,Identity and Access Management
 2022,network_security,1842776.0,30,Network Security
 2022,critical_infrastructure,1744499.0,23,Critical Infrastructure Security
-2022,cybercrime,1241225.0,21,Cybercrime
+2022,cybercrime,1706048.0,22,Cybercrime
+2022,software_app_security,1208000.0,18,Software and Application Security
 2022,post_quantum,1092751.0,8,Post-Quantum Cryptography
-2022,software_app_security,1073000.0,17,Software and Application Security
-2022,authentication,1021258.0,22,Authentication
+2022,authentication,1066258.0,22,Authentication
 2022,ai_cybersecurity,874167.0,11,Artificial Intelligence and Cybersecurity
 2022,blockchain_security,449454.0,7,Blockchain Security
 2022,governance_policy,384956.0,6,Cybersecurity Governance and Policy
 2022,cloud_security,329000.0,3,Cloud Security
 2022,ml_security,220000.0,6,Machine Learning Security
-2022,ics_security,216000.0,6,Industrial Control Systems Security
 2022,intrusion_detection,211000.0,5,Intrusion Detection
 2022,human_centric,86000.0,1,Human-Centric Cybersecurity
 2022,digital_forensics,63175.0,2,Digital Forensics
 2022,distributed_systems_security,33000.0,1,Distributed Systems Security
-2023,emerging,50675447.04,140,Other Emerging Cybersecurity Topics
-2023,awareness_social_engineering,23360457.0,83,Security Awareness and Social Engineering
-2023,privacy_data_protection,19443526.0,246,Privacy and Data Protection
-2023,cryptography,11198951.0,111,Cryptography
-2023,secure_communications,10894028.0,59,Secure Communications
-2023,malware,3732500.0,15,Malware Detection
-2023,network_security,3466666.0,33,Network Security
+2023,emerging,51144560.44,146,Other Emerging Cybersecurity Topics
+2023,awareness_social_engineering,26959175.0,86,Security Awareness and Social Engineering
+2023,privacy_data_protection,19678526.0,247,Privacy and Data Protection
+2023,secure_communications,10423874.0,58,Secure Communications
+2023,cryptography,8314772.0,106,Cryptography
+2023,network_security,3966666.0,34,Network Security
 2023,critical_infrastructure,3074141.0,36,Critical Infrastructure Security
-2023,software_app_security,2569898.0,29,Software and Application Security
+2023,cybercrime,2701222.65,18,Cybercrime
+2023,software_app_security,2434898.0,28,Software and Application Security
 2023,ai_cybersecurity,2038622.5,23,Artificial Intelligence and Cybersecurity
 2023,iot_security,1768100.0,35,Internet of Things Security
 2023,post_quantum,1501551.0,9,Post-Quantum Cryptography
 2023,governance_policy,1393597.15,8,Cybersecurity Governance and Policy
 2023,authentication,899286.0,19,Authentication
-2023,cybercrime,743779.0,17,Cybercrime
-2023,identity_access,724690.5,16,Identity and Access Management
-2023,blockchain_security,527598.12,9,Blockchain Security
+2023,malware,732500.0,14,Malware Detection
+2023,identity_access,720277.0,15,Identity and Access Management
+2023,blockchain_security,627598.12,10,Blockchain Security
 2023,cloud_security,364000.0,4,Cloud Security
 2023,intrusion_detection,357000.0,5,Intrusion Detection
 2023,ml_security,275000.0,7,Machine Learning Security
-2023,ics_security,85000.0,3,Industrial Control Systems Security
+2023,ics_security,181600.0,4,Industrial Control Systems Security
 2023,distributed_systems_security,33000.0,1,Distributed Systems Security
 2023,digital_forensics,29000.0,1,Digital Forensics
-2024,emerging,46200962.32,141,Other Emerging Cybersecurity Topics
-2024,privacy_data_protection,42362304.87,260,Privacy and Data Protection
+2024,emerging,95120890.78,153,Other Emerging Cybersecurity Topics
+2024,privacy_data_protection,43089674.87,264,Privacy and Data Protection
+2024,ai_cybersecurity,28593562.0,26,Artificial Intelligence and Cybersecurity
 2024,secure_communications,14674271.33,76,Secure Communications
-2024,awareness_social_engineering,13840827.36,102,Security Awareness and Social Engineering
+2024,cybercrime,13605058.13,23,Cybercrime
+2024,awareness_social_engineering,11340827.36,101,Security Awareness and Social Engineering
 2024,cryptography,7276476.33,105,Cryptography
-2024,network_security,4383076.26,33,Network Security
-2024,malware,3570753.94,21,Malware Detection
+2024,malware,3545627.94,21,Malware Detection
 2024,critical_infrastructure,3268224.33,36,Critical Infrastructure Security
+2024,network_security,2462451.33,31,Network Security
 2024,iot_security,1888000.0,33,Internet of Things Security
-2024,software_app_security,1683177.33,26,Software and Application Security
-2024,ai_cybersecurity,1568562.0,24,Artificial Intelligence and Cybersecurity
-2024,cybercrime,1520062.0,16,Cybercrime
-2024,post_quantum,1311551.0,13,Post-Quantum Cryptography
+2024,software_app_security,1698177.33,27,Software and Application Security
+2024,post_quantum,1578241.0,14,Post-Quantum Cryptography
 2024,governance_policy,1302014.0,6,Cybersecurity Governance and Policy
-2024,identity_access,1211110.33,17,Identity and Access Management
+2024,identity_access,1157897.33,16,Identity and Access Management
 2024,blockchain_security,1058749.0,7,Blockchain Security
 2024,authentication,812786.0,19,Authentication
-2024,ics_security,710000.0,4,Industrial Control Systems Security
+2024,ics_security,785000.0,5,Industrial Control Systems Security
 2024,ml_security,466622.5,9,Machine Learning Security
 2024,cloud_security,233000.0,2,Cloud Security
 2024,intrusion_detection,151000.0,5,Intrusion Detection
 2024,distributed_systems_security,33000.0,1,Distributed Systems Security
 2024,digital_forensics,29000.0,1,Digital Forensics
-2025,emerging,46592767.2,136,Other Emerging Cybersecurity Topics
-2025,privacy_data_protection,28797418.0,244,Privacy and Data Protection
-2025,secure_communications,14978235.0,80,Secure Communications
-2025,cryptography,6908180.0,98,Cryptography
-2025,critical_infrastructure,4045612.62,50,Critical Infrastructure Security
-2025,awareness_social_engineering,3591904.0,35,Security Awareness and Social Engineering
+2025,emerging,67986608.53,162,Other Emerging Cybersecurity Topics
+2025,privacy_data_protection,28597418.0,243,Privacy and Data Protection
+2025,secure_communications,15173235.0,82,Secure Communications
+2025,cryptography,9497072.0,101,Cryptography
+2025,critical_infrastructure,4095412.62,51,Critical Infrastructure Security
+2025,awareness_social_engineering,3277393.0,37,Security Awareness and Social Engineering
 2025,ai_cybersecurity,3221354.0,35,Artificial Intelligence and Cybersecurity
 2025,software_app_security,2956526.0,31,Software and Application Security
-2025,post_quantum,2186570.0,21,Post-Quantum Cryptography
-2025,iot_security,2103491.4,29,Internet of Things Security
-2025,network_security,1878622.0,29,Network Security
-2025,malware,937374.0,17,Malware Detection
-2025,identity_access,781664.0,15,Identity and Access Management
+2025,post_quantum,2375570.0,23,Post-Quantum Cryptography
+2025,network_security,2039622.0,31,Network Security
+2025,iot_security,2028491.4,28,Internet of Things Security
+2025,intrusion_detection,1153500.0,7,Intrusion Detection
+2025,malware,1032500.0,18,Malware Detection
+2025,cybercrime,966480.0,9,Cybercrime
+2025,ics_security,737000.0,5,Industrial Control Systems Security
 2025,authentication,697000.0,17,Authentication
-2025,cybercrime,531514.0,8,Cybercrime
-2025,ics_security,407000.0,3,Industrial Control Systems Security
+2025,identity_access,672100.0,14,Identity and Access Management
 2025,ml_security,401000.0,8,Machine Learning Security
-2025,cloud_security,283000.0,3,Cloud Security
-2025,governance_policy,232000.0,3,Cybersecurity Governance and Policy
+2025,cloud_security,358000.0,4,Cloud Security
+2025,governance_policy,325588.0,6,Cybersecurity Governance and Policy
 2025,blockchain_security,191000.0,4,Blockchain Security
-2025,intrusion_detection,153500.0,6,Intrusion Detection
 2025,distributed_systems_security,99500.0,2,Distributed Systems Security
 2025,digital_forensics,29000.0,1,Digital Forensics
-2026,emerging,21390735.21,24,Other Emerging Cybersecurity Topics
-2026,cryptography,1033892.0,4,Cryptography
-2026,cybercrime,621480.0,1,Cybercrime
-2026,awareness_social_engineering,470652.0,4,Security Awareness and Social Engineering
-2026,iot_security,200000.0,1,Internet of Things Security
-2026,malware,145000.0,2,Malware Detection
-2026,privacy_data_protection,80012.0,1,Privacy and Data Protection
-2026,cloud_security,75000.0,1,Cloud Security
-2026,critical_infrastructure,49800.0,1,Critical Infrastructure Security
-2026,network_security,11000.0,1,Network Security
-2027,emerging,6010857.0,15,Other Emerging Cybersecurity Topics
-2027,digital_forensics,1029361.54,1,Digital Forensics
-2027,distributed_systems_security,370000.0,1,Distributed Systems Security
-2027,identity_access,364158.0,2,Identity and Access Management
-2027,cryptography,263297.0,3,Cryptography
-2027,critical_infrastructure,75000.0,1,Critical Infrastructure Security
-2027,post_quantum,75000.0,1,Post-Quantum Cryptography
-2027,privacy_data_protection,50000.0,1,Privacy and Data Protection
+2026,emerging,9542440.25,17,Other Emerging Cybersecurity Topics
+2026,post_quantum,4575000.0,2,Post-Quantum Cryptography
+2026,software_app_security,2521543.0,1,Software and Application Security
+2026,governance_policy,1029361.54,1,Cybersecurity Governance and Policy
+2026,privacy_data_protection,564989.0,4,Privacy and Data Protection
+2026,iot_security,450000.0,1,Internet of Things Security
+2026,distributed_systems_security,370000.0,1,Distributed Systems Security
+2026,identity_access,364158.0,2,Identity and Access Management
+2026,cryptography,253297.0,2,Cryptography
+2026,ics_security,75000.0,1,Industrial Control Systems Security
+2026,ai_cybersecurity,75000.0,1,Artificial Intelligence and Cybersecurity
+2026,network_security,30000.0,1,Network Security
+2026,awareness_social_engineering,6000.0,1,Security Awareness and Social Engineering
+2027,cryptography,10000.0,1,Cryptography

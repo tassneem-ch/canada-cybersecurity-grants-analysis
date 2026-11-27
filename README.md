@@ -16,8 +16,9 @@ database-agnostic and a generated PostgreSQL DDL file is included.
 
 **Status:** `v0.1.0` — data foundation complete. Phase 2 (reproducible analysis)
 is under way: the query layer, notebooks and a generated
-[analysis report](reports/ANALYSIS_REPORT.md) are in place. The next phases are
-ML/NLP and a public dashboard. See [ROADMAP.md](ROADMAP.md),
+[analysis report](reports/ANALYSIS_REPORT.md) are in place, and federal coverage
+was expanded with the full bulk CSV (`python main.py gc-bulk`). The next phases
+are ML/NLP and a public dashboard. See [ROADMAP.md](ROADMAP.md),
 [docs/ANALYSIS_PLAN.md](docs/ANALYSIS_PLAN.md),
 [docs/ML_PLAN.md](docs/ML_PLAN.md) and
 [docs/DASHBOARD_SPEC.md](docs/DASHBOARD_SPEC.md).
@@ -73,28 +74,29 @@ recorded as blocked rather than scraped.
 
 | Metric | Value |
 |---|---|
-| Projects | 4,585 |
-| Award records (all components) | 11,970 |
+| Projects | 4,739 |
+| Award records (all components) | 12,138 |
 | Researchers | 6,057 |
 | Researchers with ORCID (OpenAlex/Crossref) | 120 |
-| Institutions | 640 |
+| Institutions | 765 |
 | Research centres (discovery) | 2 |
 | Partnerships | 2,239 |
 | Raw source records retained | 23,046 |
-| Preferred-award total | CAD 1,082,217,408 |
-| Level A total | CAD 1,073,472,752 |
+| Preferred-award total | CAD 1,247,650,300 |
+| Level A total | CAD 1,238,905,644 |
 | Level B total (FRQ derived labels) | CAD 8,744,656 |
 | Fiscal years | 1991–2027 |
 
 Preferred-award amounts per source: NSERC 610,901,011; GC proactive disclosure
-196,590,283; CIHR 120,684,959; SSHRC 95,480,766; NCC 49,815,733; FRQ 8,744,656.
+362,023,174; CIHR 120,684,959; SSHRC 95,480,766; NCC 49,815,733; FRQ 8,744,656.
 
 The total mixes total-award commitments (NCC, GC, CIHR totals) with annual
 expenditures where no total is published (NSERC, SSHRC, CIHR payments). It is a
 consistent, non-double-counted sum of the best available figure per project, not
-an inflation-adjusted or like-for-like comparison. Deduplication merged 813
-projects and 40 researchers; 962 project pairs and 939 researcher pairs remain
-queued for human review.
+an inflation-adjusted or like-for-like comparison. The GC figure includes the
+full federal bulk CSV (cyber-specific title matches only), not just the search
+slices. Deduplication merged 827 projects and 40 researchers; 972 project pairs
+and 939 researcher pairs remain queued for human review.
 
 ---
 
@@ -111,6 +113,12 @@ python main.py full
 # Or run only one source / selected years
 python main.py single-source --source gc_grants
 python main.py single-source --source cihr --years 2023 2024
+
+# Maximum federal coverage: stream the full 2.4 GB proactive-disclosure CSV
+# (about 1.38 million rows including amendments) and keep cyber agreements.
+# Cached under data/raw/gc_grants/ and resumed in 32 MB ranges; the first run
+# downloads 2.4 GB, later runs reuse the cache.
+python main.py gc-bulk
 
 # Discovery-only sources (no awards): research centres, partner inventory,
 # OpenAlex/ORCID/Crossref enrichment and availability probes for blocked sources
@@ -190,7 +198,7 @@ scrapers/
   cihr_scraper.py      CIHR annual XLSX workbooks (FY2000-01 to 2026-27)
   frq_scraper.py       FRQ annual funding lists (FY2018-19 to 2023-24)
   ncc_scraper.py       NCC funded-project pages (2023-2025)
-  government_scraper.py  Federal proactive disclosure (grants and contributions)
+  government_scraper.py  Federal proactive disclosure (search + 2.4 GB bulk CSV)
   discovery.py         discovery-only collectors and availability probes
                        (OpenAlex/ORCID/Crossref, centres, partners, blocked sources)
 processing/
@@ -440,6 +448,14 @@ generation.
   `OPENALEX_API_KEY` to use a personal key. A keyed run enriched 119 existing
   researchers and raised ORCID coverage to 120. **ORCID** remains blocked by
   its own `robots.txt`.
+- **Federal grants** are fully covered only in `gc-bulk` mode, which streams
+  the published 2.4 GB CSV. The default search mode reads the first result page
+  per keyword/year because `search.open.canada.ca/robots.txt` disallows
+  `page=` deep paging and `sort=`. Bulk mode caches the CSV locally, collapses
+  amendments to the latest amendment number, and requires a curated
+  cyber-specific anchor (generic `security`, `privacy`, `identity` or `data`
+  terms are not enough). A core cyber term in the **title** is required; numeric
+  titles are recovered only for a very confident core-technical match.
 - **CIHR** publishes one workbook per fiscal year. All 27 published workbooks
   (2000-01 through 2026-27 Q2) were downloaded and processed. Downloads are
   resumable and validated against `Content-Length` plus a completion marker, so

@@ -1,13 +1,13 @@
 # Data Quality Report
 
-Generated: 2026-11-26 21:25 UTC
+Generated: 2026-11-27 22:51 UTC
 
 ## Totals
 
 | Metric | Value |
 |---|---|
-| Projects | 4585 |
-| Award records | 11970 |
+| Projects | 4739 |
+| Award records | 12138 |
 | Projects without any award amount | 0 |
 | Fiscal year range | 1991–2027 |
 
@@ -15,7 +15,7 @@ Generated: 2026-11-26 21:25 UTC
 
 | Level | Projects |
 |---|---|
-| A | 4507 |
+| A | 4661 |
 | B | 78 |
 
 Level A records alone are used in definitive rankings; B/C records are exported in the
@@ -25,44 +25,44 @@ Level A records alone are used in definitive rankings; B/C records are exported 
 
 | Category | Projects |
 |---|---|
-| privacy_data_protection | 1235 |
-| cryptography | 690 |
-| emerging | 607 |
-| awareness_social_engineering | 314 |
-| secure_communications | 277 |
-| network_security | 201 |
-| malware | 172 |
-| cybercrime | 162 |
-| authentication | 148 |
+| privacy_data_protection | 1252 |
+| cryptography | 693 |
+| emerging | 685 |
+| awareness_social_engineering | 317 |
+| secure_communications | 280 |
+| network_security | 203 |
+| cybercrime | 174 |
+| malware | 171 |
+| authentication | 150 |
 | identity_access | 139 |
-| critical_infrastructure | 103 |
-| software_app_security | 103 |
-| iot_security | 99 |
-| ai_cybersecurity | 69 |
-| intrusion_detection | 59 |
-| post_quantum | 51 |
-| governance_policy | 47 |
-| ics_security | 29 |
-| blockchain_security | 16 |
+| software_app_security | 108 |
+| iot_security | 103 |
+| critical_infrastructure | 101 |
+| ai_cybersecurity | 72 |
+| intrusion_detection | 60 |
+| post_quantum | 58 |
+| governance_policy | 51 |
+| ics_security | 39 |
+| blockchain_security | 17 |
 | cloud_security | 14 |
 | distributed_systems_security | 14 |
 | ml_security | 14 |
-| digital_forensics | 11 |
+| digital_forensics | 13 |
 | human_centric | 11 |
 
 ## Review queue
 
 | Entity | Open items |
 |---|---|
-| project | 503 |
+| project | 511 |
 | researcher | 846 |
 
 ## Deduplication
 
 | Decision | Pairs |
 |---|---|
-| auto_merge | 853 |
-| review | 1901 |
+| auto_merge | 867 |
+| review | 1911 |
 
 ## Known limitations
 

@@ -1,6 +1,6 @@
 # Collection Report
 
-Generated: 2026-11-26 21:25 UTC
+Generated: 2026-11-27 22:51 UTC
 
 Coverage is reported for every source in `config/sources.json`, including sources that
 could not be integrated. A source is only marked *integrated* when records were persisted.
@@ -34,7 +34,7 @@ could not be integrated. A source is only marked *integrated* when records were 
 | E | PS | partial | 0 | 0 | Contract and contribution data are distinguished from research grants. |
 | E | DRDC | partial | 0 | 0 | Defence procurement data is often redacted; contracts are tagged as contracts, not grants. |
 | E | Provincial and territorial governments | partial | 0 | 0 | Award-level data is published inconsistently; only explicit amounts are recorded. |
-| E | Government of Canada proactive disclosure - grants and contributions | integrated | 263 | 196,590,283 | Full CSV is ~2.4 GB; the search endpoint is used with targeted keywords. Records include grants, contributions and other transfer payments, not only research grants. |
+| E | Government of Canada proactive disclosure - grants and contributions | integrated | 417 | 362,023,174 | Full CSV is ~2.4 GB (about 1.38 million rows including amendments); `python main.py gc-bulk` streams and filters it locally. Search mode reads only the first page per keyword/year because robots.txt disallows `page=`. Amendments are collapsed to the latest amendment number. Records include grants, contributions and other transfer payments, not only research grants. |
 | F | Cisco Canada | partial | 0 | 0 | Financial contributions usually undisclosed. |
 | F | IBM Canada | partial | 0 | 0 | Contribution amounts generally undisclosed. |
 | F | Fortinet | partial | 0 | 0 | Values rarely disclosed. |

@@ -1,52 +1,114 @@
 ﻿Institution_A,Institution_B,Projects,Amount_CAD
 Toronto Metropolitan University,University of Toronto,16,5735667.03
-University of Regina,University of Calgary,2,217540.0
 Toronto Metropolitan University,McMaster University,2,245250.0
+University of Regina,University of Calgary,2,217540.0
 Concordia University,McGill University,2,240347.5
-McGill University,Université de Montréal,2,71271.5
 Dalhousie University,University of Ottawa,2,269257.5
 Université de Sherbrooke,Polytechnique Montréal,2,260874.0
+McGill University,Université de Montréal,2,71271.5
 Toronto Metropolitan University,University of Ottawa,2,110560.0
-Dalhousie University,York University,1,82500.0
 Saint Mary's University,University of Manitoba,1,38250.0
-University of Ottawa,Université Laval,1,111000.0
-University of Waterloo,University of Ottawa,1,52500.0
 University of Lethbridge,University of Waterloo,1,42500.0
+University of Calgary,University of Guelph,1,98000.0
 University of Waterloo,McMaster University,1,198000.0
-University of Toronto,Memorial University of Newfoundland,1,24833.33
+University of Ottawa,Université Laval,1,111000.0
 Toronto Metropolitan University,Memorial University of Newfoundland,1,24833.33
 Lastwall Networks Inc.,BTQ Technologies Corp.,1,187500.0
-University of New Brunswick,Carleton University,1,71999.5
+University of Toronto,Memorial University of Newfoundland,1,24833.33
+University of Waterloo,University of Ottawa,1,52500.0
+University of Toronto,"Kintanar, Justine (ventureLAB)",1,2500.0
+Dalhousie University,York University,1,82500.0
 Mount Allison University,Acadia University,1,35000.0
 University of Calgary,Canadian Institutes of Health Research,1,75000.0
+Université du Québec à Trois-Rivières,Centre de recherche informatique de Montréal,1,72000.0
+IPtoki Inc.,Fibos Inc.,1,3000.0
+IPtoki Inc.,Wedge Networks Inc.,1,3000.0
+IPtoki Inc.,Trulioo Information Services Inc.,1,3000.0
+IPtoki Inc.,Cogent Real-Time Systems Inc.,1,3000.0
+IPtoki Inc.,Zerokey Inc.,1,3000.0
+IPtoki Inc.,iFIVEO Canada Inc.,1,3000.0
+IPtoki Inc.,MergeBase Software Inc.,1,3000.0
+Fibos Inc.,Wedge Networks Inc.,1,3000.0
+Fibos Inc.,Trulioo Information Services Inc.,1,3000.0
+Fibos Inc.,Cogent Real-Time Systems Inc.,1,3000.0
+Fibos Inc.,Zerokey Inc.,1,3000.0
+Fibos Inc.,iFIVEO Canada Inc.,1,3000.0
+Fibos Inc.,MergeBase Software Inc.,1,3000.0
+Wedge Networks Inc.,Trulioo Information Services Inc.,1,3000.0
+Wedge Networks Inc.,Cogent Real-Time Systems Inc.,1,3000.0
+Wedge Networks Inc.,Zerokey Inc.,1,3000.0
+Wedge Networks Inc.,iFIVEO Canada Inc.,1,3000.0
+Wedge Networks Inc.,MergeBase Software Inc.,1,3000.0
+Trulioo Information Services Inc.,Cogent Real-Time Systems Inc.,1,3000.0
+Trulioo Information Services Inc.,Zerokey Inc.,1,3000.0
+Trulioo Information Services Inc.,iFIVEO Canada Inc.,1,3000.0
+Trulioo Information Services Inc.,MergeBase Software Inc.,1,3000.0
+Cogent Real-Time Systems Inc.,Zerokey Inc.,1,3000.0
+Cogent Real-Time Systems Inc.,iFIVEO Canada Inc.,1,3000.0
+Cogent Real-Time Systems Inc.,MergeBase Software Inc.,1,3000.0
+Zerokey Inc.,iFIVEO Canada Inc.,1,3000.0
+University of New Brunswick,Carleton University,1,71999.5
 HEC Montréal,University of Toronto,1,50000.0
 University of Alberta,University of Guelph,1,31667.0
 The University of Winnipeg,University of Winnipeg,1,48000.0
-Université du Québec à Trois-Rivières,Centre de recherche informatique de Montréal,1,72000.0
-Université du Québec à Chicoutimi,Concordia University,1,0.0
-Ontario Tech University,University of Ontario Institute of Technology,1,52500.0
+iFIVEO Canada Inc.,MergeBase Software Inc.,1,3000.0
+Zerokey Inc.,MergeBase Software Inc.,1,3000.0
+evolutionQ Inc.,Carleton University,1,135124.5
 Toronto Metropolitan University,University of Manitoba,1,276500.0
 Western University,University of Waterloo,1,107500.0
-xAnalytic,THALES Avionics Canada inc.,1,0.0
+Unidad de Desarrollo Integral de la Mujer y la Familia,ONG M’PETE / SEDJO,1,10682.75
+Ontario Tech University,University of Ontario Institute of Technology,1,52500.0
+Unidad de Desarrollo Integral de la Mujer y la Familia,Radio News Network Ltd T/A Uganda Radio Network,1,10682.75
+Unidad de Desarrollo Integral de la Mujer y la Familia,Action Jeunesse (AJE) ONG,1,10682.75
+ONG M’PETE / SEDJO,Action Jeunesse (AJE) ONG,1,10682.75
+ONG M’PETE / SEDJO,Radio News Network Ltd T/A Uganda Radio Network,1,10682.75
+Radio News Network Ltd T/A Uganda Radio Network,Action Jeunesse (AJE) ONG,1,10682.75
+"Bradshaw, Samantha (University of Oxford)","Choi, Irene (Yale University)",1,40000.0
+University of Guelph,"Foucher, Samuel (Centre de recherche informatique de Montréal)",1,7500.0
+Université du Québec à Chicoutimi,Concordia University,1,0.0
 University of Toronto,University of British Columbia,1,157500.0
-Interware Systems Inc.,Clear Risk Inc.,1,12515.2
-Interware Systems Inc.,StoreToDoor Technology Inc.,1,12515.2
-Interware Systems Inc.,Olbia Software Inc.,1,12515.2
-Interware Systems Inc.,Vize Labs Inc.,1,12515.2
-Clear Risk Inc.,StoreToDoor Technology Inc.,1,12515.2
-Clear Risk Inc.,Olbia Software Inc.,1,12515.2
-Clear Risk Inc.,Vize Labs Inc.,1,12515.2
-StoreToDoor Technology Inc.,Olbia Software Inc.,1,12515.2
-StoreToDoor Technology Inc.,Vize Labs Inc.,1,12515.2
-Olbia Software Inc.,Vize Labs Inc.,1,12515.2
+Interware Systems Inc.,Clear Risk Inc.,1,12548.5
+Interware Systems Inc.,TalentClick Workforce Solutions Inc.,1,12548.5
+Interware Systems Inc.,ReFrame Financial Group Inc.,1,12548.5
+Interware Systems Inc.,LearningBranch Inc.,1,12548.5
+Interware Systems Inc.,StoreToDoor Technology Inc.,1,12548.5
+Interware Systems Inc.,Olbia Software Inc.,1,12548.5
+Interware Systems Inc.,Vize Labs Inc.,1,12548.5
+Clear Risk Inc.,TalentClick Workforce Solutions Inc.,1,12548.5
+Clear Risk Inc.,ReFrame Financial Group Inc.,1,12548.5
+Clear Risk Inc.,LearningBranch Inc.,1,12548.5
+Clear Risk Inc.,StoreToDoor Technology Inc.,1,12548.5
+Clear Risk Inc.,Olbia Software Inc.,1,12548.5
+Clear Risk Inc.,Vize Labs Inc.,1,12548.5
+TalentClick Workforce Solutions Inc.,ReFrame Financial Group Inc.,1,12548.5
+xAnalytic,THALES Avionics Canada inc.,1,0.0
+TalentClick Workforce Solutions Inc.,LearningBranch Inc.,1,12548.5
+TalentClick Workforce Solutions Inc.,StoreToDoor Technology Inc.,1,12548.5
+TalentClick Workforce Solutions Inc.,Vize Labs Inc.,1,12548.5
+TalentClick Workforce Solutions Inc.,Olbia Software Inc.,1,12548.5
+ReFrame Financial Group Inc.,StoreToDoor Technology Inc.,1,12548.5
+ReFrame Financial Group Inc.,Olbia Software Inc.,1,12548.5
+ReFrame Financial Group Inc.,Vize Labs Inc.,1,12548.5
+ReFrame Financial Group Inc.,LearningBranch Inc.,1,12548.5
+LearningBranch Inc.,Olbia Software Inc.,1,12548.5
+LearningBranch Inc.,Vize Labs Inc.,1,12548.5
+StoreToDoor Technology Inc.,Olbia Software Inc.,1,12548.5
+StoreToDoor Technology Inc.,Vize Labs Inc.,1,12548.5
+Olbia Software Inc.,Vize Labs Inc.,1,12548.5
 Queen's University,University of Toronto,1,104750.0
 University of Windsor,University of Calgary,1,52000.0
+LearningBranch Inc.,StoreToDoor Technology Inc.,1,12548.5
 Collège La Cité,La Cité collégiale,1,1000000.0
 Carleton University,Polytechnique Montréal,1,86749.5
 University of Winnipeg,Université Laval,1,72000.0
-University of Calgary,University of Guelph,1,98000.0
 Durham College of Applied Arts and Technology,Durham College,1,1000000.0
-University of Saskatchewan,Community Safety Knowledge Alliance Inc.,1,525422.5
+University of Saskatchewan,Community Safety Knowledge Alliance Inc.,1,521260.0
+University of Victoria,University of Waterloo,1,10500.0
+University of Victoria,Dr. Kash Khorasani,1,10500.0
+University of Victoria,Polytechnique Montréal,1,10500.0
+University of Waterloo,Dr. Kash Khorasani,1,10500.0
+University of Waterloo,Polytechnique Montréal,1,10500.0
+Dr. Kash Khorasani,Polytechnique Montréal,1,10500.0
 University of Regina,Grantee,1,38750.0
 University of Toronto,Imperial College of London,1,45000.0
 University of Alberta,Concordia University,1,56000.0
@@ -54,6 +116,7 @@ University of Saskatchewan,University of New Brunswick,1,45000.0
 University of Windsor,University of New Brunswick,1,43500.0
 University of Calgary,University of Manitoba,1,577172.0
 University of Alberta,Université de Montréal,1,45000.0
+Université de Sherbrooke,University of Regina,1,8750.0
 Université du Québec à Chicoutimi,Centre de recherche informatique de Montréal,1,80500.0
 University of Waterloo,Université de Montréal,1,34000.0
 École de technologie supérieure,McGill University,1,52500.0
@@ -62,9 +125,13 @@ University of British Columbia,Université Laval,1,75000.0
 The King's University College,The King's University (Edmonton),1,6750.0
 Simon Fraser University,Memorial University of Newfoundland,1,58500.0
 Wilfrid Laurier University,Lakehead University,1,58000.0
+Association for Policy Research ANALYTICA think tank,Choice Ghana,1,14996.69
+Kelvin Zero Inc.,Perceiv Research inc.,1,1190000.0
 Canadian Institutes of Health Research,University of Ottawa,1,75000.0
+Concordia University,York University,1,185000.0
 Hospital for Sick Children,University of Toronto,1,135906.2
 "Think On, Inc.",SHIELD Crypto Systems Inc.,1,300000.0
+University of Toronto,University of Ottawa,1,2739.5
 Queen's University,University of Ottawa,1,162400.0
 Université du Québec à Chicoutimi,McGill University,1,0.0
 Université du Québec à Chicoutimi,Institut national de la recherche scientifique,1,0.0
@@ -102,10 +169,12 @@ University of New Brunswick,York University,1,99250.0
 Northwestern University,York University,1,45000.0
 University of Toronto,Grantee,1,45000.0
 University of Windsor,Memorial University of Newfoundland,1,44999.5
+National University of Vanuatu,Balkan Investigative Reporting Network – BIRN Serbia,1,25255.6
 École de technologie supérieure,University of Manitoba,1,37250.0
 The King's University (Edmonton),University of Prince Edward Island,1,32470.0
 Université du Québec en Outaouais,Polytechnique Montréal,1,72000.0
 Lakehead University,University of Calgary,1,108500.0
 Western University,Lakehead University,1,72000.0
+University of Waterloo,York University,1,8750.0
 University of Ontario Institute of Technology,McMaster University,1,60000.0
 Simon Fraser University,University of Waterloo,1,225000.0

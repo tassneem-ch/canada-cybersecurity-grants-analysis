@@ -109,6 +109,19 @@ class CyberClassifier:
             return False
         return bool(self._prefilter_any and self._prefilter_any.search(fast_fold(text)))
 
+    def match_tiers(self, text: str) -> tuple[str, bool, bool]:
+        """Fold once and report ``(folded, strong_medium_hit, any_hit)``.
+
+        Bulk collectors call this on millions of rows; folding only once avoids
+        the repeated ``fast_fold`` cost of ``may_be_relevant`` + ``may_match_any``.
+        """
+        folded = fast_fold(text)
+        strong = bool(self._prefilter and self._prefilter.search(folded))
+        permissive = True if strong else bool(
+            self._prefilter_any and self._prefilter_any.search(folded)
+        )
+        return folded, strong, permissive
+
     # ------------------------------------------------------------------
     def _matches(self, text: str) -> list[tuple[str, str, float]]:
         tokens = text.split()

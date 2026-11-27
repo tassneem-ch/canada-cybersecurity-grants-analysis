@@ -6,6 +6,7 @@ Usage examples::
     python main.py incremental --years 2024 2025
     python main.py single-source --source cihr --years 2023
     python main.py discovery
+    python main.py gc-bulk
     python main.py classify
     python main.py validate
     python main.py dedup
@@ -117,6 +118,8 @@ def _options(args) -> dict:
         options["workers"] = args.workers
     if getattr(args, "max_years", None):
         options["max_years"] = args.max_years
+    if getattr(args, "max_rows", None):
+        options["max_rows"] = args.max_rows
     return options
 
 
@@ -236,6 +239,14 @@ def cmd_report(args) -> int:
     return 0
 
 
+def cmd_gc_bulk(args) -> int:
+    """Stream the full federal grants CSV (complete coverage, ~2.4 GB)."""
+    init_db()
+    result = _run("gc_grants", "bulk", _options(args))
+    _print_results({"gc_grants": result})
+    return 0 if result.get("status") in {"success", "partial"} else 1
+
+
 def cmd_inventory(args) -> int:
     init_db()
     with session_scope() as session:
@@ -289,6 +300,8 @@ def build_parser() -> argparse.ArgumentParser:
                        help="Parallel download workers.")
         p.add_argument("--max-years", type=int, default=None,
                        help="Only process the most recent N years.")
+        p.add_argument("--max-rows", type=int, default=None,
+                       help="Limit rows for smoke tests (bulk collectors).")
 
     p = sub.add_parser("full", help="Run every funding collector over all available years.")
     add_common(p)
@@ -300,9 +313,16 @@ def build_parser() -> argparse.ArgumentParser:
 
     p = sub.add_parser("single-source", help="Run one collector.")
     p.add_argument("--source", required=True, choices=sorted(COLLECTORS))
-    p.add_argument("--mode", default="full", choices=["full", "incremental"])
+    p.add_argument("--mode", default="full", choices=["full", "incremental", "bulk"])
     add_common(p)
     p.set_defaults(func=cmd_single)
+
+    p = sub.add_parser(
+        "gc-bulk",
+        help="Stream the full 2.4 GB federal grants CSV and load cyber agreements.",
+    )
+    add_common(p)
+    p.set_defaults(func=cmd_gc_bulk)
 
     p = sub.add_parser(
         "discovery",

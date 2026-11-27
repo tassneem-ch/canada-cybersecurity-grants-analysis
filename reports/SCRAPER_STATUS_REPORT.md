@@ -1,6 +1,6 @@
 # Scraper Status Report
 
-Generated: 2026-11-26 21:25 UTC
+Generated: 2026-11-27 22:51 UTC
 
 | Group | Source | Registry status | Collector | Implemented | Last run | Records kept | Why / last message |
 |---|---|---|---|---|---|---|---|
@@ -31,7 +31,7 @@ Generated: 2026-11-26 21:25 UTC
 | E | PS | partial | scrapers.discovery | yes | partial | 0 | Public Safety publishes contracts and contribution agreements, not research awards; disclosed federal agreements are captured via gc_grants. Availability probe: HTTP 200 for https://www.publicsafety.gc.ca/. |
 | E | DRDC | partial | scrapers.discovery | yes | partial | 0 | DRDC defence procurement and contract data is often redacted and is not a research-award dataset; disclosed agreements are captured via gc_grants. Availability probe: HTTP 200 for https://www.canada.ca/en/defence-research-development.html. |
 | E | Provincial and territorial governments | partial | scrapers.discovery | yes | partial | 0 | Provincial and territorial award-level data is published inconsistently; only explicitly disclosed amounts are recorded. |
-| E | Government of Canada proactive disclosure - grants and contributions | integrated | scrapers.government_scraper | yes | success | 299 | 1127 unique agreement records; 0 query failures |
+| E | Government of Canada proactive disclosure - grants and contributions | integrated | scrapers.government_scraper | yes | success | 314 | Bulk CSV: 1,383,281 rows scanned; 2,754 candidate agreements; 314 projects kept; 843 description-only matches deferred; 0 failed; 0 rows without an identifier; 6.7 min. Amendments collapsed to the latest; non-cyber agreements skipped. |
 | F | Cisco Canada | partial | scrapers.discovery | yes | partial | 0 | No award-level funding dataset is published by this source. It is retained for discovery/context only. Availability probe: HTTP 200 for https://www.cisco.com/c/en_ca/index.html. |
 | F | IBM Canada | partial | scrapers.discovery | yes | partial | 0 | No award-level funding dataset is published by this source. It is retained for discovery/context only. Availability probe: HTTP 200 for https://www.ibm.com/ca-en. |
 | F | Fortinet | partial | scrapers.discovery | yes | blocked | 0 | No award-level funding dataset is published by this source. It is retained for discovery/context only. robots.txt disallows the probe: robots.txt disallows https://www.fortinet.com/corporate/about-us/partners. |
